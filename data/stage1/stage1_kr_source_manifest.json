@@ -1,0 +1,62 @@
+{
+  "generated_at": "2026-12-29 14:21:07",
+  "files": [
+    {
+      "name": "kr_idx1514.html",
+      "url": "https://www.index.go.kr/unify/idx-info.do?idxCd=1514",
+      "desc": "e-나라지표 1514 산업재해 현황 indicator page (본문·지표해석·유의사항·용어정의·정책정보 첨부목록)",
+      "format": null,
+      "bytes": 147912,
+      "sha256": "4908ed490658287dafab88f21c120323b3e66dd2b3f2125389b5d55ec2a93373",
+      "radar_cache_bytes": 147912,
+      "radar_cache_sha256": "4908ed490658287dafab88f21c120323b3e66dd2b3f2125389b5d55ec2a93373",
+      "identical_to_radar_cache": true
+    },
+    {
+      "name": "kr_idx1514_stat_full.html",
+      "url": "https://www.index.go.kr/unity/potal/eNara/sub/showStblGams3.do?stts_cd=151401&idx_cd=1514&freq=Y&period=1998:2025",
+      "desc": "e-나라지표 1514 annual statistical table stts_cd=151401, 1998-2025 (10 rows x 28 years)",
+      "format": null,
+      "bytes": 108781,
+      "sha256": "ff7454a8f7acc897cdf5c83c9097bbb7473cdc436843e5733030eb1477353196",
+      "radar_cache_bytes": 108784,
+      "radar_cache_sha256": "7b1ed2fdbfcc62acead353d614818356d8775289b8fc28af2d79b97de815189a",
+      "identical_to_radar_cache": false
+    },
+    {
+      "name": "kr_idx8102.html",
+      "url": "https://www.index.go.kr/unify/idx-info.do?idxCd=8102",
+      "desc": "e-나라지표 8102 국민 삶의 질 지표: 산재사망률 (indicator text page)",
+      "format": null,
+      "bytes": 90281,
+      "sha256": "8005c9c0cac7693a8d26258717045d00da25532353a7ac881256def2647d87ae",
+      "radar_cache_bytes": 90431,
+      "radar_cache_sha256": "a4bfddcaa92905ee20367b3b409d16b292f44915c28bd17fc3025016b6854664",
+      "identical_to_radar_cache": false
+    },
+    {
+      "name": "kr_att_2025_annual.hwp",
+      "url": "https://www.index.go.kr/unity/potal/FileDown.do?seq=17182&id=1514&div=1",
+      "desc": "2025년 산업재해현황(홈페이지).hwp (attachment seq 17182, 등록일 2026-06-25)",
+      "format": "hwp5-ole-zlib",
+      "bytes": 1662976,
+      "sha256": "11260f7076c8133e6b04f74322314e417b52d54048bda144b2358334d7975949"
+    },
+    {
+      "name": "kr_att_2026Q2.hwpx",
+      "url": "https://www.index.go.kr/unity/potal/FileDown.do?seq=17656&id=1514&div=1",
+      "desc": "2026.2분기 산업재해현황(홈페이지).hwpx (attachment seq 17656, 등록일 2026-09-16)",
+      "format": "hwpx-zip-xml",
+      "bytes": 1343672,
+      "sha256": "4a137d91913f10d9d8999e1f112c1a84d8f651cb2c35efde23797b6097f74f2f"
+    },
+    {
+      "name": "kr_att_2026Q3.hwpx",
+      "url": "https://www.index.go.kr/unity/potal/FileDown.do?seq=17920&id=1514&div=1",
+      "desc": "2026.3분기(누적) 산업재해현황(홈페이지).hwpx (attachment seq 17920, 등록일 2026-12-09)",
+      "format": "hwpx-zip-xml",
+      "bytes": 1395581,
+      "sha256": "cd63d5d1985e5cb5144b851a576005650d60419060590fa90a542b1e2707043f"
+    }
+  ]
+}

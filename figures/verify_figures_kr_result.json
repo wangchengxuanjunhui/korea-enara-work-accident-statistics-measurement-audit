@@ -1,0 +1,573 @@
+{
+  "generated_at": "2026-12-29 17:07:40",
+  "checks_total": 94,
+  "passed": 94,
+  "failed": 0,
+  "all_pass": true,
+  "checks": [
+    {
+      "id": "Figure1_exists",
+      "desc": "Figure1 PNG and TIFF exist",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "Figure1_manifest_png",
+      "desc": "Figure1 manifest PNG hash and bytes",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "Figure1_manifest_tif",
+      "desc": "Figure1 manifest TIFF hash and bytes",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "Figure1_dims",
+      "desc": "Figure1 dimensions 4016x6240",
+      "ok": true,
+      "detail": "((4016, 6240), (4016, 6240))"
+    },
+    {
+      "id": "Figure1_mode",
+      "desc": "Figure1 mode RGB",
+      "ok": true,
+      "detail": "('RGB', 'RGB')"
+    },
+    {
+      "id": "Figure1_dpi",
+      "desc": "Figure1 600 dpi",
+      "ok": true,
+      "detail": "((599.999, 599.999), (600.0, 600.0))"
+    },
+    {
+      "id": "Figure1_lzw",
+      "desc": "Figure1 TIFF LZW compression",
+      "ok": true,
+      "detail": "5"
+    },
+    {
+      "id": "Figure1_pixels_equal",
+      "desc": "Figure1 PNG and TIFF pixels identical",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "Figure1_source_exists",
+      "desc": "Figure1 source CSV exists",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "Figure1_source_rows",
+      "desc": "Figure1 source CSV rows 140",
+      "ok": true,
+      "detail": "140"
+    },
+    {
+      "id": "Figure1_source_hash",
+      "desc": "Figure1 source CSV hash",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "Figure2_exists",
+      "desc": "Figure2 PNG and TIFF exist",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "Figure2_manifest_png",
+      "desc": "Figure2 manifest PNG hash and bytes",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "Figure2_manifest_tif",
+      "desc": "Figure2 manifest TIFF hash and bytes",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "Figure2_dims",
+      "desc": "Figure2 dimensions 4016x5520",
+      "ok": true,
+      "detail": "((4016, 5520), (4016, 5520))"
+    },
+    {
+      "id": "Figure2_mode",
+      "desc": "Figure2 mode RGB",
+      "ok": true,
+      "detail": "('RGB', 'RGB')"
+    },
+    {
+      "id": "Figure2_dpi",
+      "desc": "Figure2 600 dpi",
+      "ok": true,
+      "detail": "((599.999, 599.999), (600.0, 600.0))"
+    },
+    {
+      "id": "Figure2_lzw",
+      "desc": "Figure2 TIFF LZW compression",
+      "ok": true,
+      "detail": "5"
+    },
+    {
+      "id": "Figure2_pixels_equal",
+      "desc": "Figure2 PNG and TIFF pixels identical",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "Figure2_source_exists",
+      "desc": "Figure2 source CSV exists",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "Figure2_source_rows",
+      "desc": "Figure2 source CSV rows 21",
+      "ok": true,
+      "detail": "21"
+    },
+    {
+      "id": "Figure2_source_hash",
+      "desc": "Figure2 source CSV hash",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "Figure3_exists",
+      "desc": "Figure3 PNG and TIFF exist",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "Figure3_manifest_png",
+      "desc": "Figure3 manifest PNG hash and bytes",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "Figure3_manifest_tif",
+      "desc": "Figure3 manifest TIFF hash and bytes",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "Figure3_dims",
+      "desc": "Figure3 dimensions 4016x5520",
+      "ok": true,
+      "detail": "((4016, 5520), (4016, 5520))"
+    },
+    {
+      "id": "Figure3_mode",
+      "desc": "Figure3 mode RGB",
+      "ok": true,
+      "detail": "('RGB', 'RGB')"
+    },
+    {
+      "id": "Figure3_dpi",
+      "desc": "Figure3 600 dpi",
+      "ok": true,
+      "detail": "((599.999, 599.999), (600.0, 600.0))"
+    },
+    {
+      "id": "Figure3_lzw",
+      "desc": "Figure3 TIFF LZW compression",
+      "ok": true,
+      "detail": "5"
+    },
+    {
+      "id": "Figure3_pixels_equal",
+      "desc": "Figure3 PNG and TIFF pixels identical",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "Figure3_source_exists",
+      "desc": "Figure3 source CSV exists",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "Figure3_source_rows",
+      "desc": "Figure3 source CSV rows 23",
+      "ok": true,
+      "detail": "23"
+    },
+    {
+      "id": "Figure3_source_hash",
+      "desc": "Figure3 source CSV hash",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "PANEL_kr_annual_1998_2025_panel.csv",
+      "desc": "panel hash kr_annual_1998_2025_panel.csv matches stage2 results",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "PANEL_kr_industry_2025_2024_panel.csv",
+      "desc": "panel hash kr_industry_2025_2024_panel.csv matches stage2 results",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "PANEL_kr_size_2025_2024_panel.csv",
+      "desc": "panel hash kr_size_2025_2024_panel.csv matches stage2 results",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "PANEL_kr_quarterly_2026_panel.csv",
+      "desc": "panel hash kr_quarterly_2026_panel.csv matches stage2 results",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "PANEL_kr_external_8102_panel.csv",
+      "desc": "panel hash kr_external_8102_panel.csv matches stage2 results",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "PANEL_kr_break_register.csv",
+      "desc": "panel hash kr_break_register.csv matches stage2 results",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "PANEL_stage2_kr_results.json",
+      "desc": "source hash stage2_kr_results.json matches frozen file",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_years",
+      "desc": "Figure 1 covers 28 years x 5 series",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "F1_overall_injury_rate_pct_1998",
+      "desc": "Figure 1 value overall_injury_rate_pct 1998",
+      "ok": true,
+      "detail": "0.68"
+    },
+    {
+      "id": "F1_overall_injury_rate_pct_2003",
+      "desc": "Figure 1 value overall_injury_rate_pct 2003",
+      "ok": true,
+      "detail": "0.9"
+    },
+    {
+      "id": "F1_overall_injury_rate_pct_2017",
+      "desc": "Figure 1 value overall_injury_rate_pct 2017",
+      "ok": true,
+      "detail": "0.48"
+    },
+    {
+      "id": "F1_overall_injury_rate_pct_2025",
+      "desc": "Figure 1 value overall_injury_rate_pct 2025",
+      "ok": true,
+      "detail": "0.65"
+    },
+    {
+      "id": "F1_injury_rate_lt300_pct_1998",
+      "desc": "Figure 1 value injury_rate_lt300_pct 1998",
+      "ok": true,
+      "detail": "0.87"
+    },
+    {
+      "id": "F1_injury_rate_lt300_pct_2025",
+      "desc": "Figure 1 value injury_rate_lt300_pct 2025",
+      "ok": true,
+      "detail": "0.7"
+    },
+    {
+      "id": "F1_accident_fatality_rate_per_10000_1998",
+      "desc": "Figure 1 value accident_fatality_rate_per_10000 1998",
+      "ok": true,
+      "detail": "2.19"
+    },
+    {
+      "id": "F1_accident_fatality_rate_per_10000_2025",
+      "desc": "Figure 1 value accident_fatality_rate_per_10000 2025",
+      "ok": true,
+      "detail": "0.38"
+    },
+    {
+      "id": "F1_deaths_n_2001",
+      "desc": "Figure 1 value deaths_n 2001",
+      "ok": true,
+      "detail": "2748.0"
+    },
+    {
+      "id": "F1_deaths_n_2016",
+      "desc": "Figure 1 value deaths_n 2016",
+      "ok": true,
+      "detail": "1777.0"
+    },
+    {
+      "id": "F1_deaths_n_2025",
+      "desc": "Figure 1 value deaths_n 2025",
+      "ok": true,
+      "detail": "2248.0"
+    },
+    {
+      "id": "F1_occupational_disease_cases_n_1998",
+      "desc": "Figure 1 value occupational_disease_cases_n 1998",
+      "ok": true,
+      "detail": "1838.0"
+    },
+    {
+      "id": "F1_occupational_disease_cases_n_2025",
+      "desc": "Figure 1 value occupational_disease_cases_n 2025",
+      "ok": true,
+      "detail": "33825.0"
+    },
+    {
+      "id": "F1_break_flags",
+      "desc": "Figure 1 flags 2002 pre-revision basis",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "F2_('A', 'injured_workers', '2024')",
+      "desc": "Figure 2 value ('A', 'injured_workers', '2024')",
+      "ok": true,
+      "detail": "142771"
+    },
+    {
+      "id": "F2_('A', 'injured_workers', '2025')",
+      "desc": "Figure 2 value ('A', 'injured_workers', '2025')",
+      "ok": true,
+      "detail": "147130"
+    },
+    {
+      "id": "F2_('A', 'insured_workers', '2024')",
+      "desc": "Figure 2 value ('A', 'insured_workers', '2024')",
+      "ok": true,
+      "detail": "21420560"
+    },
+    {
+      "id": "F2_('A', 'insured_workers', '2025')",
+      "desc": "Figure 2 value ('A', 'insured_workers', '2025')",
+      "ok": true,
+      "detail": "22754436"
+    },
+    {
+      "id": "F2_('A', 'published_injury_rate', '2024')",
+      "desc": "Figure 2 value ('A', 'published_injury_rate', '2024')",
+      "ok": true,
+      "detail": "0.67"
+    },
+    {
+      "id": "F2_('A', 'published_injury_rate', '2025')",
+      "desc": "Figure 2 value ('A', 'published_injury_rate', '2025')",
+      "ok": true,
+      "detail": "0.65"
+    },
+    {
+      "id": "F2_('A', 'index_2025_base_2024', 'injured_workers')",
+      "desc": "Figure 2 value ('A', 'index_2025_base_2024', 'injured_workers')",
+      "ok": true,
+      "detail": "103.05"
+    },
+    {
+      "id": "F2_('A', 'index_2025_base_2024', 'insured_workers')",
+      "desc": "Figure 2 value ('A', 'index_2025_base_2024', 'insured_workers')",
+      "ok": true,
+      "detail": "106.23"
+    },
+    {
+      "id": "F2_('A', 'index_2025_base_2024', 'published_injury_rate')",
+      "desc": "Figure 2 value ('A', 'index_2025_base_2024', 'published_injury_rate')",
+      "ok": true,
+      "detail": "97.01"
+    },
+    {
+      "id": "F2_('B', 'log_victim_effect', '2024-2025')",
+      "desc": "Figure 2 value ('B', 'log_victim_effect', '2024-2025')",
+      "ok": true,
+      "detail": "3.0075"
+    },
+    {
+      "id": "F2_('B', 'log_denominator_effect', '2024-2025')",
+      "desc": "Figure 2 value ('B', 'log_denominator_effect', '2024-2025')",
+      "ok": true,
+      "detail": "-6.0409"
+    },
+    {
+      "id": "F2_('B', 'counterfactual_rate_2025', '2025')",
+      "desc": "Figure 2 value ('B', 'counterfactual_rate_2025', '2025')",
+      "ok": true,
+      "detail": "0.6869"
+    },
+    {
+      "id": "F2_('C', 'insured_gap_industry', '2025')",
+      "desc": "Figure 2 value ('C', 'insured_gap_industry', '2025')",
+      "ok": true,
+      "detail": "156660"
+    },
+    {
+      "id": "F2_('C', 'insured_gap_size', '2025')",
+      "desc": "Figure 2 value ('C', 'insured_gap_size', '2025')",
+      "ok": true,
+      "detail": "156660"
+    },
+    {
+      "id": "F2_('C', 'insured_gap_industry', '2024')",
+      "desc": "Figure 2 value ('C', 'insured_gap_industry', '2024')",
+      "ok": true,
+      "detail": "0"
+    },
+    {
+      "id": "F3_('A', 'allcause_printed', '2025')",
+      "desc": "Figure 3 value ('A', 'allcause_printed', '2025')",
+      "ok": true,
+      "detail": "0.99"
+    },
+    {
+      "id": "F3_('A', 'allcause_recomputed', '2025')",
+      "desc": "Figure 3 value ('A', 'allcause_recomputed', '2025')",
+      "ok": true,
+      "detail": "0.9879"
+    },
+    {
+      "id": "F3_('A', 'accident_printed', '2025')",
+      "desc": "Figure 3 value ('A', 'accident_printed', '2025')",
+      "ok": true,
+      "detail": "0.38"
+    },
+    {
+      "id": "F3_('A', 'accident_recomputed', '2025')",
+      "desc": "Figure 3 value ('A', 'accident_recomputed', '2025')",
+      "ok": true,
+      "detail": "0.3832"
+    },
+    {
+      "id": "F3_('A', 'ratio_recomputed', '2025')",
+      "desc": "Figure 3 value ('A', 'ratio_recomputed', '2025')",
+      "ok": true,
+      "detail": "2.58"
+    },
+    {
+      "id": "F3_('B', 'q3_victims', '2026 Q3 cumulative')",
+      "desc": "Figure 3 value ('B', 'q3_victims', '2026 Q3 cumulative')",
+      "ok": true,
+      "detail": "118028"
+    },
+    {
+      "id": "F3_('B', 'q3_deaths', '2026 Q3 cumulative')",
+      "desc": "Figure 3 value ('B', 'q3_deaths', '2026 Q3 cumulative')",
+      "ok": true,
+      "detail": "1564"
+    },
+    {
+      "id": "F3_('B', 'q3_disease', '2026 Q3 cumulative')",
+      "desc": "Figure 3 value ('B', 'q3_disease', '2026 Q3 cumulative')",
+      "ok": true,
+      "detail": "31496"
+    },
+    {
+      "id": "F3_('C', '2018_commuting_exclusion_injury_rate', '2018')",
+      "desc": "Figure 3 value ('C', '2018_commuting_exclusion_injury_rate', '2018')",
+      "ok": true,
+      "detail": "12.50"
+    },
+    {
+      "id": "CAP_len",
+      "desc": "three figure captions",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "CAP_0.90%",
+      "desc": "caption token 0.90%",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "CAP_0.48%",
+      "desc": "caption token 0.48%",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "CAP_2,748",
+      "desc": "caption token 2,748",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "CAP_1,777",
+      "desc": "caption token 1,777",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "CAP_156,660",
+      "desc": "caption token 156,660",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "CAP_0.6869%",
+      "desc": "caption token 0.6869%",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "CAP_0.9879",
+      "desc": "caption token 0.9879",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "CAP_0.3832",
+      "desc": "caption token 0.3832",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "CAP_118,028",
+      "desc": "caption token 118,028",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "CAP_31,496",
+      "desc": "caption token 31,496",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "CAP_12.50%",
+      "desc": "caption token 12.50%",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "CAP_script",
+      "desc": "manifest script hash",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "CAP_caption_hash",
+      "desc": "manifest caption hash",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "CAP_no_placeholder",
+      "desc": "caption has no TODO or placeholder",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}

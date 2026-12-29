@@ -1,0 +1,2236 @@
+{
+  "generated_at": "2026-12-29 17:30:13",
+  "documents": {
+    "manuscript_v05": {
+      "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-韩国工作事故统计测量审计\\Manuscript_draft_v0.5.md",
+      "bytes": 44735,
+      "writing_check": {
+        "cmd": [
+          "C:\\Python314\\python.exe",
+          "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\_ops\\scripts\\writing_check.py",
+          "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-韩国工作事故统计测量审计\\Manuscript_draft_v0.5.md"
+        ],
+        "returncode": 0,
+        "stdout": "字数: 37754\n引号对数: 0\n破折号: 0 (要求 0)\n分号: 0 (要求 0)\n省略号: 0 (上限 5)\nAI腔词: 无\n结论: 通过\n",
+        "stderr": ""
+      },
+      "gate_text_raw": {
+        "cmd": [
+          "C:\\Python314\\python.exe",
+          "C:\\Users\\ThinkBook\\.dsh\\skills\\submission-gate\\scripts\\gate_text.py",
+          "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-韩国工作事故统计测量审计\\Manuscript_draft_v0.5.md",
+          "--json"
+        ],
+        "returncode": 0,
+        "stdout": "{\n \"ok\": true,\n \"target\": \"C:\\\\Users\\\\ThinkBook\\\\Desktop\\\\MyAIWork\\\\论文流水线\\\\阶段3-B-韩国工作事故统计测量审计\\\\Manuscript_draft_v0.5.md\",\n \"kind\": \"md\",\n \"chars\": 44733,\n \"fail\": 0,\n \"warn\": 0,\n \"findings\": [],\n \"seed_claims\": []\n}\n",
+        "stderr": ""
+      },
+      "gate_text_json": {
+        "ok": true,
+        "target": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-韩国工作事故统计测量审计\\Manuscript_draft_v0.5.md",
+        "kind": "md",
+        "chars": 44733,
+        "fail": 0,
+        "warn": 0,
+        "findings": [],
+        "seed_claims": []
+      },
+      "writing_gate_raw": {
+        "cmd": [
+          "C:\\Python314\\python.exe",
+          "C:\\Users\\ThinkBook\\.dsh\\tools\\writing-gate\\writing-gate.py",
+          "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-韩国工作事故统计测量审计\\Manuscript_draft_v0.5.md",
+          "--json"
+        ],
+        "returncode": 0,
+        "stdout": "[\n  {\n    \"file\": \"C:\\\\Users\\\\ThinkBook\\\\Desktop\\\\MyAIWork\\\\论文流水线\\\\阶段3-B-韩国工作事故统计测量审计\\\\Manuscript_draft_v0.5.md\",\n    \"chars\": 44733,\n    \"level\": \"PASS\",\n    \"reason\": \"无阻断项、无警告项\",\n    \"ai\": {\n      \"available\": true,\n      \"ai_score\": 35.8,\n      \"risk\": \"low\",\n      \"paragraphs\": [\n        {\n          \"index\": 0,\n          \"score\": 50.7,\n          \"len\": 143\n        },\n        {\n          \"index\": 1,\n          \"score\": 13.4,\n          \"len\": 11\n        },\n        {\n          \"index\": 2,\n          \"score\": 45.7,\n          \"len\": 217\n        },\n        {\n          \"index\": 3,\n          \"score\": 42.5,\n          \"len\": 360\n        },\n        {\n          \"index\": 4,\n          \"score\": 38.9,\n          \"len\": 902\n        },\n        {\n          \"index\": 5,\n          \"score\": 43.5,\n          \"len\": 262\n        },\n        {\n          \"index\": 6,\n          \"score\": 49.7,\n          \"len\": 75\n        },\n        {\n          \"index\": 7,\n          \"score\": 18.3,\n          \"len\": 15\n        },\n        {\n          \"index\": 8,\n          \"score\": 36.7,\n          \"len\": 39\n        },\n        {\n          \"index\": 9,\n          \"score\": 33.3,\n          \"len\": 464\n        },\n        {\n          \"index\": 10,\n          \"score\": 29.3,\n          \"len\": 24\n        },\n        {\n          \"index\": 11,\n          \"score\": 11.8,\n          \"len\": 459\n        },\n        {\n          \"index\": 12,\n          \"score\": 49.7,\n          \"len\": 60\n        },\n        {\n          \"index\": 13,\n          \"score\": 18.9,\n          \"len\": 536\n        },\n        {\n          \"index\": 14,\n          \"score\": 18.3,\n          \"len\": 15\n        },\n        {\n          \"index\": 15,\n          \"score\": 8.5,\n          \"len\": 719\n        },\n        {\n          \"index\": 16,\n          \"score\": 11.9,\n          \"len\": 682\n        },\n        {\n          \"index\": 17,\n          \"score\": 9.0,\n          \"len\": 673\n        },\n        {\n          \"index\": 18,\n          \"score\": 12.4,\n          \"len\": 640\n        },\n        {\n          \"index\": 19,\n          \"score\": 12.2,\n          \"len\": 10\n        },\n        {\n          \"index\": 20,\n          \"score\": 44.7,\n          \"len\": 30\n        },\n        {\n          \"index\": 21,\n          \"score\": 9.6,\n          \"len\": 434\n        },\n        {\n          \"index\": 22,\n          \"score\": 44.7,\n          \"len\": 33\n        },\n        {\n          \"index\": 23,\n          \"score\": 9.0,\n          \"len\": 901\n        },\n        {\n          \"index\": 24,\n          \"score\": 44.7,\n          \"len\": 36\n        },\n        {\n          \"index\": 25,\n          \"score\": 11.5,\n          \"len\": 895\n        },\n        {\n          \"index\": 26,\n          \"score\": 19.0,\n          \"len\": 524\n        },\n        {\n          \"index\": 27,\n          \"score\": 24.4,\n          \"len\": 20\n        },\n        {\n          \"index\": 28,\n          \"score\": 10.0,\n          \"len\": 351\n        },\n        {\n          \"index\": 29,\n          \"score\": 9.6,\n          \"len\": 341\n        },\n        {\n          \"index\": 30,\n          \"score\": 25.5,\n          \"len\": 378\n        },\n        {\n          \"index\": 31,\n          \"score\": 24.3,\n          \"len\": 273\n        },\n        {\n          \"index\": 32,\n          \"score\": 15.0,\n          \"len\": 208\n        },\n        {\n          \"index\": 33,\n          \"score\": 15.7,\n          \"len\": 351\n        },\n        {\n          \"index\": 34,\n          \"score\": 19.0,\n          \"len\": 251\n        },\n        {\n          \"index\": 35,\n          \"score\": 49.7,\n          \"len\": 50\n        },\n        {\n          \"index\": 36,\n          \"score\": 15.7,\n          \"len\": 357\n        },\n        {\n          \"index\": 37,\n          \"score\": 9.0,\n          \"len\": 459\n        },\n        {\n          \"index\": 38,\n          \"score\": 12.5,\n          \"len\": 434\n        },\n        {\n          \"index\": 39,\n          \"score\": 12.2,\n          \"len\": 10\n        },\n        {\n          \"index\": 40,\n          \"score\": 49.7,\n          \"len\": 55\n        },\n        {\n          \"index\": 41,\n          \"score\": 11.7,\n          \"len\": 689\n        },\n        {\n          \"index\": 42,\n          \"score\": 14.7,\n          \"len\": 757\n        },\n        {\n          \"index\": 43,\n          \"score\": 11.3,\n          \"len\": 991\n        },\n        {\n          \"index\": 44,\n          \"score\": 49.7,\n          \"len\": 58\n        },\n        {\n          \"index\": 45,\n          \"score\": 17.9,\n          \"len\": 571\n        },\n        {\n          \"index\": 46,\n          \"score\": 6.4,\n          \"len\": 449\n        },\n        {\n          \"index\": 47,\n          \"score\": 16.1,\n          \"len\": 586\n        },\n        {\n          \"index\": 48,\n          \"score\": 49.7,\n          \"len\": 52\n        },\n        {\n          \"index\": 49,\n          \"score\": 18.4,\n          \"len\": 780\n        },\n        {\n          \"index\": 50,\n          \"score\": 13.8,\n          \"len\": 427\n        },\n        {\n          \"index\": 51,\n          \"score\": 22.7,\n          \"len\": 538\n        },\n        {\n          \"index\": 52,\n          \"score\": 49.7,\n          \"len\": 46\n        },\n        {\n          \"index\": 53,\n          \"score\": 28.3,\n          \"len\": 559\n        },\n        {\n          \"index\": 54,\n          \"score\": 11.7,\n          \"len\": 483\n        },\n        {\n          \"index\": 55,\n          \"score\": 33.9,\n          \"len\": 670\n        },\n        {\n          \"index\": 56,\n          \"score\": 49.7,\n          \"len\": 40\n        },\n        {\n          \"index\": 57,\n          \"score\": 10.5,\n          \"len\": 543\n        },\n        {\n          \"index\": 58,\n          \"score\": 11.1,\n          \"len\": 622\n        },\n        {\n          \"index\": 59,\n          \"score\": 11.9,\n          \"len\": 910\n        },\n        {\n          \"index\": 60,\n          \"score\": 49.7,\n          \"len\": 62\n        },\n        {\n          \"index\": 61,\n          \"score\": 14.1,\n          \"len\": 762\n        },\n        {\n          \"index\": 62,\n          \"score\": 15.4,\n          \"len\": 760\n        },\n        {\n          \"index\": 63,\n          \"score\": 15.9,\n          \"len\": 13\n        },\n        {\n          \"index\": 64,\n          \"score\": 26.9,\n          \"len\": 22\n        },\n        {\n          \"index\": 65,\n          \"score\": 10.5,\n          \"len\": 1013\n        },\n        {\n          \"index\": 66,\n          \"score\": 35.4,\n          \"len\": 29\n        },\n        {\n          \"index\": 67,\n          \"score\": 17.9,\n          \"len\": 671\n        },\n        {\n          \"index\": 68,\n          \"score\": 8.0,\n          \"len\": 591\n        },\n        {\n          \"index\": 69,\n          \"score\": 49.7,\n          \"len\": 54\n        },\n        {\n          \"index\": 70,\n          \"score\": 5.4,\n          \"len\": 949\n        },\n        {\n          \"index\": 71,\n          \"score\": 18.0,\n          \"len\": 836\n        },\n        {\n          \"index\": 72,\n          \"score\": 16.6,\n          \"len\": 862\n        },\n        {\n          \"index\": 73,\n          \"score\": 49.7,\n          \"len\": 43\n        },\n        {\n          \"index\": 74,\n          \"score\": 11.0,\n          \"len\": 796\n        },\n        {\n          \"index\": 75,\n          \"score\": 18.0,\n          \"len\": 435\n        },\n        {\n          \"index\": 76,\n          \"score\": 18.3,\n          \"len\": 15\n        },\n        {\n          \"index\": 77,\n          \"score\": 8.0,\n          \"len\": 971\n        },\n        {\n          \"index\": 78,\n          \"score\": 17.1,\n          \"len\": 14\n        },\n        {\n          \"index\": 79,\n          \"score\": 12.9,\n          \"len\": 937\n        },\n        {\n          \"index\": 80,\n          \"score\": 18.3,\n          \"len\": 15\n        },\n        {\n          \"index\": 81,\n          \"score\": 52.5,\n          \"len\": 168\n        },\n        {\n          \"index\": 82,\n          \"score\": 33.8,\n          \"len\": 436\n        },\n        {\n          \"index\": 83,\n          \"score\": 50.7,\n          \"len\": 118\n        },\n        {\n          \"index\": 84,\n          \"score\": 44.7,\n          \"len\": 38\n        },\n        {\n          \"index\": 85,\n          \"score\": 41.7,\n          \"len\": 50\n        },\n        {\n          \"index\": 86,\n          \"score\": 50.7,\n          \"len\": 169\n        },\n        {\n          \"index\": 87,\n          \"score\": 31.8,\n          \"len\": 26\n        },\n        {\n          \"index\": 88,\n          \"score\": 55.6,\n          \"len\": 273\n        },\n        {\n          \"index\": 89,\n          \"score\": 41.7,\n          \"len\": 91\n        },\n        {\n          \"index\": 90,\n          \"score\": 15.9,\n          \"len\": 13\n        },\n        {\n          \"index\": 91,\n          \"score\": 13.0,\n          \"len\": 162\n        },\n        {\n          \"index\": 92,\n          \"score\": 13.0,\n          \"len\": 189\n        },\n        {\n          \"index\": 93,\n          \"score\": 8.0,\n          \"len\": 207\n        },\n        {\n          \"index\": 94,\n          \"score\": 8.0,\n          \"len\": 235\n        },\n        {\n          \"index\": 95,\n          \"score\": 8.0,\n          \"len\": 260\n        },\n        {\n          \"index\": 96,\n          \"score\": 8.0,\n          \"len\": 292\n        },\n        {\n          \"index\": 97,\n          \"score\": 8.0,\n          \"len\": 258\n        },\n        {\n          \"index\": 98,\n          \"score\": 13.0,\n          \"len\": 161\n        },\n        {\n          \"index\": 99,\n          \"score\": 8.0,\n          \"len\": 266\n        },\n        {\n          \"index\": 100,\n          \"score\": 12.0,\n          \"len\": 267\n        },\n        {\n          \"index\": 101,\n          \"score\": 12.5,\n          \"len\": 237\n        },\n        {\n          \"index\": 102,\n          \"score\": 12.0,\n          \"len\": 265\n        },\n        {\n          \"index\": 103,\n          \"score\": 12.0,\n          \"len\": 264\n        },\n        {\n          \"index\": 104,\n          \"score\": 12.0,\n          \"len\": 244\n        },\n        {\n          \"index\": 105,\n          \"score\": 25.0,\n          \"len\": 158\n        },\n        {\n          \"index\": 106,\n          \"score\": 25.0,\n          \"len\": 158\n        },\n        {\n          \"index\": 107,\n          \"score\": 11.0,\n          \"len\": 9\n        },\n        {\n          \"index\": 108,\n          \"score\": 43.0,\n          \"len\": 54\n        },\n        {\n          \"index\": 109,\n          \"score\": 23.0,\n          \"len\": 60\n        },\n        {\n          \"index\": 110,\n          \"score\": 24.0,\n          \"len\": 153\n        },\n        {\n          \"index\": 111,\n          \"score\": 24.0,\n          \"len\": 149\n        },\n        {\n          \"index\": 112,\n          \"score\": 24.0,\n          \"len\": 158\n        },\n        {\n          \"index\": 113,\n          \"score\": 23.0,\n          \"len\": 121\n        },\n        {\n          \"index\": 114,\n          \"score\": 23.0,\n          \"len\": 123\n        },\n        {\n          \"index\": 115,\n          \"score\": 23.0,\n          \"len\": 127\n        },\n        {\n          \"index\": 116,\n          \"score\": 18.0,\n          \"len\": 206\n        },\n        {\n          \"index\": 117,\n          \"score\": 39.7,\n          \"len\": 67\n        },\n        {\n          \"index\": 118,\n          \"score\": 23.0,\n          \"len\": 122\n        },\n        {\n          \"index\": 119,\n          \"score\": 53.0,\n          \"len\": 45\n        },\n        {\n          \"index\": 120,\n          \"score\": 53.0,\n          \"len\": 45\n        },\n        {\n          \"index\": 121,\n          \"score\": 53.0,\n          \"len\": 45\n        },\n        {\n          \"index\": 122,\n          \"score\": 53.0,\n          \"len\": 45\n        },\n        {\n          \"index\": 123,\n          \"score\": 53.0,\n          \"len\": 45\n        },\n        {\n          \"index\": 124,\n          \"score\": 53.0,\n          \"len\": 45\n        },\n        {\n          \"index\": 125,\n          \"score\": 53.0,\n          \"len\": 46\n        },\n        {\n          \"index\": 126,\n          \"score\": 53.0,\n          \"len\": 46\n        },\n        {\n          \"index\": 127,\n          \"score\": 53.0,\n          \"len\": 46\n        },\n        {\n          \"index\": 128,\n          \"score\": 18.5,\n          \"len\": 913\n        },\n        {\n          \"index\": 129,\n          \"score\": 39.7,\n          \"len\": 81\n        },\n        {\n          \"index\": 130,\n          \"score\": 23.0,\n          \"len\": 42\n        },\n        {\n          \"index\": 131,\n          \"score\": 23.0,\n          \"len\": 53\n        },\n        {\n          \"index\": 132,\n          \"score\": 23.0,\n          \"len\": 71\n        },\n        {\n          \"index\": 133,\n          \"score\": 23.0,\n          \"len\": 86\n        },\n        {\n          \"index\": 134,\n          \"score\": 23.0,\n          \"len\": 76\n        },\n        {\n          \"index\": 135,\n          \"score\": 18.0,\n          \"len\": 37\n        },\n        {\n          \"index\": 136,\n          \"score\": 23.0,\n          \"len\": 42\n        },\n        {\n          \"index\": 137,\n          \"score\": 18.0,\n          \"len\": 39\n        },\n        {\n          \"index\": 138,\n          \"score\": 23.0,\n          \"len\": 124\n        },\n        {\n          \"index\": 139,\n          \"score\": 23.0,\n          \"len\": 82\n        },\n        {\n          \"index\": 140,\n          \"score\": 23.0,\n          \"len\": 92\n        },\n        {\n          \"index\": 141,\n          \"score\": 23.0,\n          \"len\": 88\n        },\n        {\n          \"index\": 142,\n          \"score\": 23.0,\n          \"len\": 58\n        },\n        {\n          \"index\": 143,\n          \"score\": 23.0,\n          \"len\": 66\n        },\n        {\n          \"index\": 144,\n          \"score\": 23.0,\n          \"len\": 64\n        },\n        {\n          \"index\": 145,\n          \"score\": 23.0,\n          \"len\": 61\n        },\n        {\n          \"index\": 146,\n          \"score\": 23.0,\n          \"len\": 71\n        },\n        {\n          \"index\": 147,\n          \"score\": 23.0,\n          \"len\": 72\n        },\n        {\n          \"index\": 148,\n          \"score\": 20.4,\n          \"len\": 778\n        },\n        {\n          \"index\": 149,\n          \"score\": 47.7,\n          \"len\": 49\n        },\n        {\n          \"index\": 150,\n          \"score\": 23.0,\n          \"len\": 86\n        },\n        {\n          \"index\": 151,\n          \"score\": 23.0,\n          \"len\": 173\n        },\n        {\n          \"index\": 152,\n          \"score\": 23.0,\n          \"len\": 173\n        },\n        {\n          \"index\": 153,\n          \"score\": 23.0,\n          \"len\": 193\n        },\n        {\n          \"index\": 154,\n          \"score\": 12.5,\n          \"len\": 358\n        },\n        {\n          \"index\": 155,\n          \"score\": 20.8,\n          \"len\": 17\n        },\n        {\n          \"index\": 156,\n          \"score\": 38.7,\n          \"len\": 352\n        },\n        {\n          \"index\": 157,\n          \"score\": 23.0,\n          \"len\": 59\n        },\n        {\n          \"index\": 158,\n          \"score\": 35.7,\n          \"len\": 327\n        },\n        {\n          \"index\": 159,\n          \"score\": 23.0,\n          \"len\": 71\n        },\n        {\n          \"index\": 160,\n          \"score\": 35.7,\n          \"len\": 365\n        },\n        {\n          \"index\": 161,\n          \"score\": 23.0,\n          \"len\": 67\n        }\n      ]\n    },\n    \"findings\": [\n      {\n        \"rule\": \"limitation_marker\",\n        \"label\": \"局限性表述\",\n        \"severity\": \"advisory\",\n        \"advice\": \"局限是证据透明度的一部分，保留事实；只把跨章节分散的表述集中到方法定位 1 处 + 结论边界 1 处。\",\n        \"match\": \"Limitation\",\n        \"offset\": 30519,\n        \"end\": 30529,\n        \"line\": 150,\n        \"paragraph\": 74\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆句。\",\n        \"match\": \"National work accident statistics are wi…\",\n        \"line\": 18,\n        \"paragraph\": 9,\n        \"offset\": 2041\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆句。\",\n        \"match\": \"This audit examines the full 1998-2025 a…\",\n        \"line\": 21,\n        \"paragraph\": 10,\n        \"offset\": 2532\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆句。\",\n        \"match\": \"Researchers using the series as an outco…\",\n        \"line\": 24,\n        \"paragraph\": 11,\n        \"offset\": 3054\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"Work accident statistics inform preventi…\",\n        \"line\": 28,\n        \"paragraph\": 13,\n        \"offset\": 3609\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆句。\",\n        \"match\": \"That use assumes the series measures a s…\",\n        \"line\": 30,\n        \"paragraph\": 14,\n        \"offset\": 4330\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"Indicator 1514 sits alongside related pr…\",\n        \"line\": 32,\n        \"paragraph\": 15,\n        \"offset\": 5014\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"We conducted a cross-source measurement …\",\n        \"line\": 40,\n        \"paragraph\": 19,\n        \"offset\": 6375\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"We retrieved and froze official products…\",\n        \"line\": 44,\n        \"paragraph\": 21,\n        \"offset\": 6846\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"The 1514 table has 10 rows. Five carry l…\",\n        \"line\": 48,\n        \"paragraph\": 23,\n        \"offset\": 7787\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"We define five outcomes: the count of nu…\",\n        \"line\": 50,\n        \"paragraph\": 24,\n        \"offset\": 8684\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆句。\",\n        \"match\": \"A1 parsed the table cell by cell. We cou…\",\n        \"line\": 54,\n        \"paragraph\": 26,\n        \"offset\": 9232\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆句。\",\n        \"match\": \"A2 calculated changes between endpoint y…\",\n        \"line\": 56,\n        \"paragraph\": 27,\n        \"offset\": 9585\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆句。\",\n        \"match\": \"A3 decomposed the 2024-2025 rate change …\",\n        \"line\": 58,\n        \"paragraph\": 28,\n        \"offset\": 9928\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆句。\",\n        \"match\": \"A4 summed the 10 industry rows and the s…\",\n        \"line\": 60,\n        \"paragraph\": 29,\n        \"offset\": 10308\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆句。\",\n        \"match\": \"A6 compared indicator 8102 with 1514. We…\",\n        \"line\": 64,\n        \"paragraph\": 31,\n        \"offset\": 10793\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆句。\",\n        \"match\": \"We used the historical reports to examin…\",\n        \"line\": 70,\n        \"paragraph\": 34,\n        \"offset\": 11451\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆句。\",\n        \"match\": \"Extraction used Python 3.14. The main bu…\",\n        \"line\": 72,\n        \"paragraph\": 35,\n        \"offset\": 11810\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"The author designed the audit, froze the…\",\n        \"line\": 74,\n        \"paragraph\": 36,\n        \"offset\": 12271\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"The table contained 280 cells, of which …\",\n        \"line\": 80,\n        \"paragraph\": 39,\n        \"offset\": 12776\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"Historical reports clarified part of thi…\",\n        \"line\": 82,\n        \"paragraph\": 40,\n        \"offset\": 13467\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"The 2003 printed death change of 10.9% c…\",\n        \"line\": 84,\n        \"paragraph\": 41,\n        \"offset\": 14226\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"The overall injury rate was 0.68% in 199…\",\n        \"line\": 88,\n        \"paragraph\": 43,\n        \"offset\": 15279\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"Deaths and disease cases diverged. Death…\",\n        \"line\": 90,\n        \"paragraph\": 44,\n        \"offset\": 15852\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"The choice of window changed the directi…\",\n        \"line\": 92,\n        \"paragraph\": 45,\n        \"offset\": 16303\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"In 2025 there were 147,130 victims, comp…\",\n        \"line\": 96,\n        \"paragraph\": 47,\n        \"offset\": 16945\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"The components moved differently. Accide…\",\n        \"line\": 98,\n        \"paragraph\": 48,\n        \"offset\": 17727\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"Recomputation by establishment size loca…\",\n        \"line\": 100,\n        \"paragraph\": 49,\n        \"offset\": 18156\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"The 10 industry rows summed to 22,597,77…\",\n        \"line\": 104,\n        \"paragraph\": 51,\n        \"offset\": 18744\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆句。\",\n        \"match\": \"The 2025 annual report footnote states t…\",\n        \"line\": 106,\n        \"paragraph\": 52,\n        \"offset\": 19305\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"Industry figures for 2025 varied widely.…\",\n        \"line\": 108,\n        \"paragraph\": 53,\n        \"offset\": 19790\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"The 1514 page lists six comparability li…\",\n        \"line\": 112,\n        \"paragraph\": 55,\n        \"offset\": 20504\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"The 2014 change did not produce a positi…\",\n        \"line\": 114,\n        \"paragraph\": 56,\n        \"offset\": 21049\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"The 2018 change was followed by a 12.50%…\",\n        \"line\": 116,\n        \"paragraph\": 57,\n        \"offset\": 21673\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"Indicator 8102 defines the occupational …\",\n        \"line\": 120,\n        \"paragraph\": 59,\n        \"offset\": 22649\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"The 1514 webpage narrative was out of st…\",\n        \"line\": 122,\n        \"paragraph\": 60,\n        \"offset\": 23413\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"This audit examined the 1998-2025 annual…\",\n        \"line\": 128,\n        \"paragraph\": 63,\n        \"offset\": 24214\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆句。\",\n        \"match\": \"Earlier Korean analyses described injury…\",\n        \"line\": 132,\n        \"paragraph\": 65,\n        \"offset\": 25260\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆句。\",\n        \"match\": \"Orellana et al. used capture-recapture m…\",\n        \"line\": 134,\n        \"paragraph\": 66,\n        \"offset\": 25933\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"The 156,660 insured-worker gap is a meas…\",\n        \"line\": 138,\n        \"paragraph\": 68,\n        \"offset\": 26582\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"The 2018 increase has several possible e…\",\n        \"line\": 140,\n        \"paragraph\": 69,\n        \"offset\": 27533\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"The 2003 cell is a narrower problem. The…\",\n        \"line\": 142,\n        \"paragraph\": 70,\n        \"offset\": 28371\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"The results support five reading rules. …\",\n        \"line\": 146,\n        \"paragraph\": 72,\n        \"offset\": 29280\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆句。\",\n        \"match\": \"For researchers, these rules affect stud…\",\n        \"line\": 148,\n        \"paragraph\": 73,\n        \"offset\": 30078\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"This study audits aggregate tables and c…\",\n        \"line\": 152,\n        \"paragraph\": 75,\n        \"offset\": 30532\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"South Korea's 1998-2025 work accident se…\",\n        \"line\": 156,\n        \"paragraph\": 77,\n        \"offset\": 31521\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"Note: Values are printed values from the…\",\n        \"line\": 225,\n        \"paragraph\": 95,\n        \"offset\": 39352\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"Note: The 2024 insured denominator for t…\",\n        \"line\": 249,\n        \"paragraph\": 98,\n        \"offset\": 41614\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆句。\",\n        \"match\": \"Note: Accident victims rose by 12.60%, d…\",\n        \"line\": 259,\n        \"paragraph\": 101,\n        \"offset\": 43103\n      }\n    ],\n    \"suppressed\": [\n      {\n        \"rule\": \"hedge\",\n        \"label\": \"对冲词密度\",\n        \"count\": 12,\n        \"per_1000\": 0.27,\n        \"reason\": \"未达密度门控（单次/低频不处理）\"\n      },\n      {\n        \"rule\": \"transitions\",\n        \"label\": \"过渡词密度\",\n        \"count\": 1,\n        \"per_1000\": 0.02,\n        \"reason\": \"未达密度门控\"\n      }\n    ]\n  }\n]\n",
+        "stderr": ""
+      },
+      "writing_gate_json": [
+        {
+          "file": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-韩国工作事故统计测量审计\\Manuscript_draft_v0.5.md",
+          "chars": 44733,
+          "level": "PASS",
+          "reason": "无阻断项、无警告项",
+          "ai": {
+            "available": true,
+            "ai_score": 35.8,
+            "risk": "low",
+            "paragraphs": [
+              {
+                "index": 0,
+                "score": 50.7,
+                "len": 143
+              },
+              {
+                "index": 1,
+                "score": 13.4,
+                "len": 11
+              },
+              {
+                "index": 2,
+                "score": 45.7,
+                "len": 217
+              },
+              {
+                "index": 3,
+                "score": 42.5,
+                "len": 360
+              },
+              {
+                "index": 4,
+                "score": 38.9,
+                "len": 902
+              },
+              {
+                "index": 5,
+                "score": 43.5,
+                "len": 262
+              },
+              {
+                "index": 6,
+                "score": 49.7,
+                "len": 75
+              },
+              {
+                "index": 7,
+                "score": 18.3,
+                "len": 15
+              },
+              {
+                "index": 8,
+                "score": 36.7,
+                "len": 39
+              },
+              {
+                "index": 9,
+                "score": 33.3,
+                "len": 464
+              },
+              {
+                "index": 10,
+                "score": 29.3,
+                "len": 24
+              },
+              {
+                "index": 11,
+                "score": 11.8,
+                "len": 459
+              },
+              {
+                "index": 12,
+                "score": 49.7,
+                "len": 60
+              },
+              {
+                "index": 13,
+                "score": 18.9,
+                "len": 536
+              },
+              {
+                "index": 14,
+                "score": 18.3,
+                "len": 15
+              },
+              {
+                "index": 15,
+                "score": 8.5,
+                "len": 719
+              },
+              {
+                "index": 16,
+                "score": 11.9,
+                "len": 682
+              },
+              {
+                "index": 17,
+                "score": 9.0,
+                "len": 673
+              },
+              {
+                "index": 18,
+                "score": 12.4,
+                "len": 640
+              },
+              {
+                "index": 19,
+                "score": 12.2,
+                "len": 10
+              },
+              {
+                "index": 20,
+                "score": 44.7,
+                "len": 30
+              },
+              {
+                "index": 21,
+                "score": 9.6,
+                "len": 434
+              },
+              {
+                "index": 22,
+                "score": 44.7,
+                "len": 33
+              },
+              {
+                "index": 23,
+                "score": 9.0,
+                "len": 901
+              },
+              {
+                "index": 24,
+                "score": 44.7,
+                "len": 36
+              },
+              {
+                "index": 25,
+                "score": 11.5,
+                "len": 895
+              },
+              {
+                "index": 26,
+                "score": 19.0,
+                "len": 524
+              },
+              {
+                "index": 27,
+                "score": 24.4,
+                "len": 20
+              },
+              {
+                "index": 28,
+                "score": 10.0,
+                "len": 351
+              },
+              {
+                "index": 29,
+                "score": 9.6,
+                "len": 341
+              },
+              {
+                "index": 30,
+                "score": 25.5,
+                "len": 378
+              },
+              {
+                "index": 31,
+                "score": 24.3,
+                "len": 273
+              },
+              {
+                "index": 32,
+                "score": 15.0,
+                "len": 208
+              },
+              {
+                "index": 33,
+                "score": 15.7,
+                "len": 351
+              },
+              {
+                "index": 34,
+                "score": 19.0,
+                "len": 251
+              },
+              {
+                "index": 35,
+                "score": 49.7,
+                "len": 50
+              },
+              {
+                "index": 36,
+                "score": 15.7,
+                "len": 357
+              },
+              {
+                "index": 37,
+                "score": 9.0,
+                "len": 459
+              },
+              {
+                "index": 38,
+                "score": 12.5,
+                "len": 434
+              },
+              {
+                "index": 39,
+                "score": 12.2,
+                "len": 10
+              },
+              {
+                "index": 40,
+                "score": 49.7,
+                "len": 55
+              },
+              {
+                "index": 41,
+                "score": 11.7,
+                "len": 689
+              },
+              {
+                "index": 42,
+                "score": 14.7,
+                "len": 757
+              },
+              {
+                "index": 43,
+                "score": 11.3,
+                "len": 991
+              },
+              {
+                "index": 44,
+                "score": 49.7,
+                "len": 58
+              },
+              {
+                "index": 45,
+                "score": 17.9,
+                "len": 571
+              },
+              {
+                "index": 46,
+                "score": 6.4,
+                "len": 449
+              },
+              {
+                "index": 47,
+                "score": 16.1,
+                "len": 586
+              },
+              {
+                "index": 48,
+                "score": 49.7,
+                "len": 52
+              },
+              {
+                "index": 49,
+                "score": 18.4,
+                "len": 780
+              },
+              {
+                "index": 50,
+                "score": 13.8,
+                "len": 427
+              },
+              {
+                "index": 51,
+                "score": 22.7,
+                "len": 538
+              },
+              {
+                "index": 52,
+                "score": 49.7,
+                "len": 46
+              },
+              {
+                "index": 53,
+                "score": 28.3,
+                "len": 559
+              },
+              {
+                "index": 54,
+                "score": 11.7,
+                "len": 483
+              },
+              {
+                "index": 55,
+                "score": 33.9,
+                "len": 670
+              },
+              {
+                "index": 56,
+                "score": 49.7,
+                "len": 40
+              },
+              {
+                "index": 57,
+                "score": 10.5,
+                "len": 543
+              },
+              {
+                "index": 58,
+                "score": 11.1,
+                "len": 622
+              },
+              {
+                "index": 59,
+                "score": 11.9,
+                "len": 910
+              },
+              {
+                "index": 60,
+                "score": 49.7,
+                "len": 62
+              },
+              {
+                "index": 61,
+                "score": 14.1,
+                "len": 762
+              },
+              {
+                "index": 62,
+                "score": 15.4,
+                "len": 760
+              },
+              {
+                "index": 63,
+                "score": 15.9,
+                "len": 13
+              },
+              {
+                "index": 64,
+                "score": 26.9,
+                "len": 22
+              },
+              {
+                "index": 65,
+                "score": 10.5,
+                "len": 1013
+              },
+              {
+                "index": 66,
+                "score": 35.4,
+                "len": 29
+              },
+              {
+                "index": 67,
+                "score": 17.9,
+                "len": 671
+              },
+              {
+                "index": 68,
+                "score": 8.0,
+                "len": 591
+              },
+              {
+                "index": 69,
+                "score": 49.7,
+                "len": 54
+              },
+              {
+                "index": 70,
+                "score": 5.4,
+                "len": 949
+              },
+              {
+                "index": 71,
+                "score": 18.0,
+                "len": 836
+              },
+              {
+                "index": 72,
+                "score": 16.6,
+                "len": 862
+              },
+              {
+                "index": 73,
+                "score": 49.7,
+                "len": 43
+              },
+              {
+                "index": 74,
+                "score": 11.0,
+                "len": 796
+              },
+              {
+                "index": 75,
+                "score": 18.0,
+                "len": 435
+              },
+              {
+                "index": 76,
+                "score": 18.3,
+                "len": 15
+              },
+              {
+                "index": 77,
+                "score": 8.0,
+                "len": 971
+              },
+              {
+                "index": 78,
+                "score": 17.1,
+                "len": 14
+              },
+              {
+                "index": 79,
+                "score": 12.9,
+                "len": 937
+              },
+              {
+                "index": 80,
+                "score": 18.3,
+                "len": 15
+              },
+              {
+                "index": 81,
+                "score": 52.5,
+                "len": 168
+              },
+              {
+                "index": 82,
+                "score": 33.8,
+                "len": 436
+              },
+              {
+                "index": 83,
+                "score": 50.7,
+                "len": 118
+              },
+              {
+                "index": 84,
+                "score": 44.7,
+                "len": 38
+              },
+              {
+                "index": 85,
+                "score": 41.7,
+                "len": 50
+              },
+              {
+                "index": 86,
+                "score": 50.7,
+                "len": 169
+              },
+              {
+                "index": 87,
+                "score": 31.8,
+                "len": 26
+              },
+              {
+                "index": 88,
+                "score": 55.6,
+                "len": 273
+              },
+              {
+                "index": 89,
+                "score": 41.7,
+                "len": 91
+              },
+              {
+                "index": 90,
+                "score": 15.9,
+                "len": 13
+              },
+              {
+                "index": 91,
+                "score": 13.0,
+                "len": 162
+              },
+              {
+                "index": 92,
+                "score": 13.0,
+                "len": 189
+              },
+              {
+                "index": 93,
+                "score": 8.0,
+                "len": 207
+              },
+              {
+                "index": 94,
+                "score": 8.0,
+                "len": 235
+              },
+              {
+                "index": 95,
+                "score": 8.0,
+                "len": 260
+              },
+              {
+                "index": 96,
+                "score": 8.0,
+                "len": 292
+              },
+              {
+                "index": 97,
+                "score": 8.0,
+                "len": 258
+              },
+              {
+                "index": 98,
+                "score": 13.0,
+                "len": 161
+              },
+              {
+                "index": 99,
+                "score": 8.0,
+                "len": 266
+              },
+              {
+                "index": 100,
+                "score": 12.0,
+                "len": 267
+              },
+              {
+                "index": 101,
+                "score": 12.5,
+                "len": 237
+              },
+              {
+                "index": 102,
+                "score": 12.0,
+                "len": 265
+              },
+              {
+                "index": 103,
+                "score": 12.0,
+                "len": 264
+              },
+              {
+                "index": 104,
+                "score": 12.0,
+                "len": 244
+              },
+              {
+                "index": 105,
+                "score": 25.0,
+                "len": 158
+              },
+              {
+                "index": 106,
+                "score": 25.0,
+                "len": 158
+              },
+              {
+                "index": 107,
+                "score": 11.0,
+                "len": 9
+              },
+              {
+                "index": 108,
+                "score": 43.0,
+                "len": 54
+              },
+              {
+                "index": 109,
+                "score": 23.0,
+                "len": 60
+              },
+              {
+                "index": 110,
+                "score": 24.0,
+                "len": 153
+              },
+              {
+                "index": 111,
+                "score": 24.0,
+                "len": 149
+              },
+              {
+                "index": 112,
+                "score": 24.0,
+                "len": 158
+              },
+              {
+                "index": 113,
+                "score": 23.0,
+                "len": 121
+              },
+              {
+                "index": 114,
+                "score": 23.0,
+                "len": 123
+              },
+              {
+                "index": 115,
+                "score": 23.0,
+                "len": 127
+              },
+              {
+                "index": 116,
+                "score": 18.0,
+                "len": 206
+              },
+              {
+                "index": 117,
+                "score": 39.7,
+                "len": 67
+              },
+              {
+                "index": 118,
+                "score": 23.0,
+                "len": 122
+              },
+              {
+                "index": 119,
+                "score": 53.0,
+                "len": 45
+              },
+              {
+                "index": 120,
+                "score": 53.0,
+                "len": 45
+              },
+              {
+                "index": 121,
+                "score": 53.0,
+                "len": 45
+              },
+              {
+                "index": 122,
+                "score": 53.0,
+                "len": 45
+              },
+              {
+                "index": 123,
+                "score": 53.0,
+                "len": 45
+              },
+              {
+                "index": 124,
+                "score": 53.0,
+                "len": 45
+              },
+              {
+                "index": 125,
+                "score": 53.0,
+                "len": 46
+              },
+              {
+                "index": 126,
+                "score": 53.0,
+                "len": 46
+              },
+              {
+                "index": 127,
+                "score": 53.0,
+                "len": 46
+              },
+              {
+                "index": 128,
+                "score": 18.5,
+                "len": 913
+              },
+              {
+                "index": 129,
+                "score": 39.7,
+                "len": 81
+              },
+              {
+                "index": 130,
+                "score": 23.0,
+                "len": 42
+              },
+              {
+                "index": 131,
+                "score": 23.0,
+                "len": 53
+              },
+              {
+                "index": 132,
+                "score": 23.0,
+                "len": 71
+              },
+              {
+                "index": 133,
+                "score": 23.0,
+                "len": 86
+              },
+              {
+                "index": 134,
+                "score": 23.0,
+                "len": 76
+              },
+              {
+                "index": 135,
+                "score": 18.0,
+                "len": 37
+              },
+              {
+                "index": 136,
+                "score": 23.0,
+                "len": 42
+              },
+              {
+                "index": 137,
+                "score": 18.0,
+                "len": 39
+              },
+              {
+                "index": 138,
+                "score": 23.0,
+                "len": 124
+              },
+              {
+                "index": 139,
+                "score": 23.0,
+                "len": 82
+              },
+              {
+                "index": 140,
+                "score": 23.0,
+                "len": 92
+              },
+              {
+                "index": 141,
+                "score": 23.0,
+                "len": 88
+              },
+              {
+                "index": 142,
+                "score": 23.0,
+                "len": 58
+              },
+              {
+                "index": 143,
+                "score": 23.0,
+                "len": 66
+              },
+              {
+                "index": 144,
+                "score": 23.0,
+                "len": 64
+              },
+              {
+                "index": 145,
+                "score": 23.0,
+                "len": 61
+              },
+              {
+                "index": 146,
+                "score": 23.0,
+                "len": 71
+              },
+              {
+                "index": 147,
+                "score": 23.0,
+                "len": 72
+              },
+              {
+                "index": 148,
+                "score": 20.4,
+                "len": 778
+              },
+              {
+                "index": 149,
+                "score": 47.7,
+                "len": 49
+              },
+              {
+                "index": 150,
+                "score": 23.0,
+                "len": 86
+              },
+              {
+                "index": 151,
+                "score": 23.0,
+                "len": 173
+              },
+              {
+                "index": 152,
+                "score": 23.0,
+                "len": 173
+              },
+              {
+                "index": 153,
+                "score": 23.0,
+                "len": 193
+              },
+              {
+                "index": 154,
+                "score": 12.5,
+                "len": 358
+              },
+              {
+                "index": 155,
+                "score": 20.8,
+                "len": 17
+              },
+              {
+                "index": 156,
+                "score": 38.7,
+                "len": 352
+              },
+              {
+                "index": 157,
+                "score": 23.0,
+                "len": 59
+              },
+              {
+                "index": 158,
+                "score": 35.7,
+                "len": 327
+              },
+              {
+                "index": 159,
+                "score": 23.0,
+                "len": 71
+              },
+              {
+                "index": 160,
+                "score": 35.7,
+                "len": 365
+              },
+              {
+                "index": 161,
+                "score": 23.0,
+                "len": 67
+              }
+            ]
+          },
+          "findings": [
+            {
+              "rule": "limitation_marker",
+              "label": "局限性表述",
+              "severity": "advisory",
+              "advice": "局限是证据透明度的一部分，保留事实；只把跨章节分散的表述集中到方法定位 1 处 + 结论边界 1 处。",
+              "match": "Limitation",
+              "offset": 30519,
+              "end": 30529,
+              "line": 150,
+              "paragraph": 74
+            },
+            {
+              "rule": "long_sentence",
+              "label": "超长句",
+              "severity": "advisory",
+              "advice": "拆句。",
+              "match": "National work accident statistics are wi…",
+              "line": 18,
+              "paragraph": 9,
+              "offset": 2041
+            },
+            {
+              "rule": "long_sentence",
+              "label": "超长句",
+              "severity": "advisory",
+              "advice": "拆句。",
+              "match": "This audit examines the full 1998-2025 a…",
+              "line": 21,
+              "paragraph": 10,
+              "offset": 2532
+            },
+            {
+              "rule": "long_sentence",
+              "label": "超长句",
+              "severity": "advisory",
+              "advice": "拆句。",
+              "match": "Researchers using the series as an outco…",
+              "line": 24,
+              "paragraph": 11,
+              "offset": 3054
+            },
+            {
+              "rule": "long_sentence",
+              "label": "超长句",
+              "severity": "advisory",
+              "advice": "拆成 2-3 个短句，主谓宾显性化。",
+              "match": "Work accident statistics inform preventi…",
+              "line": 28,
+              "paragraph": 13,
+              "offset": 3609
+            },
+            {
+              "rule": "long_sentence",
+              "label": "超长句",
+              "severity": "advisory",
+              "advice": "拆句。",
+              "match": "That use assumes the series measures a s…",
+              "line": 30,
+              "paragraph": 14,
+              "offset": 4330
+            },
+            {
+              "rule": "long_sentence",
+              "label": "超长句",
+              "severity": "advisory",
+              "advice": "拆成 2-3 个短句，主谓宾显性化。",
+              "match": "Indicator 1514 sits alongside related pr…",
+              "line": 32,
+              "paragraph": 15,
+              "offset": 5014
+            },
+            {
+              "rule": "long_sentence",
+              "label": "超长句",
+              "severity": "advisory",
+              "advice": "拆成 2-3 个短句，主谓宾显性化。",
+              "match": "We conducted a cross-source measurement …",
+              "line": 40,
+              "paragraph": 19,
+              "offset": 6375
+            },
+            {
+              "rule": "long_sentence",
+              "label": "超长句",
+              "severity": "advisory",
+              "advice": "拆成 2-3 个短句，主谓宾显性化。",
+              "match": "We retrieved and froze official products…",
+              "line": 44,
+              "paragraph": 21,
+              "offset": 6846
+            },
+            {
+              "rule": "long_sentence",
+              "label": "超长句",
+              "severity": "advisory",
+              "advice": "拆成 2-3 个短句，主谓宾显性化。",
+              "match": "The 1514 table has 10 rows. Five carry l…",
+              "line": 48,
+              "paragraph": 23,
+              "offset": 7787
+            },
+            {
+              "rule": "long_sentence",
+              "label": "超长句",
+              "severity": "advisory",
+              "advice": "拆成 2-3 个短句，主谓宾显性化。",
+              "match": "We define five outcomes: the count of nu…",
+              "line": 50,
+              "paragraph": 24,
+              "offset": 8684
+            },
+            {
+              "rule": "long_sentence",
+              "label": "超长句",
+              "severity": "advisory",
+              "advice": "拆句。",
+              "match": "A1 parsed the table cell by cell. We cou…",
+              "line": 54,
+              "paragraph": 26,
+              "offset": 9232
+            },
+            {
+              "rule": "long_sentence",
+              "label": "超长句",
+              "severity": "advisory",
+              "advice": "拆句。",
+              "match": "A2 calculated changes between endpoint y…",
+              "line": 56,
+              "paragraph": 27,
+              "offset": 9585
+            },
+            {
+              "rule": "long_sentence",
+              "label": "超长句",
+              "severity": "advisory",
+              "advice": "拆句。",
+              "match": "A3 decomposed the 2024-2025 rate change …",
+              "line": 58,
+              "paragraph": 28,
+              "offset": 9928
+            },
+            {
+              "rule": "long_sentence",
+              "label": "超长句",
+              "severity": "advisory",
+              "advice": "拆句。",
+              "match": "A4 summed the 10 industry rows and the s…",
+              "line": 60,
+              "paragraph": 29,
+              "offset": 10308
+            },
+            {
+              "rule": "long_sentence",
+              "label": "超长句",
+              "severity": "advisory",
+              "advice": "拆句。",
+              "match": "A6 compared indicator 8102 with 1514. We…",
+              "line": 64,
+              "paragraph": 31,
+              "offset": 10793
+            },
+            {
+              "rule": "long_sentence",
+              "label": "超长句",
+              "severity": "advisory",
+              "advice": "拆句。",
+              "match": "We used the historical reports to examin…",
+              "line": 70,
+              "paragraph": 34,
+              "offset": 11451
+            },
+            {
+              "rule": "long_sentence",
+              "label": "超长句",
+              "severity": "advisory",
+              "advice": "拆句。",
+              "match": "Extraction used Python 3.14. The main bu…",
+              "line": 72,
+              "paragraph": 35,
+              "offset": 11810
+            },
+            {
+              "rule": "long_sentence",
+              "label": "超长句",
+              "severity": "advisory",
+              "advice": "拆成 2-3 个短句，主谓宾显性化。",
+              "match": "The author designed the audit, froze the…",
+              "line": 74,
+              "paragraph": 36,
+              "offset": 12271
+            },
+            {
+              "rule": "long_sentence",
+              "label": "超长句",
+              "severity": "advisory",
+              "advice": "拆成 2-3 个短句，主谓宾显性化。",
+              "match": "The table contained 280 cells, of which …",
+              "line": 80,
+              "paragraph": 39,
+              "offset": 12776
+            },
+            {
+              "rule": "long_sentence",
+              "label": "超长句",
+              "severity": "advisory",
+              "advice": "拆成 2-3 个短句，主谓宾显性化。",
+              "match": "Historical reports clarified part of thi…",
+              "line": 82,
+              "paragraph": 40,
+              "offset": 13467
+            },
+            {
+              "rule": "long_sentence",
+              "label": "超长句",
+              "severity": "advisory",
+              "advice": "拆成 2-3 个短句，主谓宾显性化。",
+              "match": "The 2003 printed death change of 10.9% c…",
+              "line": 84,
+              "paragraph": 41,
+              "offset": 14226
+            },
+            {
+              "rule": "long_sentence",
+              "label": "超长句",
+              "severity": "advisory",
+              "advice": "拆成 2-3 个短句，主谓宾显性化。",
+              "match": "The overall injury rate was 0.68% in 199…",
+              "line": 88,
+              "paragraph": 43,
+              "offset": 15279
+            },
+            {
+              "rule": "long_sentence",
+              "label": "超长句",
+              "severity": "advisory",
+              "advice": "拆成 2-3 个短句，主谓宾显性化。",
+              "match": "Deaths and disease cases diverged. Death…",
+              "line": 90,
+              "paragraph": 44,
+              "offset": 15852
+            },
+            {
+              "rule": "long_sentence",
+              "label": "超长句",
+              "severity": "advisory",
+              "advice": "拆成 2-3 个短句，主谓宾显性化。",
+              "match": "The choice of window changed the directi…",
+              "line": 92,
+              "paragraph": 45,
+              "offset": 16303
+            },
+            {
+              "rule": "long_sentence",
+              "label": "超长句",
+              "severity": "advisory",
+              "advice": "拆成 2-3 个短句，主谓宾显性化。",
+              "match": "In 2025 there were 147,130 victims, comp…",
+              "line": 96,
+              "paragraph": 47,
+              "offset": 16945
+            },
+            {
+              "rule": "long_sentence",
+              "label": "超长句",
+              "severity": "advisory",
+              "advice": "拆成 2-3 个短句，主谓宾显性化。",
+              "match": "The components moved differently. Accide…",
+              "line": 98,
+              "paragraph": 48,
+              "offset": 17727
+            },
+            {
+              "rule": "long_sentence",
+              "label": "超长句",
+              "severity": "advisory",
+              "advice": "拆成 2-3 个短句，主谓宾显性化。",
+              "match": "Recomputation by establishment size loca…",
+              "line": 100,
+              "paragraph": 49,
+              "offset": 18156
+            },
+            {
+              "rule": "long_sentence",
+              "label": "超长句",
+              "severity": "advisory",
+              "advice": "拆成 2-3 个短句，主谓宾显性化。",
+              "match": "The 10 industry rows summed to 22,597,77…",
+              "line": 104,
+              "paragraph": 51,
+              "offset": 18744
+            },
+            {
+              "rule": "long_sentence",
+              "label": "超长句",
+              "severity": "advisory",
+              "advice": "拆句。",
+              "match": "The 2025 annual report footnote states t…",
+              "line": 106,
+              "paragraph": 52,
+              "offset": 19305
+            },
+            {
+              "rule": "long_sentence",
+              "label": "超长句",
+              "severity": "advisory",
+              "advice": "拆成 2-3 个短句，主谓宾显性化。",
+              "match": "Industry figures for 2025 varied widely.…",
+              "line": 108,
+              "paragraph": 53,
+              "offset": 19790
+            },
+            {
+              "rule": "long_sentence",
+              "label": "超长句",
+              "severity": "advisory",
+              "advice": "拆成 2-3 个短句，主谓宾显性化。",
+              "match": "The 1514 page lists six comparability li…",
+              "line": 112,
+              "paragraph": 55,
+              "offset": 20504
+            },
+            {
+              "rule": "long_sentence",
+              "label": "超长句",
+              "severity": "advisory",
+              "advice": "拆成 2-3 个短句，主谓宾显性化。",
+              "match": "The 2014 change did not produce a positi…",
+              "line": 114,
+              "paragraph": 56,
+              "offset": 21049
+            },
+            {
+              "rule": "long_sentence",
+              "label": "超长句",
+              "severity": "advisory",
+              "advice": "拆成 2-3 个短句，主谓宾显性化。",
+              "match": "The 2018 change was followed by a 12.50%…",
+              "line": 116,
+              "paragraph": 57,
+              "offset": 21673
+            },
+            {
+              "rule": "long_sentence",
+              "label": "超长句",
+              "severity": "advisory",
+              "advice": "拆成 2-3 个短句，主谓宾显性化。",
+              "match": "Indicator 8102 defines the occupational …",
+              "line": 120,
+              "paragraph": 59,
+              "offset": 22649
+            },
+            {
+              "rule": "long_sentence",
+              "label": "超长句",
+              "severity": "advisory",
+              "advice": "拆成 2-3 个短句，主谓宾显性化。",
+              "match": "The 1514 webpage narrative was out of st…",
+              "line": 122,
+              "paragraph": 60,
+              "offset": 23413
+            },
+            {
+              "rule": "long_sentence",
+              "label": "超长句",
+              "severity": "advisory",
+              "advice": "拆成 2-3 个短句，主谓宾显性化。",
+              "match": "This audit examined the 1998-2025 annual…",
+              "line": 128,
+              "paragraph": 63,
+              "offset": 24214
+            },
+            {
+              "rule": "long_sentence",
+              "label": "超长句",
+              "severity": "advisory",
+              "advice": "拆句。",
+              "match": "Earlier Korean analyses described injury…",
+              "line": 132,
+              "paragraph": 65,
+              "offset": 25260
+            },
+            {
+              "rule": "long_sentence",
+              "label": "超长句",
+              "severity": "advisory",
+              "advice": "拆句。",
+              "match": "Orellana et al. used capture-recapture m…",
+              "line": 134,
+              "paragraph": 66,
+              "offset": 25933
+            },
+            {
+              "rule": "long_sentence",
+              "label": "超长句",
+              "severity": "advisory",
+              "advice": "拆成 2-3 个短句，主谓宾显性化。",
+              "match": "The 156,660 insured-worker gap is a meas…",
+              "line": 138,
+              "paragraph": 68,
+              "offset": 26582
+            },
+            {
+              "rule": "long_sentence",
+              "label": "超长句",
+              "severity": "advisory",
+              "advice": "拆成 2-3 个短句，主谓宾显性化。",
+              "match": "The 2018 increase has several possible e…",
+              "line": 140,
+              "paragraph": 69,
+              "offset": 27533
+            },
+            {
+              "rule": "long_sentence",
+              "label": "超长句",
+              "severity": "advisory",
+              "advice": "拆成 2-3 个短句，主谓宾显性化。",
+              "match": "The 2003 cell is a narrower problem. The…",
+              "line": 142,
+              "paragraph": 70,
+              "offset": 28371
+            },
+            {
+              "rule": "long_sentence",
+              "label": "超长句",
+              "severity": "advisory",
+              "advice": "拆成 2-3 个短句，主谓宾显性化。",
+              "match": "The results support five reading rules. …",
+              "line": 146,
+              "paragraph": 72,
+              "offset": 29280
+            },
+            {
+              "rule": "long_sentence",
+              "label": "超长句",
+              "severity": "advisory",
+              "advice": "拆句。",
+              "match": "For researchers, these rules affect stud…",
+              "line": 148,
+              "paragraph": 73,
+              "offset": 30078
+            },
+            {
+              "rule": "long_sentence",
+              "label": "超长句",
+              "severity": "advisory",
+              "advice": "拆成 2-3 个短句，主谓宾显性化。",
+              "match": "This study audits aggregate tables and c…",
+              "line": 152,
+              "paragraph": 75,
+              "offset": 30532
+            },
+            {
+              "rule": "long_sentence",
+              "label": "超长句",
+              "severity": "advisory",
+              "advice": "拆成 2-3 个短句，主谓宾显性化。",
+              "match": "South Korea's 1998-2025 work accident se…",
+              "line": 156,
+              "paragraph": 77,
+              "offset": 31521
+            },
+            {
+              "rule": "long_sentence",
+              "label": "超长句",
+              "severity": "advisory",
+              "advice": "拆成 2-3 个短句，主谓宾显性化。",
+              "match": "Note: Values are printed values from the…",
+              "line": 225,
+              "paragraph": 95,
+              "offset": 39352
+            },
+            {
+              "rule": "long_sentence",
+              "label": "超长句",
+              "severity": "advisory",
+              "advice": "拆成 2-3 个短句，主谓宾显性化。",
+              "match": "Note: The 2024 insured denominator for t…",
+              "line": 249,
+              "paragraph": 98,
+              "offset": 41614
+            },
+            {
+              "rule": "long_sentence",
+              "label": "超长句",
+              "severity": "advisory",
+              "advice": "拆句。",
+              "match": "Note: Accident victims rose by 12.60%, d…",
+              "line": 259,
+              "paragraph": 101,
+              "offset": 43103
+            }
+          ],
+          "suppressed": [
+            {
+              "rule": "hedge",
+              "label": "对冲词密度",
+              "count": 12,
+              "per_1000": 0.27,
+              "reason": "未达密度门控（单次/低频不处理）"
+            },
+            {
+              "rule": "transitions",
+              "label": "过渡词密度",
+              "count": 1,
+              "per_1000": 0.02,
+              "reason": "未达密度门控"
+            }
+          ]
+        }
+      ]
+    },
+    "strobe_v5": {
+      "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-韩国工作事故统计测量审计\\STROBE_checklist_en_v5_Korea.md",
+      "bytes": 12045,
+      "writing_check": {
+        "cmd": [
+          "C:\\Python314\\python.exe",
+          "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\_ops\\scripts\\writing_check.py",
+          "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-韩国工作事故统计测量审计\\STROBE_checklist_en_v5_Korea.md"
+        ],
+        "returncode": 0,
+        "stdout": "字数: 10206\n引号对数: 0\n破折号: 0 (要求 0)\n分号: 0 (要求 0)\n省略号: 0 (上限 5)\nAI腔词: 无\n结论: 通过\n",
+        "stderr": ""
+      },
+      "gate_text_raw": {
+        "cmd": [
+          "C:\\Python314\\python.exe",
+          "C:\\Users\\ThinkBook\\.dsh\\skills\\submission-gate\\scripts\\gate_text.py",
+          "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-韩国工作事故统计测量审计\\STROBE_checklist_en_v5_Korea.md",
+          "--json"
+        ],
+        "returncode": 0,
+        "stdout": "{\n \"ok\": true,\n \"target\": \"C:\\\\Users\\\\ThinkBook\\\\Desktop\\\\MyAIWork\\\\论文流水线\\\\阶段3-B-韩国工作事故统计测量审计\\\\STROBE_checklist_en_v5_Korea.md\",\n \"kind\": \"md\",\n \"chars\": 12045,\n \"fail\": 0,\n \"warn\": 0,\n \"findings\": [],\n \"seed_claims\": []\n}\n",
+        "stderr": ""
+      },
+      "gate_text_json": {
+        "ok": true,
+        "target": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-韩国工作事故统计测量审计\\STROBE_checklist_en_v5_Korea.md",
+        "kind": "md",
+        "chars": 12045,
+        "fail": 0,
+        "warn": 0,
+        "findings": [],
+        "seed_claims": []
+      },
+      "writing_gate_raw": {
+        "cmd": [
+          "C:\\Python314\\python.exe",
+          "C:\\Users\\ThinkBook\\.dsh\\tools\\writing-gate\\writing-gate.py",
+          "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-韩国工作事故统计测量审计\\STROBE_checklist_en_v5_Korea.md",
+          "--json"
+        ],
+        "returncode": 0,
+        "stdout": "[\n  {\n    \"file\": \"C:\\\\Users\\\\ThinkBook\\\\Desktop\\\\MyAIWork\\\\论文流水线\\\\阶段3-B-韩国工作事故统计测量审计\\\\STROBE_checklist_en_v5_Korea.md\",\n    \"chars\": 12045,\n    \"level\": \"PASS_WITH_WARN\",\n    \"reason\": \"AI 率 60.2 偏高（警告阈值 60）\",\n    \"ai\": {\n      \"available\": true,\n      \"ai_score\": 60.2,\n      \"risk\": \"low\",\n      \"paragraphs\": [\n        {\n          \"index\": 0,\n          \"score\": 49.7,\n          \"len\": 106\n        },\n        {\n          \"index\": 1,\n          \"score\": 8.0,\n          \"len\": 292\n        },\n        {\n          \"index\": 2,\n          \"score\": 8.5,\n          \"len\": 673\n        },\n        {\n          \"index\": 3,\n          \"score\": 23.0,\n          \"len\": 87\n        },\n        {\n          \"index\": 4,\n          \"score\": 19.0,\n          \"len\": 276\n        },\n        {\n          \"index\": 5,\n          \"score\": 19.0,\n          \"len\": 233\n        },\n        {\n          \"index\": 6,\n          \"score\": 19.0,\n          \"len\": 254\n        },\n        {\n          \"index\": 7,\n          \"score\": 24.0,\n          \"len\": 182\n        },\n        {\n          \"index\": 8,\n          \"score\": 19.0,\n          \"len\": 237\n        },\n        {\n          \"index\": 9,\n          \"score\": 19.0,\n          \"len\": 373\n        },\n        {\n          \"index\": 10,\n          \"score\": 19.0,\n          \"len\": 375\n        },\n        {\n          \"index\": 11,\n          \"score\": 19.0,\n          \"len\": 388\n        },\n        {\n          \"index\": 12,\n          \"score\": 9.0,\n          \"len\": 426\n        },\n        {\n          \"index\": 13,\n          \"score\": 19.0,\n          \"len\": 389\n        },\n        {\n          \"index\": 14,\n          \"score\": 19.0,\n          \"len\": 292\n        },\n        {\n          \"index\": 15,\n          \"score\": 19.0,\n          \"len\": 225\n        },\n        {\n          \"index\": 16,\n          \"score\": 9.0,\n          \"len\": 412\n        },\n        {\n          \"index\": 17,\n          \"score\": 9.0,\n          \"len\": 317\n        },\n        {\n          \"index\": 18,\n          \"score\": 9.0,\n          \"len\": 316\n        },\n        {\n          \"index\": 19,\n          \"score\": 8.0,\n          \"len\": 320\n        },\n        {\n          \"index\": 20,\n          \"score\": 19.0,\n          \"len\": 303\n        },\n        {\n          \"index\": 21,\n          \"score\": 19.0,\n          \"len\": 350\n        },\n        {\n          \"index\": 22,\n          \"score\": 9.0,\n          \"len\": 341\n        },\n        {\n          \"index\": 23,\n          \"score\": 8.0,\n          \"len\": 306\n        },\n        {\n          \"index\": 24,\n          \"score\": 35.0,\n          \"len\": 188\n        },\n        {\n          \"index\": 25,\n          \"score\": 19.0,\n          \"len\": 264\n        },\n        {\n          \"index\": 26,\n          \"score\": 9.0,\n          \"len\": 239\n        },\n        {\n          \"index\": 27,\n          \"score\": 34.8,\n          \"len\": 275\n        },\n        {\n          \"index\": 28,\n          \"score\": 19.0,\n          \"len\": 257\n        },\n        {\n          \"index\": 29,\n          \"score\": 9.0,\n          \"len\": 218\n        },\n        {\n          \"index\": 30,\n          \"score\": 19.0,\n          \"len\": 310\n        },\n        {\n          \"index\": 31,\n          \"score\": 9.0,\n          \"len\": 271\n        },\n        {\n          \"index\": 32,\n          \"score\": 9.0,\n          \"len\": 332\n        },\n        {\n          \"index\": 33,\n          \"score\": 24.0,\n          \"len\": 181\n        },\n        {\n          \"index\": 34,\n          \"score\": 19.0,\n          \"len\": 412\n        },\n        {\n          \"index\": 35,\n          \"score\": 19.0,\n          \"len\": 445\n        },\n        {\n          \"index\": 36,\n          \"score\": 9.0,\n          \"len\": 331\n        },\n        {\n          \"index\": 37,\n          \"score\": 24.0,\n          \"len\": 180\n        },\n        {\n          \"index\": 38,\n          \"score\": 10.5,\n          \"len\": 604\n        }\n      ]\n    },\n    \"findings\": [\n      {\n        \"rule\": \"limitation_marker\",\n        \"label\": \"局限性表述\",\n        \"severity\": \"advisory\",\n        \"advice\": \"局限是证据透明度的一部分，保留事实；只把跨章节分散的表述集中到方法定位 1 处 + 结论边界 1 处。\",\n        \"match\": \"Limitation\",\n        \"offset\": 4449,\n        \"end\": 4459,\n        \"line\": 19,\n        \"paragraph\": 4\n      },\n      {\n        \"rule\": \"limitation_marker\",\n        \"label\": \"局限性表述\",\n        \"severity\": \"advisory\",\n        \"advice\": \"局限是证据透明度的一部分，保留事实；只把跨章节分散的表述集中到方法定位 1 处 + 结论边界 1 处。\",\n        \"match\": \"limitation\",\n        \"offset\": 10082,\n        \"end\": 10092,\n        \"line\": 39,\n        \"paragraph\": 4\n      },\n      {\n        \"rule\": \"limitation_marker\",\n        \"label\": \"局限性表述\",\n        \"severity\": \"advisory\",\n        \"advice\": \"局限是证据透明度的一部分，保留事实；只把跨章节分散的表述集中到方法定位 1 处 + 结论边界 1 处。\",\n        \"match\": \"Limitation\",\n        \"offset\": 10183,\n        \"end\": 10193,\n        \"line\": 39,\n        \"paragraph\": 4\n      },\n      {\n        \"rule\": \"limitation_marker\",\n        \"label\": \"局限性表述\",\n        \"severity\": \"advisory\",\n        \"advice\": \"局限是证据透明度的一部分，保留事实；只把跨章节分散的表述集中到方法定位 1 处 + 结论边界 1 处。\",\n        \"match\": \"Limitation\",\n        \"offset\": 10224,\n        \"end\": 10234,\n        \"line\": 39,\n        \"paragraph\": 4\n      },\n      {\n        \"rule\": \"limitation_marker\",\n        \"label\": \"局限性表述\",\n        \"severity\": \"advisory\",\n        \"advice\": \"局限是证据透明度的一部分，保留事实；只把跨章节分散的表述集中到方法定位 1 处 + 结论边界 1 处。\",\n        \"match\": \"limitation\",\n        \"offset\": 10561,\n        \"end\": 10571,\n        \"line\": 40,\n        \"paragraph\": 4\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"Reference: von Elm E, Altman DG, Egger M…\",\n        \"line\": 3,\n        \"paragraph\": 2,\n        \"offset\": 108\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"Note on the aggregate-table analogue of …\",\n        \"line\": 44,\n        \"paragraph\": 5,\n        \"offset\": 11440\n      }\n    ],\n    \"suppressed\": []\n  }\n]\n",
+        "stderr": ""
+      },
+      "writing_gate_json": [
+        {
+          "file": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-韩国工作事故统计测量审计\\STROBE_checklist_en_v5_Korea.md",
+          "chars": 12045,
+          "level": "PASS_WITH_WARN",
+          "reason": "AI 率 60.2 偏高（警告阈值 60）",
+          "ai": {
+            "available": true,
+            "ai_score": 60.2,
+            "risk": "low",
+            "paragraphs": [
+              {
+                "index": 0,
+                "score": 49.7,
+                "len": 106
+              },
+              {
+                "index": 1,
+                "score": 8.0,
+                "len": 292
+              },
+              {
+                "index": 2,
+                "score": 8.5,
+                "len": 673
+              },
+              {
+                "index": 3,
+                "score": 23.0,
+                "len": 87
+              },
+              {
+                "index": 4,
+                "score": 19.0,
+                "len": 276
+              },
+              {
+                "index": 5,
+                "score": 19.0,
+                "len": 233
+              },
+              {
+                "index": 6,
+                "score": 19.0,
+                "len": 254
+              },
+              {
+                "index": 7,
+                "score": 24.0,
+                "len": 182
+              },
+              {
+                "index": 8,
+                "score": 19.0,
+                "len": 237
+              },
+              {
+                "index": 9,
+                "score": 19.0,
+                "len": 373
+              },
+              {
+                "index": 10,
+                "score": 19.0,
+                "len": 375
+              },
+              {
+                "index": 11,
+                "score": 19.0,
+                "len": 388
+              },
+              {
+                "index": 12,
+                "score": 9.0,
+                "len": 426
+              },
+              {
+                "index": 13,
+                "score": 19.0,
+                "len": 389
+              },
+              {
+                "index": 14,
+                "score": 19.0,
+                "len": 292
+              },
+              {
+                "index": 15,
+                "score": 19.0,
+                "len": 225
+              },
+              {
+                "index": 16,
+                "score": 9.0,
+                "len": 412
+              },
+              {
+                "index": 17,
+                "score": 9.0,
+                "len": 317
+              },
+              {
+                "index": 18,
+                "score": 9.0,
+                "len": 316
+              },
+              {
+                "index": 19,
+                "score": 8.0,
+                "len": 320
+              },
+              {
+                "index": 20,
+                "score": 19.0,
+                "len": 303
+              },
+              {
+                "index": 21,
+                "score": 19.0,
+                "len": 350
+              },
+              {
+                "index": 22,
+                "score": 9.0,
+                "len": 341
+              },
+              {
+                "index": 23,
+                "score": 8.0,
+                "len": 306
+              },
+              {
+                "index": 24,
+                "score": 35.0,
+                "len": 188
+              },
+              {
+                "index": 25,
+                "score": 19.0,
+                "len": 264
+              },
+              {
+                "index": 26,
+                "score": 9.0,
+                "len": 239
+              },
+              {
+                "index": 27,
+                "score": 34.8,
+                "len": 275
+              },
+              {
+                "index": 28,
+                "score": 19.0,
+                "len": 257
+              },
+              {
+                "index": 29,
+                "score": 9.0,
+                "len": 218
+              },
+              {
+                "index": 30,
+                "score": 19.0,
+                "len": 310
+              },
+              {
+                "index": 31,
+                "score": 9.0,
+                "len": 271
+              },
+              {
+                "index": 32,
+                "score": 9.0,
+                "len": 332
+              },
+              {
+                "index": 33,
+                "score": 24.0,
+                "len": 181
+              },
+              {
+                "index": 34,
+                "score": 19.0,
+                "len": 412
+              },
+              {
+                "index": 35,
+                "score": 19.0,
+                "len": 445
+              },
+              {
+                "index": 36,
+                "score": 9.0,
+                "len": 331
+              },
+              {
+                "index": 37,
+                "score": 24.0,
+                "len": 180
+              },
+              {
+                "index": 38,
+                "score": 10.5,
+                "len": 604
+              }
+            ]
+          },
+          "findings": [
+            {
+              "rule": "limitation_marker",
+              "label": "局限性表述",
+              "severity": "advisory",
+              "advice": "局限是证据透明度的一部分，保留事实；只把跨章节分散的表述集中到方法定位 1 处 + 结论边界 1 处。",
+              "match": "Limitation",
+              "offset": 4449,
+              "end": 4459,
+              "line": 19,
+              "paragraph": 4
+            },
+            {
+              "rule": "limitation_marker",
+              "label": "局限性表述",
+              "severity": "advisory",
+              "advice": "局限是证据透明度的一部分，保留事实；只把跨章节分散的表述集中到方法定位 1 处 + 结论边界 1 处。",
+              "match": "limitation",
+              "offset": 10082,
+              "end": 10092,
+              "line": 39,
+              "paragraph": 4
+            },
+            {
+              "rule": "limitation_marker",
+              "label": "局限性表述",
+              "severity": "advisory",
+              "advice": "局限是证据透明度的一部分，保留事实；只把跨章节分散的表述集中到方法定位 1 处 + 结论边界 1 处。",
+              "match": "Limitation",
+              "offset": 10183,
+              "end": 10193,
+              "line": 39,
+              "paragraph": 4
+            },
+            {
+              "rule": "limitation_marker",
+              "label": "局限性表述",
+              "severity": "advisory",
+              "advice": "局限是证据透明度的一部分，保留事实；只把跨章节分散的表述集中到方法定位 1 处 + 结论边界 1 处。",
+              "match": "Limitation",
+              "offset": 10224,
+              "end": 10234,
+              "line": 39,
+              "paragraph": 4
+            },
+            {
+              "rule": "limitation_marker",
+              "label": "局限性表述",
+              "severity": "advisory",
+              "advice": "局限是证据透明度的一部分，保留事实；只把跨章节分散的表述集中到方法定位 1 处 + 结论边界 1 处。",
+              "match": "limitation",
+              "offset": 10561,
+              "end": 10571,
+              "line": 40,
+              "paragraph": 4
+            },
+            {
+              "rule": "long_sentence",
+              "label": "超长句",
+              "severity": "advisory",
+              "advice": "拆成 2-3 个短句，主谓宾显性化。",
+              "match": "Reference: von Elm E, Altman DG, Egger M…",
+              "line": 3,
+              "paragraph": 2,
+              "offset": 108
+            },
+            {
+              "rule": "long_sentence",
+              "label": "超长句",
+              "severity": "advisory",
+              "advice": "拆成 2-3 个短句，主谓宾显性化。",
+              "match": "Note on the aggregate-table analogue of …",
+              "line": 44,
+              "paragraph": 5,
+              "offset": 11440
+            }
+          ],
+          "suppressed": []
+        }
+      ]
+    },
+    "figure_captions": {
+      "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-韩国工作事故统计测量审计\\figures\\figure_captions.md",
+      "bytes": 3256,
+      "writing_check": {
+        "cmd": [
+          "C:\\Python314\\python.exe",
+          "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\_ops\\scripts\\writing_check.py",
+          "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-韩国工作事故统计测量审计\\figures\\figure_captions.md"
+        ],
+        "returncode": 0,
+        "stdout": "字数: 2726\n引号对数: 0\n破折号: 0 (要求 0)\n分号: 0 (要求 0)\n省略号: 0 (上限 5)\nAI腔词: 无\n结论: 通过\n",
+        "stderr": ""
+      },
+      "gate_text_raw": {
+        "cmd": [
+          "C:\\Python314\\python.exe",
+          "C:\\Users\\ThinkBook\\.dsh\\skills\\submission-gate\\scripts\\gate_text.py",
+          "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-韩国工作事故统计测量审计\\figures\\figure_captions.md",
+          "--json"
+        ],
+        "returncode": 0,
+        "stdout": "{\n \"ok\": true,\n \"target\": \"C:\\\\Users\\\\ThinkBook\\\\Desktop\\\\MyAIWork\\\\论文流水线\\\\阶段3-B-韩国工作事故统计测量审计\\\\figures\\\\figure_captions.md\",\n \"kind\": \"md\",\n \"chars\": 3253,\n \"fail\": 0,\n \"warn\": 0,\n \"findings\": [],\n \"seed_claims\": []\n}\n",
+        "stderr": ""
+      },
+      "gate_text_json": {
+        "ok": true,
+        "target": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-韩国工作事故统计测量审计\\figures\\figure_captions.md",
+        "kind": "md",
+        "chars": 3253,
+        "fail": 0,
+        "warn": 0,
+        "findings": [],
+        "seed_claims": []
+      },
+      "writing_gate_raw": {
+        "cmd": [
+          "C:\\Python314\\python.exe",
+          "C:\\Users\\ThinkBook\\.dsh\\tools\\writing-gate\\writing-gate.py",
+          "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-韩国工作事故统计测量审计\\figures\\figure_captions.md",
+          "--json"
+        ],
+        "returncode": 0,
+        "stdout": "[\n  {\n    \"file\": \"C:\\\\Users\\\\ThinkBook\\\\Desktop\\\\MyAIWork\\\\论文流水线\\\\阶段3-B-韩国工作事故统计测量审计\\\\figures\\\\figure_captions.md\",\n    \"chars\": 3253,\n    \"level\": \"PASS\",\n    \"reason\": \"无阻断项、无警告项\",\n    \"ai\": {\n      \"available\": true,\n      \"ai_score\": 16.2,\n      \"risk\": \"low\",\n      \"paragraphs\": [\n        {\n          \"index\": 0,\n          \"score\": 6.0,\n          \"len\": 18\n        },\n        {\n          \"index\": 1,\n          \"score\": 39.7,\n          \"len\": 72\n        },\n        {\n          \"index\": 2,\n          \"score\": 18.3,\n          \"len\": 750\n        },\n        {\n          \"index\": 3,\n          \"score\": 39.7,\n          \"len\": 75\n        },\n        {\n          \"index\": 4,\n          \"score\": 15.7,\n          \"len\": 998\n        },\n        {\n          \"index\": 5,\n          \"score\": 39.7,\n          \"len\": 102\n        },\n        {\n          \"index\": 6,\n          \"score\": 23.4,\n          \"len\": 1227\n        }\n      ]\n    },\n    \"findings\": [\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"(A) Overall injury rate and the rate for…\",\n        \"line\": 4,\n        \"paragraph\": 2,\n        \"offset\": 93\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"(A) Victim count, insured-worker count a…\",\n        \"line\": 7,\n        \"paragraph\": 3,\n        \"offset\": 921\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"(A) 2025 fatality rates in indicator 810…\",\n        \"line\": 10,\n        \"paragraph\": 4,\n        \"offset\": 2024\n      }\n    ],\n    \"suppressed\": []\n  }\n]\n",
+        "stderr": ""
+      },
+      "writing_gate_json": [
+        {
+          "file": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-韩国工作事故统计测量审计\\figures\\figure_captions.md",
+          "chars": 3253,
+          "level": "PASS",
+          "reason": "无阻断项、无警告项",
+          "ai": {
+            "available": true,
+            "ai_score": 16.2,
+            "risk": "low",
+            "paragraphs": [
+              {
+                "index": 0,
+                "score": 6.0,
+                "len": 18
+              },
+              {
+                "index": 1,
+                "score": 39.7,
+                "len": 72
+              },
+              {
+                "index": 2,
+                "score": 18.3,
+                "len": 750
+              },
+              {
+                "index": 3,
+                "score": 39.7,
+                "len": 75
+              },
+              {
+                "index": 4,
+                "score": 15.7,
+                "len": 998
+              },
+              {
+                "index": 5,
+                "score": 39.7,
+                "len": 102
+              },
+              {
+                "index": 6,
+                "score": 23.4,
+                "len": 1227
+              }
+            ]
+          },
+          "findings": [
+            {
+              "rule": "long_sentence",
+              "label": "超长句",
+              "severity": "advisory",
+              "advice": "拆成 2-3 个短句，主谓宾显性化。",
+              "match": "(A) Overall injury rate and the rate for…",
+              "line": 4,
+              "paragraph": 2,
+              "offset": 93
+            },
+            {
+              "rule": "long_sentence",
+              "label": "超长句",
+              "severity": "advisory",
+              "advice": "拆成 2-3 个短句，主谓宾显性化。",
+              "match": "(A) Victim count, insured-worker count a…",
+              "line": 7,
+              "paragraph": 3,
+              "offset": 921
+            },
+            {
+              "rule": "long_sentence",
+              "label": "超长句",
+              "severity": "advisory",
+              "advice": "拆成 2-3 个短句，主谓宾显性化。",
+              "match": "(A) 2025 fatality rates in indicator 810…",
+              "line": 10,
+              "paragraph": 4,
+              "offset": 2024
+            }
+          ],
+          "suppressed": []
+        }
+      ]
+    },
+    "table_s1": {
+      "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-韩国工作事故统计测量审计\\Table_S1_full_series_1998_2025.md",
+      "bytes": 3074,
+      "writing_check": {
+        "cmd": [
+          "C:\\Python314\\python.exe",
+          "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\_ops\\scripts\\writing_check.py",
+          "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-韩国工作事故统计测量审计\\Table_S1_full_series_1998_2025.md"
+        ],
+        "returncode": 0,
+        "stdout": "字数: 2311\n引号对数: 0\n破折号: 0 (要求 0)\n分号: 0 (要求 0)\n省略号: 0 (上限 5)\nAI腔词: 无\n结论: 通过\n",
+        "stderr": ""
+      },
+      "gate_text_raw": {
+        "cmd": [
+          "C:\\Python314\\python.exe",
+          "C:\\Users\\ThinkBook\\.dsh\\skills\\submission-gate\\scripts\\gate_text.py",
+          "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-韩国工作事故统计测量审计\\Table_S1_full_series_1998_2025.md",
+          "--json"
+        ],
+        "returncode": 0,
+        "stdout": "{\n \"ok\": true,\n \"target\": \"C:\\\\Users\\\\ThinkBook\\\\Desktop\\\\MyAIWork\\\\论文流水线\\\\阶段3-B-韩国工作事故统计测量审计\\\\Table_S1_full_series_1998_2025.md\",\n \"kind\": \"md\",\n \"chars\": 3074,\n \"fail\": 0,\n \"warn\": 0,\n \"findings\": [],\n \"seed_claims\": []\n}\n",
+        "stderr": ""
+      },
+      "gate_text_json": {
+        "ok": true,
+        "target": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-韩国工作事故统计测量审计\\Table_S1_full_series_1998_2025.md",
+        "kind": "md",
+        "chars": 3074,
+        "fail": 0,
+        "warn": 0,
+        "findings": [],
+        "seed_claims": []
+      },
+      "writing_gate_raw": {
+        "cmd": [
+          "C:\\Python314\\python.exe",
+          "C:\\Users\\ThinkBook\\.dsh\\tools\\writing-gate\\writing-gate.py",
+          "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-韩国工作事故统计测量审计\\Table_S1_full_series_1998_2025.md",
+          "--json"
+        ],
+        "returncode": 0,
+        "stdout": "[\n  {\n    \"file\": \"C:\\\\Users\\\\ThinkBook\\\\Desktop\\\\MyAIWork\\\\论文流水线\\\\阶段3-B-韩国工作事故统计测量审计\\\\Table_S1_full_series_1998_2025.md\",\n    \"chars\": 3074,\n    \"level\": \"PASS\",\n    \"reason\": \"无阻断项、无警告项\",\n    \"ai\": {\n      \"available\": true,\n      \"ai_score\": 27.1,\n      \"risk\": \"low\",\n      \"paragraphs\": [\n        {\n          \"index\": 0,\n          \"score\": 39.7,\n          \"len\": 103\n        },\n        {\n          \"index\": 1,\n          \"score\": 9.9,\n          \"len\": 233\n        },\n        {\n          \"index\": 2,\n          \"score\": 29.3,\n          \"len\": 382\n        },\n        {\n          \"index\": 3,\n          \"score\": 53.0,\n          \"len\": 87\n        },\n        {\n          \"index\": 4,\n          \"score\": 53.0,\n          \"len\": 81\n        },\n        {\n          \"index\": 5,\n          \"score\": 53.0,\n          \"len\": 83\n        },\n        {\n          \"index\": 6,\n          \"score\": 53.0,\n          \"len\": 79\n        },\n        {\n          \"index\": 7,\n          \"score\": 53.0,\n          \"len\": 73\n        },\n        {\n          \"index\": 8,\n          \"score\": 53.0,\n          \"len\": 80\n        },\n        {\n          \"index\": 9,\n          \"score\": 53.0,\n          \"len\": 80\n        },\n        {\n          \"index\": 10,\n          \"score\": 53.0,\n          \"len\": 85\n        },\n        {\n          \"index\": 11,\n          \"score\": 53.0,\n          \"len\": 83\n        },\n        {\n          \"index\": 12,\n          \"score\": 53.0,\n          \"len\": 83\n        },\n        {\n          \"index\": 13,\n          \"score\": 53.0,\n          \"len\": 83\n        },\n        {\n          \"index\": 14,\n          \"score\": 53.0,\n          \"len\": 82\n        },\n        {\n          \"index\": 15,\n          \"score\": 53.0,\n          \"len\": 82\n        },\n        {\n          \"index\": 16,\n          \"score\": 53.0,\n          \"len\": 81\n        },\n        {\n          \"index\": 17,\n          \"score\": 53.0,\n          \"len\": 80\n        },\n        {\n          \"index\": 18,\n          \"score\": 53.0,\n          \"len\": 79\n        },\n        {\n          \"index\": 19,\n          \"score\": 53.0,\n          \"len\": 84\n        },\n        {\n          \"index\": 20,\n          \"score\": 53.0,\n          \"len\": 80\n        },\n        {\n          \"index\": 21,\n          \"score\": 53.0,\n          \"len\": 81\n        },\n        {\n          \"index\": 22,\n          \"score\": 53.0,\n          \"len\": 82\n        },\n        {\n          \"index\": 23,\n          \"score\": 53.0,\n          \"len\": 80\n        },\n        {\n          \"index\": 24,\n          \"score\": 53.0,\n          \"len\": 81\n        },\n        {\n          \"index\": 25,\n          \"score\": 53.0,\n          \"len\": 80\n        },\n        {\n          \"index\": 26,\n          \"score\": 53.0,\n          \"len\": 81\n        },\n        {\n          \"index\": 27,\n          \"score\": 53.0,\n          \"len\": 79\n        },\n        {\n          \"index\": 28,\n          \"score\": 53.0,\n          \"len\": 79\n        },\n        {\n          \"index\": 29,\n          \"score\": 53.0,\n          \"len\": 78\n        },\n        {\n          \"index\": 30,\n          \"score\": 53.0,\n          \"len\": 80\n        }\n      ]\n    },\n    \"findings\": [],\n    \"suppressed\": []\n  }\n]\n",
+        "stderr": ""
+      },
+      "writing_gate_json": [
+        {
+          "file": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-韩国工作事故统计测量审计\\Table_S1_full_series_1998_2025.md",
+          "chars": 3074,
+          "level": "PASS",
+          "reason": "无阻断项、无警告项",
+          "ai": {
+            "available": true,
+            "ai_score": 27.1,
+            "risk": "low",
+            "paragraphs": [
+              {
+                "index": 0,
+                "score": 39.7,
+                "len": 103
+              },
+              {
+                "index": 1,
+                "score": 9.9,
+                "len": 233
+              },
+              {
+                "index": 2,
+                "score": 29.3,
+                "len": 382
+              },
+              {
+                "index": 3,
+                "score": 53.0,
+                "len": 87
+              },
+              {
+                "index": 4,
+                "score": 53.0,
+                "len": 81
+              },
+              {
+                "index": 5,
+                "score": 53.0,
+                "len": 83
+              },
+              {
+                "index": 6,
+                "score": 53.0,
+                "len": 79
+              },
+              {
+                "index": 7,
+                "score": 53.0,
+                "len": 73
+              },
+              {
+                "index": 8,
+                "score": 53.0,
+                "len": 80
+              },
+              {
+                "index": 9,
+                "score": 53.0,
+                "len": 80
+              },
+              {
+                "index": 10,
+                "score": 53.0,
+                "len": 85
+              },
+              {
+                "index": 11,
+                "score": 53.0,
+                "len": 83
+              },
+              {
+                "index": 12,
+                "score": 53.0,
+                "len": 83
+              },
+              {
+                "index": 13,
+                "score": 53.0,
+                "len": 83
+              },
+              {
+                "index": 14,
+                "score": 53.0,
+                "len": 82
+              },
+              {
+                "index": 15,
+                "score": 53.0,
+                "len": 82
+              },
+              {
+                "index": 16,
+                "score": 53.0,
+                "len": 81
+              },
+              {
+                "index": 17,
+                "score": 53.0,
+                "len": 80
+              },
+              {
+                "index": 18,
+                "score": 53.0,
+                "len": 79
+              },
+              {
+                "index": 19,
+                "score": 53.0,
+                "len": 84
+              },
+              {
+                "index": 20,
+                "score": 53.0,
+                "len": 80
+              },
+              {
+                "index": 21,
+                "score": 53.0,
+                "len": 81
+              },
+              {
+                "index": 22,
+                "score": 53.0,
+                "len": 82
+              },
+              {
+                "index": 23,
+                "score": 53.0,
+                "len": 80
+              },
+              {
+                "index": 24,
+                "score": 53.0,
+                "len": 81
+              },
+              {
+                "index": 25,
+                "score": 53.0,
+                "len": 80
+              },
+              {
+                "index": 26,
+                "score": 53.0,
+                "len": 81
+              },
+              {
+                "index": 27,
+                "score": 53.0,
+                "len": 79
+              },
+              {
+                "index": 28,
+                "score": 53.0,
+                "len": 79
+              },
+              {
+                "index": 29,
+                "score": 53.0,
+                "len": 78
+              },
+              {
+                "index": 30,
+                "score": 53.0,
+                "len": 80
+              }
+            ]
+          },
+          "findings": [],
+          "suppressed": []
+        }
+      ]
+    },
+    "numbers_traceability": {
+      "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-韩国工作事故统计测量审计\\Numbers_traceability_stage3_v05_Korea.md",
+      "bytes": 2655,
+      "writing_check": {
+        "cmd": [
+          "C:\\Python314\\python.exe",
+          "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\_ops\\scripts\\writing_check.py",
+          "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-韩国工作事故统计测量审计\\Numbers_traceability_stage3_v05_Korea.md"
+        ],
+        "returncode": 0,
+        "stdout": "字数: 1442\n引号对数: 0\n破折号: 0 (要求 0)\n分号: 0 (要求 0)\n省略号: 0 (上限 5)\nAI腔词: 无\n结论: 通过\n",
+        "stderr": ""
+      },
+      "gate_text_raw": {
+        "cmd": [
+          "C:\\Python314\\python.exe",
+          "C:\\Users\\ThinkBook\\.dsh\\skills\\submission-gate\\scripts\\gate_text.py",
+          "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-韩国工作事故统计测量审计\\Numbers_traceability_stage3_v05_Korea.md",
+          "--json"
+        ],
+        "returncode": 0,
+        "stdout": "{\n \"ok\": true,\n \"target\": \"C:\\\\Users\\\\ThinkBook\\\\Desktop\\\\MyAIWork\\\\论文流水线\\\\阶段3-B-韩国工作事故统计测量审计\\\\Numbers_traceability_stage3_v05_Korea.md\",\n \"kind\": \"md\",\n \"chars\": 1663,\n \"fail\": 0,\n \"warn\": 0,\n \"findings\": [],\n \"seed_claims\": []\n}\n",
+        "stderr": ""
+      },
+      "gate_text_json": {
+        "ok": true,
+        "target": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-韩国工作事故统计测量审计\\Numbers_traceability_stage3_v05_Korea.md",
+        "kind": "md",
+        "chars": 1663,
+        "fail": 0,
+        "warn": 0,
+        "findings": [],
+        "seed_claims": []
+      },
+      "writing_gate_raw": {
+        "cmd": [
+          "C:\\Python314\\python.exe",
+          "C:\\Users\\ThinkBook\\.dsh\\tools\\writing-gate\\writing-gate.py",
+          "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-韩国工作事故统计测量审计\\Numbers_traceability_stage3_v05_Korea.md",
+          "--json"
+        ],
+        "returncode": 0,
+        "stdout": "[\n  {\n    \"file\": \"C:\\\\Users\\\\ThinkBook\\\\Desktop\\\\MyAIWork\\\\论文流水线\\\\阶段3-B-韩国工作事故统计测量审计\\\\Numbers_traceability_stage3_v05_Korea.md\",\n    \"chars\": 1663,\n    \"level\": \"PASS\",\n    \"reason\": \"无阻断项、无警告项\",\n    \"ai\": {\n      \"available\": true,\n      \"ai_score\": 36.1,\n      \"risk\": \"low\",\n      \"paragraphs\": [\n        {\n          \"index\": 0,\n          \"score\": 10.9,\n          \"len\": 47\n        },\n        {\n          \"index\": 1,\n          \"score\": 24.0,\n          \"len\": 179\n        },\n        {\n          \"index\": 2,\n          \"score\": 6.0,\n          \"len\": 123\n        },\n        {\n          \"index\": 3,\n          \"score\": 6.3,\n          \"len\": 19\n        },\n        {\n          \"index\": 4,\n          \"score\": 15.0,\n          \"len\": 101\n        },\n        {\n          \"index\": 5,\n          \"score\": 15.0,\n          \"len\": 107\n        },\n        {\n          \"index\": 6,\n          \"score\": 20.5,\n          \"len\": 78\n        },\n        {\n          \"index\": 7,\n          \"score\": 4.0,\n          \"len\": 12\n        },\n        {\n          \"index\": 8,\n          \"score\": 12.5,\n          \"len\": 112\n        },\n        {\n          \"index\": 9,\n          \"score\": 10.0,\n          \"len\": 30\n        },\n        {\n          \"index\": 10,\n          \"score\": 15.0,\n          \"len\": 88\n        },\n        {\n          \"index\": 11,\n          \"score\": 15.0,\n          \"len\": 85\n        },\n        {\n          \"index\": 12,\n          \"score\": 4.0,\n          \"len\": 12\n        },\n        {\n          \"index\": 13,\n          \"score\": 9.5,\n          \"len\": 163\n        },\n        {\n          \"index\": 14,\n          \"score\": 8.0,\n          \"len\": 197\n        },\n        {\n          \"index\": 15,\n          \"score\": 19.5,\n          \"len\": 129\n        },\n        {\n          \"index\": 16,\n          \"score\": 16.0,\n          \"len\": 129\n        },\n        {\n          \"index\": 17,\n          \"score\": 3.0,\n          \"len\": 9\n        },\n        {\n          \"index\": 18,\n          \"score\": 4.7,\n          \"len\": 14\n        }\n      ]\n    },\n    \"findings\": [\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"摘要 247 词，主文 4490 词，参考文献 16 条，OEM 本刊自引 3 …\",\n        \"line\": 5,\n        \"paragraph\": 3,\n        \"offset\": 251\n      }\n    ],\n    \"suppressed\": []\n  }\n]\n",
+        "stderr": ""
+      },
+      "writing_gate_json": [
+        {
+          "file": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-韩国工作事故统计测量审计\\Numbers_traceability_stage3_v05_Korea.md",
+          "chars": 1663,
+          "level": "PASS",
+          "reason": "无阻断项、无警告项",
+          "ai": {
+            "available": true,
+            "ai_score": 36.1,
+            "risk": "low",
+            "paragraphs": [
+              {
+                "index": 0,
+                "score": 10.9,
+                "len": 47
+              },
+              {
+                "index": 1,
+                "score": 24.0,
+                "len": 179
+              },
+              {
+                "index": 2,
+                "score": 6.0,
+                "len": 123
+              },
+              {
+                "index": 3,
+                "score": 6.3,
+                "len": 19
+              },
+              {
+                "index": 4,
+                "score": 15.0,
+                "len": 101
+              },
+              {
+                "index": 5,
+                "score": 15.0,
+                "len": 107
+              },
+              {
+                "index": 6,
+                "score": 20.5,
+                "len": 78
+              },
+              {
+                "index": 7,
+                "score": 4.0,
+                "len": 12
+              },
+              {
+                "index": 8,
+                "score": 12.5,
+                "len": 112
+              },
+              {
+                "index": 9,
+                "score": 10.0,
+                "len": 30
+              },
+              {
+                "index": 10,
+                "score": 15.0,
+                "len": 88
+              },
+              {
+                "index": 11,
+                "score": 15.0,
+                "len": 85
+              },
+              {
+                "index": 12,
+                "score": 4.0,
+                "len": 12
+              },
+              {
+                "index": 13,
+                "score": 9.5,
+                "len": 163
+              },
+              {
+                "index": 14,
+                "score": 8.0,
+                "len": 197
+              },
+              {
+                "index": 15,
+                "score": 19.5,
+                "len": 129
+              },
+              {
+                "index": 16,
+                "score": 16.0,
+                "len": 129
+              },
+              {
+                "index": 17,
+                "score": 3.0,
+                "len": 9
+              },
+              {
+                "index": 18,
+                "score": 4.7,
+                "len": 14
+              }
+            ]
+          },
+          "findings": [
+            {
+              "rule": "long_sentence",
+              "label": "超长句",
+              "severity": "advisory",
+              "advice": "拆成 2-3 个短句，主谓宾显性化。",
+              "match": "摘要 247 词，主文 4490 词，参考文献 16 条，OEM 本刊自引 3 …",
+              "line": 5,
+              "paragraph": 3,
+              "offset": 251
+            }
+          ],
+          "suppressed": []
+        }
+      ]
+    }
+  },
+  "all_pass": true
+}

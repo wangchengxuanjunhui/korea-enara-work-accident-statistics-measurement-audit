@@ -1,0 +1,26 @@
+{
+  "generated_at": "2026-12-29 14:36:15",
+  "file": "阶段2_韩国产业灾害统计测量审计_面板与复核记录_20261229.md",
+  "bytes": 6507,
+  "sha256": "37a5c16030d6dfa13a0de3b470481d8b0b396a02b57f3fbc15a77b429ecb78e7",
+  "writing_check": {
+    "rc": 0,
+    "verdict": [
+      "结论: 通过"
+    ]
+  },
+  "gate_text": {
+    "rc": 0,
+    "verdict": [
+      "结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）"
+    ]
+  },
+  "writing_gate": {
+    "rc": 0,
+    "verdict": [
+      "- AI 率: 45.5（low）",
+      "- 判定: **PASS** —— 无阻断项、无警告项",
+      "## 段落 AI 率"
+    ]
+  }
+}

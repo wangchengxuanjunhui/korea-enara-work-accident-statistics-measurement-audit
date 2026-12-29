@@ -1,0 +1,652 @@
+{
+  "generated_at": "2026-12-29",
+  "total": 126,
+  "passed": 126,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "html_table_10_rows",
+      "ok": true,
+      "detail": 10
+    },
+    {
+      "name": "html_table_cells_280",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "years_1998_2025",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "missing_exactly_two_2002",
+      "ok": true,
+      "detail": [
+        [
+          "전년대비 사고사망만인율 증감율",
+          2002
+        ],
+        [
+          "전년대비 사망자수 증감율",
+          2002
+        ]
+      ]
+    },
+    {
+      "name": "rate_1998",
+      "ok": true,
+      "detail": "0.68 vs 0.68"
+    },
+    {
+      "name": "rate_2003",
+      "ok": true,
+      "detail": "0.9 vs 0.9"
+    },
+    {
+      "name": "rate_2017",
+      "ok": true,
+      "detail": "0.48 vs 0.48"
+    },
+    {
+      "name": "rate_2024",
+      "ok": true,
+      "detail": "0.67 vs 0.67"
+    },
+    {
+      "name": "rate_2025",
+      "ok": true,
+      "detail": "0.65 vs 0.65"
+    },
+    {
+      "name": "lt300_1998",
+      "ok": true,
+      "detail": "0.87 vs 0.87"
+    },
+    {
+      "name": "lt300_1999",
+      "ok": true,
+      "detail": "0.99 vs 0.99"
+    },
+    {
+      "name": "lt300_2017",
+      "ok": true,
+      "detail": "0.55 vs 0.55"
+    },
+    {
+      "name": "lt300_2024",
+      "ok": true,
+      "detail": "0.7 vs 0.7"
+    },
+    {
+      "name": "lt300_2025",
+      "ok": true,
+      "detail": "0.7 vs 0.7"
+    },
+    {
+      "name": "fatal_1998",
+      "ok": true,
+      "detail": "2.19 vs 2.19"
+    },
+    {
+      "name": "fatal_2002",
+      "ok": true,
+      "detail": "1.14 vs 1.14"
+    },
+    {
+      "name": "fatal_2010",
+      "ok": true,
+      "detail": "0.78 vs 0.78"
+    },
+    {
+      "name": "fatal_2024",
+      "ok": true,
+      "detail": "0.39 vs 0.39"
+    },
+    {
+      "name": "fatal_2025",
+      "ok": true,
+      "detail": "0.38 vs 0.38"
+    },
+    {
+      "name": "deaths_1998",
+      "ok": true,
+      "detail": "2212.0 vs 2212"
+    },
+    {
+      "name": "deaths_2001",
+      "ok": true,
+      "detail": "2748.0 vs 2748"
+    },
+    {
+      "name": "deaths_2016",
+      "ok": true,
+      "detail": "1777.0 vs 1777"
+    },
+    {
+      "name": "deaths_2024",
+      "ok": true,
+      "detail": "2098.0 vs 2098"
+    },
+    {
+      "name": "deaths_2025",
+      "ok": true,
+      "detail": "2248.0 vs 2248"
+    },
+    {
+      "name": "disease_1998",
+      "ok": true,
+      "detail": "1838.0 vs 1838"
+    },
+    {
+      "name": "disease_2017",
+      "ok": true,
+      "detail": "9183.0 vs 9183"
+    },
+    {
+      "name": "disease_2024",
+      "ok": true,
+      "detail": "26998.0 vs 26998"
+    },
+    {
+      "name": "disease_2025",
+      "ok": true,
+      "detail": "33825.0 vs 33825"
+    },
+    {
+      "name": "rate_1998_2025",
+      "ok": true,
+      "detail": "-4.41 vs -4.41"
+    },
+    {
+      "name": "rate_2003_2017",
+      "ok": true,
+      "detail": "-46.67 vs -46.67"
+    },
+    {
+      "name": "rate_2017_2025",
+      "ok": true,
+      "detail": "35.42 vs 35.42"
+    },
+    {
+      "name": "lt300_1998_2025",
+      "ok": true,
+      "detail": "-19.54 vs -19.54"
+    },
+    {
+      "name": "fatal_1998_2025",
+      "ok": true,
+      "detail": "-82.65 vs -82.65"
+    },
+    {
+      "name": "deaths_1998_2025",
+      "ok": true,
+      "detail": "1.63 vs 1.63"
+    },
+    {
+      "name": "deaths_2024_2025",
+      "ok": true,
+      "detail": "7.15 vs 7.15"
+    },
+    {
+      "name": "deaths_2001_2002",
+      "ok": true,
+      "detail": "-5.2 vs -5.2"
+    },
+    {
+      "name": "disease_1998_2025",
+      "ok": true,
+      "detail": "1740.32 vs 1740.32"
+    },
+    {
+      "name": "disease_2017_2025",
+      "ok": true,
+      "detail": "268.34 vs 268.34"
+    },
+    {
+      "name": "disease_2024_2025",
+      "ok": true,
+      "detail": "25.29 vs 25.29"
+    },
+    {
+      "name": "yoy_2025_rate_-3.0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "yoy_2025_deaths_7.1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "yoy_2025_disease_25.3",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "yoy_2024_rate_1.5",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "text_1514_has:재해자수/산재보험적용근로자수×100",
+      "ok": true,
+      "detail": "재해자수/산재보험적용근로자수×100"
+    },
+    {
+      "name": "text_1514_has:업무상사고 사망자수/산재보험적용근로자수×10",
+      "ok": true,
+      "detail": "업무상사고 사망자수/산재보험적용근로자수×10,000"
+    },
+    {
+      "name": "text_1514_has:1998~2001년 자료와 2002년 이후 ",
+      "ok": true,
+      "detail": "1998~2001년 자료와 2002년 이후 자료의 산출기준이 서로 달라 자료 비교 불가"
+    },
+    {
+      "name": "text_1514_has:1998~2010년 연도자료와 2011년 이",
+      "ok": true,
+      "detail": "1998~2010년 연도자료와 2011년 이후 자료의 산출기준이 서로 달라"
+    },
+    {
+      "name": "text_1514_has:'14.7.1.부터 발생한 재해",
+      "ok": true,
+      "detail": "'14.7.1.부터 발생한 재해"
+    },
+    {
+      "name": "text_1514_has:2015년 이후 산업재해현황 연도자료",
+      "ok": true,
+      "detail": "2015년 이후 산업재해현황 연도자료"
+    },
+    {
+      "name": "text_1514_has:18.1.1.부터 확대 적용",
+      "ok": true,
+      "detail": "18.1.1.부터 확대 적용"
+    },
+    {
+      "name": "text_1514_has:자료 출처 : 『산업재해 현황분석』",
+      "ok": true,
+      "detail": "자료 출처 : 『산업재해 현황분석』"
+    },
+    {
+      "name": "text_1514_has:2003년부터 5인 미만 사업장 산업안전보건",
+      "ok": true,
+      "detail": "2003년부터 5인 미만 사업장 산업안전보건법 적용 확대"
+    },
+    {
+      "name": "text_1514_has:2026-12-08",
+      "ok": true,
+      "detail": "2026-12-08"
+    },
+    {
+      "name": "text_1514_has:2027-03-19",
+      "ok": true,
+      "detail": "2027-03-19"
+    },
+    {
+      "name": "attachments_62",
+      "ok": true,
+      "detail": 62
+    },
+    {
+      "name": "attachment_top_2026Q3",
+      "ok": true,
+      "detail": {
+        "no": 62,
+        "seq": "17920",
+        "title": "2026.3분기(누적) 산업재해현황(홈페이지).hwpx",
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "name": "attachment_2025_annual_present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "annual2025_has:재해율: 0.65%",
+      "ok": true,
+      "detail": "재해율: 0.65%"
+    },
+    {
+      "name": "annual2025_has:재해자수: 147,130명",
+      "ok": true,
+      "detail": "재해자수: 147,130명"
+    },
+    {
+      "name": "annual2025_has:사망자수: 2,248명",
+      "ok": true,
+      "detail": "사망자수: 2,248명"
+    },
+    {
+      "name": "annual2025_has:사고사망자수: 872명",
+      "ok": true,
+      "detail": "사고사망자수: 872명"
+    },
+    {
+      "name": "annual2025_has:질병재해자수: 33,825명",
+      "ok": true,
+      "detail": "질병재해자수: 33,825명"
+    },
+    {
+      "name": "annual2025_has:ㅇ 가입자수(명) 22,754,436",
+      "ok": true,
+      "detail": "ㅇ 가입자수(명) 22,754,436 21,420,560"
+    },
+    {
+      "name": "annual2025_has:5인 미만",
+      "ok": true,
+      "detail": "5인 미만"
+    },
+    {
+      "name": "annual2025_has:재해율(%) 0.65 0.67 -0.",
+      "ok": true,
+      "detail": "재해율(%) 0.65 0.67 -0.02 -3.0"
+    },
+    {
+      "name": "annual2025_total_series_regex",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "q2_has:2026. 2분기(누적)",
+      "ok": true,
+      "detail": "2026. 2분기(누적)"
+    },
+    {
+      "name": "q2_has:재해율: 0.32%",
+      "ok": true,
+      "detail": "재해율: 0.32%"
+    },
+    {
+      "name": "q2_has:재해자수: 75,872명",
+      "ok": true,
+      "detail": "재해자수: 75,872명"
+    },
+    {
+      "name": "q2_has:사망자수: 1,049명",
+      "ok": true,
+      "detail": "사망자수: 1,049명"
+    },
+    {
+      "name": "q2_has:사고사망자수: 409명",
+      "ok": true,
+      "detail": "사고사망자수: 409명"
+    },
+    {
+      "name": "q2_has:질병재해자수: 20,419명",
+      "ok": true,
+      "detail": "질병재해자수: 20,419명"
+    },
+    {
+      "name": "q3_has:2026. 3분기(누적)",
+      "ok": true,
+      "detail": "2026. 3분기(누적)"
+    },
+    {
+      "name": "q3_has:재해율: 0.50%",
+      "ok": true,
+      "detail": "재해율: 0.50%"
+    },
+    {
+      "name": "q3_has:재해자수: 118,028명",
+      "ok": true,
+      "detail": "재해자수: 118,028명"
+    },
+    {
+      "name": "q3_has:사망자수: 1,564명",
+      "ok": true,
+      "detail": "사망자수: 1,564명"
+    },
+    {
+      "name": "q3_has:사고사망자수: 584명",
+      "ok": true,
+      "detail": "사고사망자수: 584명"
+    },
+    {
+      "name": "q3_has:질병재해자수: 31,496명",
+      "ok": true,
+      "detail": "질병재해자수: 31,496명"
+    },
+    {
+      "name": "rate_recalc_2025",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "rate_recalc_2024",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "fatal_rate_recalc_2025_0.383",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "fatal_rate_recalc_2024_0.386",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "counterfactual_rate_0.6869",
+      "ok": true,
+      "detail": 0.6869
+    },
+    {
+      "name": "log_decomp_net_-2.99",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "lt300_2025_0.7009",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "lt300_2024_0.7030",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "ge300_2025_0.4389",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "ge300_2024_0.4989",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "industry_victims_2025_sum_147130",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "industry_victims_2024_sum_142771",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "industry_deaths_2025_sum_2248",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "industry_deaths_2024_sum_2098",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "size_victims_2025_sum_147130",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "size_deaths_2025_sum_2248",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "workers_sum_2025_22597776",
+      "ok": true,
+      "detail": 22597776.0
+    },
+    {
+      "name": "workers_gap_2025_156660",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "workers_gap_share_0.69",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "workers_gap_2024_0",
+      "ok": true,
+      "detail": 0.0
+    },
+    {
+      "name": "consistency_rate_2025",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "consistency_deaths_2025",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "consistency_disease_2025",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "consistency_fatal_2025",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "consistency_lt300_2025",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "q2_rec_rate_0.32",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "q3_rec_rate_0.50",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "page_narrative_matches_q2",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "text_8102_has:산재 적용대상 근로자 1만명당 산재 ",
+      "ok": true,
+      "detail": "산재 적용대상 근로자 1만명당 산재 사망자수"
+    },
+    {
+      "name": "text_8102_has:2021년 1.07명",
+      "ok": true,
+      "detail": "2021년 1.07명"
+    },
+    {
+      "name": "text_8102_has:2022년에 1.10명",
+      "ok": true,
+      "detail": "2022년에 1.10명"
+    },
+    {
+      "name": "text_8102_has:2023년에 0.98명",
+      "ok": true,
+      "detail": "2023년에 0.98명"
+    },
+    {
+      "name": "text_8102_has:2,248명",
+      "ok": true,
+      "detail": "2,248명"
+    },
+    {
+      "name": "text_8102_has:2,098명",
+      "ok": true,
+      "detail": "2,098명"
+    },
+    {
+      "name": "manifest_6_files",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "manifest_sha:kr_idx1514.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "manifest_sha:kr_idx1514_stat_full.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "manifest_sha:kr_idx8102.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "manifest_sha:kr_att_2025_annual.hwp",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "manifest_sha:kr_att_2026Q2.hwpx",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "manifest_sha:kr_att_2026Q3.hwpx",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "locks_total_74",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "oem_available",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "sjweh_available",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "jpubh_available",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "bmjopen_locked",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "springer_all_503",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "scholarone_all_200",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}

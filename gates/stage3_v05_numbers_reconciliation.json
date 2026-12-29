@@ -1,0 +1,1694 @@
+{
+  "generated_at": "2026-12-29 17:30:10",
+  "manuscript": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-韩国工作事故统计测量审计\\Manuscript_draft_v0.5.md",
+  "manuscript_bytes": 44735,
+  "manuscript_sha256": "ee07f3c02ca125fc0820a68e03d64d0d76d26ce376bc264360520081017a969f",
+  "strobe": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-韩国工作事故统计测量审计\\STROBE_checklist_en_v5_Korea.md",
+  "strobe_bytes": 12045,
+  "strobe_sha256": "d4adf5c3f9e7ae329770d78a38142bf883018fa85ea6b690061e00f7d122d8e9",
+  "abstract_words": 247,
+  "main_words": 4490,
+  "references": 16,
+  "oem_self_citations": 3,
+  "strobe_counts": {
+    "subitems": 34,
+    "reported": 33,
+    "not_applicable": 1,
+    "partial": 0
+  },
+  "figures_registered": 3,
+  "figure_checks_all_pass": true,
+  "checks_total": 278,
+  "passed": 278,
+  "failed": 0,
+  "checks": [
+    {
+      "id": "P1",
+      "desc": "annual panel rows 280",
+      "ok": true,
+      "detail": "280"
+    },
+    {
+      "id": "S1",
+      "desc": "280 cells, 278 numeric, 2 missing",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "S2",
+      "desc": "140 YoY cells, 138 printed, 133 computable, 5 base-out",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "S3",
+      "desc": "one mismatch >0.2pp, max diff 0.05",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "S4",
+      "desc": "2003 death YoY mismatch printed 10.9, recomputed 3.69, diff 7.21",
+      "ok": true,
+      "detail": "{'series': 'DEATHS_YOY', 'year': 2003, 'printed': 10.9, 'recomputed': 3.69, 'diff_pp': 7.21, 'flag': 'mismatch_gt_0.2pp'}"
+    },
+    {
+      "id": "S5",
+      "desc": "recompute 2003 deaths from levels = 3.69",
+      "ok": true,
+      "detail": "3.6852"
+    },
+    {
+      "id": "H1",
+      "desc": "2002 2605 = 1378 + 1227",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "H2",
+      "desc": "2003 2923 = 1533 + 1390",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "H3",
+      "desc": "old basis 2605 to 2923 = 12.21%",
+      "ok": true,
+      "detail": "12.2073"
+    },
+    {
+      "id": "H4",
+      "desc": "implied base 2435-2436 for 10.9%",
+      "ok": true,
+      "detail": "2435.528"
+    },
+    {
+      "id": "H5",
+      "desc": "implied 2002 revised accident deaths ~1205",
+      "ok": true,
+      "detail": "1205.13"
+    },
+    {
+      "id": "H6",
+      "desc": "2701 / (1205+1227) ~= 11.06%",
+      "ok": true,
+      "detail": "11.055"
+    },
+    {
+      "id": "H7_2,605",
+      "desc": "historical token 2,605 in manuscript and hist verify JSON",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "H7_2,923",
+      "desc": "historical token 2,923 in manuscript and hist verify JSON",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "H7_1,378",
+      "desc": "historical token 1,378 in manuscript and hist verify JSON",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "H7_1,533",
+      "desc": "historical token 1,533 in manuscript and hist verify JSON",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "H7_1,227",
+      "desc": "historical token 1,227 in manuscript and hist verify JSON",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "H7_1,390",
+      "desc": "historical token 1,390 in manuscript and hist verify JSON",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "H7_2,701",
+      "desc": "historical token 2,701 in manuscript and hist verify JSON",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "H7_12.21%",
+      "desc": "historical token 12.21% in manuscript and hist verify JSON",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "H7_2,200",
+      "desc": "historical token 2,200 in manuscript and hist verify JSON",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "H7_1,931",
+      "desc": "historical token 1,931 in manuscript and hist verify JSON",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "H7_0.97",
+      "desc": "historical token 0.97 in manuscript and hist verify JSON",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "H7_0.78",
+      "desc": "historical token 0.78 in manuscript and hist verify JSON",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "H7_2,435",
+      "desc": "historical token 2,435 in manuscript and hist verify JSON",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "H7_2,436",
+      "desc": "historical token 2,436 in manuscript and hist verify JSON",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "H7_10,571,279",
+      "desc": "historical token 10,571,279 in manuscript and hist verify JSON",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "H7_1,205",
+      "desc": "historical token 1,205 in manuscript and hist verify JSON",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "H7_2,432",
+      "desc": "historical token 2,432 in manuscript and hist verify JSON",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "H7_11.06%",
+      "desc": "historical token 11.06% in manuscript and hist verify JSON",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "D1",
+      "desc": "recomputed 2025 rate 0.6466",
+      "ok": true,
+      "detail": "0.646599"
+    },
+    {
+      "id": "D2",
+      "desc": "recomputed 2024 rate 0.6665",
+      "ok": true,
+      "detail": "0.666514"
+    },
+    {
+      "id": "D3",
+      "desc": "victim ratio 1.0305",
+      "ok": true,
+      "detail": "1.030531"
+    },
+    {
+      "id": "D4",
+      "desc": "insured ratio 1.0623",
+      "ok": true,
+      "detail": "1.062271"
+    },
+    {
+      "id": "D5",
+      "desc": "victim effect +3.05",
+      "ok": true,
+      "detail": "3.0531"
+    },
+    {
+      "id": "D6",
+      "desc": "denominator effect -5.86",
+      "ok": true,
+      "detail": "-5.8620"
+    },
+    {
+      "id": "D7",
+      "desc": "net change -2.99",
+      "ok": true,
+      "detail": "-2.9879"
+    },
+    {
+      "id": "D8",
+      "desc": "counterfactual 0.6869",
+      "ok": true,
+      "detail": "0.686863"
+    },
+    {
+      "id": "D9",
+      "desc": "counterfactual vs precise 2024 +3.05 and printed 0.67 +2.52",
+      "ok": true,
+      "detail": "(3.053, 2.522, 3.061)"
+    },
+    {
+      "id": "D10",
+      "desc": "victims change +4359 (+3.05%)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "D11",
+      "desc": "insured change +1333876 (+6.23%)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "D12_147,130",
+      "desc": "decomposition token 147,130 in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "D12_142,771",
+      "desc": "decomposition token 142,771 in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "D12_4,359",
+      "desc": "decomposition token 4,359 in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "D12_3.05%",
+      "desc": "decomposition token 3.05% in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "D12_22,754,436",
+      "desc": "decomposition token 22,754,436 in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "D12_21,420,560",
+      "desc": "decomposition token 21,420,560 in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "D12_1,333,876",
+      "desc": "decomposition token 1,333,876 in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "D12_6.23%",
+      "desc": "decomposition token 6.23% in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "D12_0.6466%",
+      "desc": "decomposition token 0.6466% in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "D12_0.6665%",
+      "desc": "decomposition token 0.6665% in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "D12_1.0305",
+      "desc": "decomposition token 1.0305 in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "D12_1.0623",
+      "desc": "decomposition token 1.0623 in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "D12_-5.86%",
+      "desc": "decomposition token -5.86% in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "D12_-2.99%",
+      "desc": "decomposition token -2.99% in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "D12_0.6869%",
+      "desc": "decomposition token 0.6869% in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "D12_2.52%",
+      "desc": "decomposition token 2.52% in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "D12_0.6511%",
+      "desc": "decomposition token 0.6511% in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "D12_-2.32%",
+      "desc": "decomposition token -2.32% in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "C0_industry",
+      "desc": "industry component rows 10",
+      "ok": true,
+      "detail": "10"
+    },
+    {
+      "id": "C1_industry_insured_2024",
+      "desc": "industry sum insured_2024 matches total",
+      "ok": true,
+      "detail": "21420560 vs 21420560"
+    },
+    {
+      "id": "C1_industry_victims_2025",
+      "desc": "industry sum victims_2025 matches total",
+      "ok": true,
+      "detail": "147130 vs 147130"
+    },
+    {
+      "id": "C1_industry_victims_2024",
+      "desc": "industry sum victims_2024 matches total",
+      "ok": true,
+      "detail": "142771 vs 142771"
+    },
+    {
+      "id": "C1_industry_deaths_2025",
+      "desc": "industry sum deaths_2025 matches total",
+      "ok": true,
+      "detail": "2248 vs 2248"
+    },
+    {
+      "id": "C1_industry_deaths_2024",
+      "desc": "industry sum deaths_2024 matches total",
+      "ok": true,
+      "detail": "2098 vs 2098"
+    },
+    {
+      "id": "C1_industry_insured_2025",
+      "desc": "industry sum insured_2025 = total - 156660",
+      "ok": true,
+      "detail": "22597776 vs 22597776"
+    },
+    {
+      "id": "C0_size",
+      "desc": "size component rows 6",
+      "ok": true,
+      "detail": "6"
+    },
+    {
+      "id": "C1_size_insured_2024",
+      "desc": "size sum insured_2024 matches total",
+      "ok": true,
+      "detail": "21420560 vs 21420560"
+    },
+    {
+      "id": "C1_size_victims_2025",
+      "desc": "size sum victims_2025 matches total",
+      "ok": true,
+      "detail": "147130 vs 147130"
+    },
+    {
+      "id": "C1_size_victims_2024",
+      "desc": "size sum victims_2024 matches total",
+      "ok": true,
+      "detail": "142771 vs 142771"
+    },
+    {
+      "id": "C1_size_deaths_2025",
+      "desc": "size sum deaths_2025 matches total",
+      "ok": true,
+      "detail": "2248 vs 2248"
+    },
+    {
+      "id": "C1_size_deaths_2024",
+      "desc": "size sum deaths_2024 matches total",
+      "ok": true,
+      "detail": "2098 vs 2098"
+    },
+    {
+      "id": "C1_size_insured_2025",
+      "desc": "size sum insured_2025 = total - 156660",
+      "ok": true,
+      "detail": "22597776 vs 22597776"
+    },
+    {
+      "id": "C2",
+      "desc": "industry insured gap 2025 = 156660",
+      "ok": true,
+      "detail": "156660.0"
+    },
+    {
+      "id": "C3",
+      "desc": "size insured gap 2025 = 156660",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "C4",
+      "desc": "2024 insured gap = 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "C5",
+      "desc": "gap share 0.69%",
+      "ok": true,
+      "detail": "0.6885"
+    },
+    {
+      "id": "C6",
+      "desc": "<300 2025/2024 counts",
+      "ok": true,
+      "detail": "(128256.0, 18297939.0, 123654.0, 17588746.0)"
+    },
+    {
+      "id": "C7",
+      "desc": ">=300 2025/2024 counts",
+      "ok": true,
+      "detail": "(18874.0, 4299837.0, 19117.0, 3831814.0)"
+    },
+    {
+      "id": "C8",
+      "desc": "<300 rates 0.7009 vs 0.7030, change -0.30",
+      "ok": true,
+      "detail": "(0.7009, 0.703, -0.298)"
+    },
+    {
+      "id": "C9",
+      "desc": ">=300 rates 0.4389 vs 0.4989, change -12.02 (full precision)",
+      "ok": true,
+      "detail": "(0.4389, 0.4989, -12.017)"
+    },
+    {
+      "id": "I_Mining",
+      "desc": "industry Mining panel values",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "I_T_Mining_2,444",
+      "desc": "industry token 2,444 in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "I_T_Mining_408",
+      "desc": "industry token 408 in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "I_T_Mining_27.37%",
+      "desc": "industry token 27.37% in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "I_T_Mining_31.54%",
+      "desc": "industry token 31.54% in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "I_Manufacturing",
+      "desc": "industry Manufacturing panel values",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "I_T_Manufacturing_32,847",
+      "desc": "industry token 32,847 in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "I_T_Manufacturing_538",
+      "desc": "industry token 538 in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "I_T_Manufacturing_0.80%",
+      "desc": "industry token 0.80% in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "I_Construction",
+      "desc": "industry Construction panel values",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "I_T_Construction_36,059",
+      "desc": "industry token 36,059 in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "I_T_Construction_569",
+      "desc": "industry token 569 in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "I_T_Construction_1.54%",
+      "desc": "industry token 1.54% in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "I_T_Construction_1.65%",
+      "desc": "industry token 1.65% in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "I_Other services",
+      "desc": "industry Other services panel values",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "I_T_Other services_55,493",
+      "desc": "industry token 55,493 in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "I_T_Other services_413",
+      "desc": "industry token 413 in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "I_T_Other services_0.42%",
+      "desc": "industry token 0.42% in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "B_2014_rate",
+      "desc": "2013->2014 rate change -10.17",
+      "ok": true,
+      "detail": "-10.1695"
+    },
+    {
+      "id": "B_2015_rate",
+      "desc": "2014->2015 rate change -5.66",
+      "ok": true,
+      "detail": "-5.6604"
+    },
+    {
+      "id": "B_2018_rate",
+      "desc": "2017->2018 rate change 12.5",
+      "ok": true,
+      "detail": "12.5"
+    },
+    {
+      "id": "B_T_91,824",
+      "desc": "break token 91,824 in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "B_T_90,909",
+      "desc": "break token 90,909 in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "B_T_90,129",
+      "desc": "break token 90,129 in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "B_T_102,305",
+      "desc": "break token 102,305 in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "B_T_89,848",
+      "desc": "break token 89,848 in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "B_T_1,957",
+      "desc": "break token 1,957 in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "B_T_2,142",
+      "desc": "break token 2,142 in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "B_T_12.50%",
+      "desc": "break token 12.50% in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "B_T_13.86%",
+      "desc": "break token 13.86% in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "B_T_9.45%",
+      "desc": "break token 9.45% in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "B_T_12.60%",
+      "desc": "break token 12.60% in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "B_T_24.94%",
+      "desc": "break token 24.94% in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "B_T_0.73%",
+      "desc": "break token 0.73% in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "B_T_17.93%",
+      "desc": "break token 17.93% in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "B_T_0.59%",
+      "desc": "break token 0.59% in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "B_T_0.53%",
+      "desc": "break token 0.53% in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "B_T_0.50%",
+      "desc": "break token 0.50% in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "B_T_0.54%",
+      "desc": "break token 0.54% in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "B_T_0.48%",
+      "desc": "break token 0.48% in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "R1",
+      "desc": "R1 annualised -1.21 vs -1.24",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "R2",
+      "desc": "R2 windows: rate -15.58 and 0.00",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "R_T_15.58%",
+      "desc": "robustness token 15.58% in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "R_T_0.00%",
+      "desc": "robustness token 0.00% in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "R_T_-1.24%",
+      "desc": "robustness token -1.24% in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "R_T_-1.21%",
+      "desc": "robustness token -1.21% in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "R_T_12.07%",
+      "desc": "robustness token 12.07% in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "R_T_23.91%",
+      "desc": "robustness token 23.91% in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "R_T_10.26%",
+      "desc": "robustness token 10.26% in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "R_T_-13.70%",
+      "desc": "robustness token -13.70% in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "R_T_20.86%",
+      "desc": "robustness token 20.86% in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "R_T_524.42%",
+      "desc": "robustness token 524.42% in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "R_T_366.74%",
+      "desc": "robustness token 366.74% in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "E1",
+      "desc": "8102 2025 all-cause 0.99, 1514 accident 0.38",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "E2",
+      "desc": "8102 ratio printed 2.6 and recomputed 2.58",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "E3",
+      "desc": "Q2/Q3 values and differences",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "E4",
+      "desc": "webpage narrative matches Q2",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "E5",
+      "desc": "indicator vs annual consistency 5/5",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "E_T_0.99",
+      "desc": "external token 0.99 in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "E_T_0.38",
+      "desc": "external token 0.38 in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "E_T_2.6",
+      "desc": "external token 2.6 in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "E_T_2.58",
+      "desc": "external token 2.58 in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "E_T_0.9879",
+      "desc": "external token 0.9879 in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "E_T_0.3832",
+      "desc": "external token 0.3832 in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "E_T_0.32%",
+      "desc": "external token 0.32% in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "E_T_1,049",
+      "desc": "external token 1,049 in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "E_T_20,419",
+      "desc": "external token 20,419 in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "E_T_0.50%",
+      "desc": "external token 0.50% in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "E_T_118,028",
+      "desc": "external token 118,028 in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "E_T_1,564",
+      "desc": "external token 1,564 in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "E_T_584",
+      "desc": "external token 584 in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "E_T_31,496",
+      "desc": "external token 31,496 in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "E_T_no_09880",
+      "desc": "old incorrect 0.9880 token removed from v0.2",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "T2_1998",
+      "desc": "Table 2 values match panel for 1998",
+      "ok": true,
+      "detail": "((0.68, 0.87, 2.19, 2212.0, 1838.0), (0.68, 0.87, 2.19, 2212, 1838))"
+    },
+    {
+      "id": "T2_2002",
+      "desc": "Table 2 values match panel for 2002",
+      "ok": true,
+      "detail": "((0.77, 0.92, 1.14, 2605.0, 5417.0), (0.77, 0.92, 1.14, 2605, 5417))"
+    },
+    {
+      "id": "T2_2003",
+      "desc": "Table 2 values match panel for 2003",
+      "ok": true,
+      "detail": "((0.9, 1.02, 1.24, 2701.0, 9130.0), (0.9, 1.02, 1.24, 2701, 9130))"
+    },
+    {
+      "id": "T2_2010",
+      "desc": "Table 2 values match panel for 2010",
+      "ok": true,
+      "detail": "((0.69, 0.83, 0.78, 1931.0, 7803.0), (0.69, 0.83, 0.78, 1931, 7803))"
+    },
+    {
+      "id": "T2_2014",
+      "desc": "Table 2 values match panel for 2014",
+      "ok": true,
+      "detail": "((0.53, 0.61, 0.58, 1850.0, 7678.0), (0.53, 0.61, 0.58, 1850, 7678))"
+    },
+    {
+      "id": "T2_2017",
+      "desc": "Table 2 values match panel for 2017",
+      "ok": true,
+      "detail": "((0.48, 0.55, 0.52, 1957.0, 9183.0), (0.48, 0.55, 0.52, 1957, 9183))"
+    },
+    {
+      "id": "T2_2018",
+      "desc": "Table 2 values match panel for 2018",
+      "ok": true,
+      "detail": "((0.54, 0.6, 0.51, 2142.0, 11473.0), (0.54, 0.6, 0.51, 2142, 11473))"
+    },
+    {
+      "id": "T2_2024",
+      "desc": "Table 2 values match panel for 2024",
+      "ok": true,
+      "detail": "((0.67, 0.7, 0.39, 2098.0, 26998.0), (0.67, 0.7, 0.39, 2098, 26998))"
+    },
+    {
+      "id": "T2_2025",
+      "desc": "Table 2 values match panel for 2025",
+      "ok": true,
+      "detail": "((0.65, 0.7, 0.38, 2248.0, 33825.0), (0.65, 0.7, 0.38, 2248, 33825))"
+    },
+    {
+      "id": "W1",
+      "desc": "abstract <=250 words",
+      "ok": true,
+      "detail": "247"
+    },
+    {
+      "id": "W2",
+      "desc": "main text <=4500 words",
+      "ok": true,
+      "detail": "4490"
+    },
+    {
+      "id": "W3",
+      "desc": "3 keywords",
+      "ok": true,
+      "detail": "Occupational injuries, Data accuracy, Population surveillance"
+    },
+    {
+      "id": "CIT1",
+      "desc": "16 references numbered 1-16",
+      "ok": true,
+      "detail": "[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]"
+    },
+    {
+      "id": "CIT2",
+      "desc": "all references cited and first appearance order 1-16",
+      "ok": true,
+      "detail": "[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]"
+    },
+    {
+      "id": "CIT3",
+      "desc": "OEM self-citations >=3 in references",
+      "ok": true,
+      "detail": "3"
+    },
+    {
+      "id": "CIT4",
+      "desc": "3 OEM self-cites at refs 6-8 and all cited",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "ST1",
+      "desc": "34 STROBE sub-items",
+      "ok": true,
+      "detail": "34"
+    },
+    {
+      "id": "ST2",
+      "desc": "33 Reported, 1 N/A, 0 Partial",
+      "ok": true,
+      "detail": "(33, 1, 0)"
+    },
+    {
+      "id": "ST3",
+      "desc": "reported coverage >=95% among all and 100% among applicable",
+      "ok": true,
+      "detail": "(0.9705882352941176, 1.0)"
+    },
+    {
+      "id": "ST4",
+      "desc": "STROBE v5 points to v0.5 and 273 lines",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "ST5",
+      "desc": "STROBE v3 official item 12d/12e lettering",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "ST6",
+      "desc": "STROBE v3 component-sum R3 wording",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "F1",
+      "desc": "figure_sources.json registers three figures",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "F2",
+      "desc": "independent figure verification all pass",
+      "ok": true,
+      "detail": "94/94"
+    },
+    {
+      "id": "F3_1",
+      "desc": "Figure 1 PNG and TIFF exist",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "F4_1",
+      "desc": "Figure 1 embedded in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "F5_1",
+      "desc": "Figure 1 inline citation present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "F3_2",
+      "desc": "Figure 2 PNG and TIFF exist",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "F4_2",
+      "desc": "Figure 2 embedded in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "F5_2",
+      "desc": "Figure 2 inline citation present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "F3_3",
+      "desc": "Figure 3 PNG and TIFF exist",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "F4_3",
+      "desc": "Figure 3 embedded in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "F5_3",
+      "desc": "Figure 3 inline citation present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "F6",
+      "desc": "captions contain corrected 0.9879 and -4.10",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "F7",
+      "desc": "figure_sources lists 600 dpi and three source CSVs",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "F8",
+      "desc": "source CSV hashes match manifest",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V18_1",
+      "desc": "2018 insured 19,073,438 vs 18,560,142 = +513,296 (+2.77%)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V18_2",
+      "desc": "2018 recomputed rates 0.4841 and 0.5364",
+      "ok": true,
+      "detail": "(0.48409, 0.53637)"
+    },
+    {
+      "id": "V18_3",
+      "desc": "2018 victim effect +13.86 and denominator effect -2.69 and net +10.80",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V18_T_19,073,438",
+      "desc": "2018 decomposition token 19,073,438 in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V18_T_18,560,142",
+      "desc": "2018 decomposition token 18,560,142 in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V18_T_2.77%",
+      "desc": "2018 decomposition token 2.77% in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V18_T_0.4841%",
+      "desc": "2018 decomposition token 0.4841% in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V18_T_0.5364%",
+      "desc": "2018 decomposition token 0.5364% in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V18_T_+10.80%",
+      "desc": "2018 decomposition token +10.80% in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V18_T_-2.69%",
+      "desc": "2018 decomposition token -2.69% in manuscript",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V18_no_superlative",
+      "desc": "no 'largest single-year' claim remains",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "R3c_1",
+      "desc": "component-sum 2025 rate 0.6511",
+      "ok": true,
+      "detail": "0.65108"
+    },
+    {
+      "id": "R3c_2",
+      "desc": "component-sum change -2.32 vs 2024",
+      "ok": true,
+      "detail": "-2.3153"
+    },
+    {
+      "id": "R3c_3",
+      "desc": "Table 3 component-sum row and token",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V3_T_2002 accident fatality rate is on the revised basis",
+      "desc": "v0.3 token 2002 accident fatality rate is on the revised basis present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V3_T_printed 1.30 per 10,000",
+      "desc": "v0.3 token printed 1.30 per 10,000 present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V3_T_2002 and 2003 reports came from",
+      "desc": "v0.3 token 2002 and 2003 reports came from present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V3_T_Treat the printed cell as a hard break",
+      "desc": "v0.3 token Treat the printed cell as a hard break present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V3_T_pre-specified as 0.2 percentage points",
+      "desc": "v0.3 token pre-specified as 0.2 percentage points present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V3_T_DeepSeek Harness",
+      "desc": "v0.3 token DeepSeek Harness present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V3_T_within the databases searched we identified no study",
+      "desc": "v0.3 token within the databases searched we identified no study present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V3_T_Supplementary Table S1",
+      "desc": "v0.3 token Supplementary Table S1 present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V3_T_coal mining and quarrying",
+      "desc": "v0.3 token coal mining and quarrying present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V3_T_138.29%",
+      "desc": "v0.3 token 138.29% present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V3_T_4.61%",
+      "desc": "v0.3 token 4.61% present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V3_T_7,411",
+      "desc": "v0.3 token 7,411 present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V3_T_1,520",
+      "desc": "v0.3 token 1,520 present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V3_T_2,102",
+      "desc": "v0.3 token 2,102 present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V3_T_377",
+      "desc": "v0.3 token 377 present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V3_T_not in the earlier annual reports",
+      "desc": "v0.3 token not in the earlier annual reports present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V3_absent_2003 and 2004 reports",
+      "desc": "v0.3 obsolete wording absent: 2003 and 2004 reports",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V3_absent_within rounding error",
+      "desc": "v0.3 obsolete wording absent: within rounding error",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V3_absent_conventional tolerance",
+      "desc": "v0.3 obsolete wording absent: conventional tolerance",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V3_absent_we found no study",
+      "desc": "v0.3 obsolete wording absent: we found no study",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V3_absent_property of the total column",
+      "desc": "v0.3 obsolete wording absent: property of the total column",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V3_absent_Holm Ingelsrud",
+      "desc": "v0.3 obsolete wording absent: Holm Ingelsrud",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V3_absent_Lilley",
+      "desc": "v0.3 obsolete wording absent: Lilley",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V3_absent_linkage studies",
+      "desc": "v0.3 obsolete wording absent: linkage studies",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V3_absent_conventional",
+      "desc": "v0.3 obsolete wording absent: conventional",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V3_4.10",
+      "desc": "2014 death change -4.10 in Table 4",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V3_12.02",
+      "desc": "300+ change -12.02 in text and Table 3",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V3_platform_note",
+      "desc": "platform note moved to Table 3 note",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V3_injuries_wording",
+      "desc": "abstract/conclusions use victims not injuries",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V3_ai_disclosure",
+      "desc": "AI disclosure names the tool",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "S1_1",
+      "desc": "Supplementary Table S1 csv and md exist",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "S1_2",
+      "desc": "Table S1 has 28 years 1998-2025",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "S1_3",
+      "desc": "Table S1 values match panel for 2025",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "S1_4",
+      "desc": "all Table S1 rows match panel",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V4_T_The literature search (29 December 2026)",
+      "desc": "v0.4 token present: The literature search (29 December 2026) covered OpenAlex, Crossref, PubMed and Europe PMC, screening titles and abstracts",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V4_T_Korean-language databases were not searc",
+      "desc": "v0.4 token present: Korean-language databases were not searched",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V4_T_The literature search strings and screen",
+      "desc": "v0.4 token present: The literature search strings and screening log are included in the repository",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V4_T_do not use it for short-term changes",
+      "desc": "v0.4 token present: do not use it for short-term changes",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V4_T_total mining 8,931 insured",
+      "desc": "v0.4 token present: total mining 8,931 insured",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V4_T_The 2024 insured denominator for the siz",
+      "desc": "v0.4 token present: The 2024 insured denominator for the size recomputation",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V4_T_The 300-or-more-worker rate fell as insu",
+      "desc": "v0.4 token present: The 300-or-more-worker rate fell as insured employment rose 12.21% while victims fell 1.27%",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V4_T_The 156,660 gap may reflect platform wor",
+      "desc": "v0.4 token present: The 156,660 gap may reflect platform workers or other unallocated insured groups",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V4_T_The indicator page dates the death-basis",
+      "desc": "v0.4 token present: The indicator page dates the death-basis break to 2002 onward",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V4_T_The two 2002 blank year-on-year cells re",
+      "desc": "v0.4 token present: The two 2002 blank year-on-year cells recompute as -5.20% (deaths) and -22.45% (accident fatality rate)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V4_T_The 2017-2024 injury rate change was +39",
+      "desc": "v0.4 token present: The 2017-2024 injury rate change was +39.58%",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V4_T_The ratio of the printed values is 2.6 a",
+      "desc": "v0.4 token present: The ratio of the printed values is 2.6 and of the recomputed values is 2.58",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V4_T_without breakpoint audits in the abstrac",
+      "desc": "v0.4 token present: without breakpoint audits in the abstracts reviewed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V4_T_does not state another coverage change",
+      "desc": "v0.4 token present: does not state another coverage change",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V4_T_states that increases occurred across in",
+      "desc": "v0.4 token present: states that increases occurred across injury types",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V4_T_an accident fatality rate of 0.97 per 10",
+      "desc": "v0.4 token present: an accident fatality rate of 0.97 per 10,000",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V4_T_2013-2014 comparison came from the 2014 ",
+      "desc": "v0.4 token present: 2013-2014 comparison came from the 2014 report",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V4_T_No formal break test was performed",
+      "desc": "v0.4 token present: No formal break test was performed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V4_T_The 2017-2018 rise of 12.50% is smaller ",
+      "desc": "v0.4 token present: The 2017-2018 rise of 12.50% is smaller than the 2002-2003 rise of 16.88%",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V4_A_employed denominator",
+      "desc": "v0.4 obsolete wording absent: employed denominator",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V4_A_documents no other coverage change",
+      "desc": "v0.4 obsolete wording absent: documents no other coverage change",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V4_A_attributes the rise",
+      "desc": "v0.4 obsolete wording absent: attributes the rise",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V4_A_without auditing breakpoints",
+      "desc": "v0.4 obsolete wording absent: without auditing breakpoints",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V4_A_The international literature offers a broader frame",
+      "desc": "v0.4 obsolete wording absent: The international literature offers a broader frame",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V4_A_above the 2024 printed rate",
+      "desc": "v0.4 obsolete wording absent: above the 2024 printed rate",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V4_search",
+      "desc": "Methods states search date and databases; Limitations names unsearched databases",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V4_mining_sum",
+      "desc": "mining insured components 1,520 + 7,411 = 8,931",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V4_300_decomp",
+      "desc": "300+ insured +12.21% and victims -1.27%",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V4_windows",
+      "desc": "2017-2024 rate +39.58%",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V4_ratio",
+      "desc": "0.99/0.38 = 2.6 and 0.9879/0.3832 = 2.58",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V5_T_Orellana et al. used capture-recapture m",
+      "desc": "v0.5 token present: Orellana et al. used capture-recapture methods",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V5_T_Kreshpaj et al. found under-reporting",
+      "desc": "v0.5 token present: Kreshpaj et al. found under-reporting",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V5_T_Wangupadcha et al. described national tr",
+      "desc": "v0.5 token present: Wangupadcha et al. described national trends",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V5_T_| Counterfactual 2025 rate with 2024 den",
+      "desc": "v0.5 token present: | Counterfactual 2025 rate with 2024 denominator (%) | - | 0.6869 | +3.05 against precise 2024 (2.52 against printed 0.67) |",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V5_T_| 2025 rate with component-sum denominat",
+      "desc": "v0.5 token present: | 2025 rate with component-sum denominator (%) | - | 0.6511 | -2.32 against 2024 |",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V5_A_and colleagues",
+      "desc": "v0.5 obsolete wording absent: and colleagues",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V5_A_+3.05 vs precise 2024",
+      "desc": "v0.5 obsolete wording absent: +3.05 vs precise 2024",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V5_A_-2.32 vs 2024",
+      "desc": "v0.5 obsolete wording absent: -2.32 vs 2024",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V5_vs_removed_tables",
+      "desc": "no ' vs ' left in Tables 3 cells",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V5_linecount",
+      "desc": "manuscript keeps 273 lines",
+      "ok": true,
+      "detail": "273"
+    }
+  ]
+}

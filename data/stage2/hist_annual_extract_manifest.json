@@ -1,0 +1,49 @@
+{
+  "files": [
+    {
+      "name": "kr_att_2010_annual",
+      "bytes": 370688,
+      "text_chars": 23128
+    },
+    {
+      "name": "kr_att_2013_annual",
+      "bytes": 1075712,
+      "text_chars": 24794
+    },
+    {
+      "name": "kr_att_2014_annual",
+      "bytes": 1209344,
+      "text_chars": 26163
+    },
+    {
+      "name": "kr_att_2015_annual",
+      "bytes": 1231872,
+      "text_chars": 26839
+    },
+    {
+      "name": "kr_att_2017_annual",
+      "bytes": 605184,
+      "text_chars": 2542
+    },
+    {
+      "name": "kr_att_2018_annual",
+      "bytes": 514048,
+      "text_chars": 24707
+    },
+    {
+      "name": "kr_att_2019_annual",
+      "bytes": 1305088,
+      "text_chars": 24640
+    },
+    {
+      "name": "kr_att_2021_annual",
+      "bytes": 1450496,
+      "text_chars": 34596
+    },
+    {
+      "name": "kr_att_2024_annual",
+      "bytes": 1564672,
+      "text_chars": 33701
+    }
+  ]
+}

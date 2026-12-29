@@ -1,0 +1,2673 @@
+{
+  "generated_at": "2026-12-29",
+  "total": 533,
+  "passed": 533,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "A1_rows_10",
+      "ok": true,
+      "detail": "10"
+    },
+    {
+      "name": "A2_cells_280",
+      "ok": true,
+      "detail": "280"
+    },
+    {
+      "name": "A3_panel_rows_280",
+      "ok": true,
+      "detail": "280"
+    },
+    {
+      "name": "A4_panel_values_equal_html",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "A5_printed_RATE_YOY_1998",
+      "ok": true,
+      "detail": "(-16.0, -16.0)"
+    },
+    {
+      "name": "A5_printed_RATE_YOY_1999",
+      "ok": true,
+      "detail": "(8.8, 8.8)"
+    },
+    {
+      "name": "A6_comp_RATE_YOY_1999",
+      "ok": true,
+      "detail": "('8.82', 8.82)"
+    },
+    {
+      "name": "A7_flag_ok_RATE_YOY_1999",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_RATE_YOY_2000",
+      "ok": true,
+      "detail": "(-1.4, -1.4)"
+    },
+    {
+      "name": "A6_comp_RATE_YOY_2000",
+      "ok": true,
+      "detail": "('-1.35', -1.35)"
+    },
+    {
+      "name": "A7_flag_ok_RATE_YOY_2000",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_RATE_YOY_2001",
+      "ok": true,
+      "detail": "(5.5, 5.5)"
+    },
+    {
+      "name": "A6_comp_RATE_YOY_2001",
+      "ok": true,
+      "detail": "('5.48', 5.48)"
+    },
+    {
+      "name": "A7_flag_ok_RATE_YOY_2001",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_RATE_YOY_2002",
+      "ok": true,
+      "detail": "(0.0, 0.0)"
+    },
+    {
+      "name": "A6_comp_RATE_YOY_2002",
+      "ok": true,
+      "detail": "('0.0', 0.0)"
+    },
+    {
+      "name": "A7_flag_ok_RATE_YOY_2002",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_RATE_YOY_2003",
+      "ok": true,
+      "detail": "(16.9, 16.9)"
+    },
+    {
+      "name": "A6_comp_RATE_YOY_2003",
+      "ok": true,
+      "detail": "('16.88', 16.88)"
+    },
+    {
+      "name": "A7_flag_ok_RATE_YOY_2003",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_RATE_YOY_2004",
+      "ok": true,
+      "detail": "(-5.6, -5.6)"
+    },
+    {
+      "name": "A6_comp_RATE_YOY_2004",
+      "ok": true,
+      "detail": "('-5.56', -5.56)"
+    },
+    {
+      "name": "A7_flag_ok_RATE_YOY_2004",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_RATE_YOY_2005",
+      "ok": true,
+      "detail": "(-9.4, -9.4)"
+    },
+    {
+      "name": "A6_comp_RATE_YOY_2005",
+      "ok": true,
+      "detail": "('-9.41', -9.41)"
+    },
+    {
+      "name": "A7_flag_ok_RATE_YOY_2005",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_RATE_YOY_2006",
+      "ok": true,
+      "detail": "(0.0, 0.0)"
+    },
+    {
+      "name": "A6_comp_RATE_YOY_2006",
+      "ok": true,
+      "detail": "('0.0', 0.0)"
+    },
+    {
+      "name": "A7_flag_ok_RATE_YOY_2006",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_RATE_YOY_2007",
+      "ok": true,
+      "detail": "(-6.5, -6.5)"
+    },
+    {
+      "name": "A6_comp_RATE_YOY_2007",
+      "ok": true,
+      "detail": "('-6.49', -6.49)"
+    },
+    {
+      "name": "A7_flag_ok_RATE_YOY_2007",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_RATE_YOY_2008",
+      "ok": true,
+      "detail": "(-1.4, -1.4)"
+    },
+    {
+      "name": "A6_comp_RATE_YOY_2008",
+      "ok": true,
+      "detail": "('-1.39', -1.39)"
+    },
+    {
+      "name": "A7_flag_ok_RATE_YOY_2008",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_RATE_YOY_2009",
+      "ok": true,
+      "detail": "(-1.4, -1.4)"
+    },
+    {
+      "name": "A6_comp_RATE_YOY_2009",
+      "ok": true,
+      "detail": "('-1.41', -1.41)"
+    },
+    {
+      "name": "A7_flag_ok_RATE_YOY_2009",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_RATE_YOY_2010",
+      "ok": true,
+      "detail": "(-1.4, -1.4)"
+    },
+    {
+      "name": "A6_comp_RATE_YOY_2010",
+      "ok": true,
+      "detail": "('-1.43', -1.43)"
+    },
+    {
+      "name": "A7_flag_ok_RATE_YOY_2010",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_RATE_YOY_2011",
+      "ok": true,
+      "detail": "(-5.8, -5.8)"
+    },
+    {
+      "name": "A6_comp_RATE_YOY_2011",
+      "ok": true,
+      "detail": "('-5.8', -5.8)"
+    },
+    {
+      "name": "A7_flag_ok_RATE_YOY_2011",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_RATE_YOY_2012",
+      "ok": true,
+      "detail": "(-9.2, -9.2)"
+    },
+    {
+      "name": "A6_comp_RATE_YOY_2012",
+      "ok": true,
+      "detail": "('-9.23', -9.23)"
+    },
+    {
+      "name": "A7_flag_ok_RATE_YOY_2012",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_RATE_YOY_2013",
+      "ok": true,
+      "detail": "(0.0, 0.0)"
+    },
+    {
+      "name": "A6_comp_RATE_YOY_2013",
+      "ok": true,
+      "detail": "('0.0', 0.0)"
+    },
+    {
+      "name": "A7_flag_ok_RATE_YOY_2013",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_RATE_YOY_2014",
+      "ok": true,
+      "detail": "(-10.2, -10.2)"
+    },
+    {
+      "name": "A6_comp_RATE_YOY_2014",
+      "ok": true,
+      "detail": "('-10.17', -10.17)"
+    },
+    {
+      "name": "A7_flag_ok_RATE_YOY_2014",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_RATE_YOY_2015",
+      "ok": true,
+      "detail": "(-5.7, -5.7)"
+    },
+    {
+      "name": "A6_comp_RATE_YOY_2015",
+      "ok": true,
+      "detail": "('-5.66', -5.66)"
+    },
+    {
+      "name": "A7_flag_ok_RATE_YOY_2015",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_RATE_YOY_2016",
+      "ok": true,
+      "detail": "(-2.0, -2.0)"
+    },
+    {
+      "name": "A6_comp_RATE_YOY_2016",
+      "ok": true,
+      "detail": "('-2.0', -2.0)"
+    },
+    {
+      "name": "A7_flag_ok_RATE_YOY_2016",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_RATE_YOY_2017",
+      "ok": true,
+      "detail": "(-2.0, -2.0)"
+    },
+    {
+      "name": "A6_comp_RATE_YOY_2017",
+      "ok": true,
+      "detail": "('-2.04', -2.04)"
+    },
+    {
+      "name": "A7_flag_ok_RATE_YOY_2017",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_RATE_YOY_2018",
+      "ok": true,
+      "detail": "(12.5, 12.5)"
+    },
+    {
+      "name": "A6_comp_RATE_YOY_2018",
+      "ok": true,
+      "detail": "('12.5', 12.5)"
+    },
+    {
+      "name": "A7_flag_ok_RATE_YOY_2018",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_RATE_YOY_2019",
+      "ok": true,
+      "detail": "(7.4, 7.4)"
+    },
+    {
+      "name": "A6_comp_RATE_YOY_2019",
+      "ok": true,
+      "detail": "('7.41', 7.41)"
+    },
+    {
+      "name": "A7_flag_ok_RATE_YOY_2019",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_RATE_YOY_2020",
+      "ok": true,
+      "detail": "(-1.7, -1.7)"
+    },
+    {
+      "name": "A6_comp_RATE_YOY_2020",
+      "ok": true,
+      "detail": "('-1.72', -1.72)"
+    },
+    {
+      "name": "A7_flag_ok_RATE_YOY_2020",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_RATE_YOY_2021",
+      "ok": true,
+      "detail": "(10.5, 10.5)"
+    },
+    {
+      "name": "A6_comp_RATE_YOY_2021",
+      "ok": true,
+      "detail": "('10.53', 10.53)"
+    },
+    {
+      "name": "A7_flag_ok_RATE_YOY_2021",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_RATE_YOY_2022",
+      "ok": true,
+      "detail": "(3.2, 3.2)"
+    },
+    {
+      "name": "A6_comp_RATE_YOY_2022",
+      "ok": true,
+      "detail": "('3.17', 3.17)"
+    },
+    {
+      "name": "A7_flag_ok_RATE_YOY_2022",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_RATE_YOY_2023",
+      "ok": true,
+      "detail": "(1.5, 1.5)"
+    },
+    {
+      "name": "A6_comp_RATE_YOY_2023",
+      "ok": true,
+      "detail": "('1.54', 1.54)"
+    },
+    {
+      "name": "A7_flag_ok_RATE_YOY_2023",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_RATE_YOY_2024",
+      "ok": true,
+      "detail": "(1.5, 1.5)"
+    },
+    {
+      "name": "A6_comp_RATE_YOY_2024",
+      "ok": true,
+      "detail": "('1.52', 1.52)"
+    },
+    {
+      "name": "A7_flag_ok_RATE_YOY_2024",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_RATE_YOY_2025",
+      "ok": true,
+      "detail": "(-3.0, -3.0)"
+    },
+    {
+      "name": "A6_comp_RATE_YOY_2025",
+      "ok": true,
+      "detail": "('-2.99', -2.99)"
+    },
+    {
+      "name": "A7_flag_ok_RATE_YOY_2025",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_LT300_YOY_1998",
+      "ok": true,
+      "detail": "(-13.9, -13.9)"
+    },
+    {
+      "name": "A5_printed_LT300_YOY_1999",
+      "ok": true,
+      "detail": "(13.8, 13.8)"
+    },
+    {
+      "name": "A6_comp_LT300_YOY_1999",
+      "ok": true,
+      "detail": "('13.79', 13.79)"
+    },
+    {
+      "name": "A7_flag_ok_LT300_YOY_1999",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_LT300_YOY_2000",
+      "ok": true,
+      "detail": "(-7.1, -7.1)"
+    },
+    {
+      "name": "A6_comp_LT300_YOY_2000",
+      "ok": true,
+      "detail": "('-7.07', -7.07)"
+    },
+    {
+      "name": "A7_flag_ok_LT300_YOY_2000",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_LT300_YOY_2001",
+      "ok": true,
+      "detail": "(5.4, 5.4)"
+    },
+    {
+      "name": "A6_comp_LT300_YOY_2001",
+      "ok": true,
+      "detail": "('5.43', 5.43)"
+    },
+    {
+      "name": "A7_flag_ok_LT300_YOY_2001",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_LT300_YOY_2002",
+      "ok": true,
+      "detail": "(-5.2, -5.2)"
+    },
+    {
+      "name": "A6_comp_LT300_YOY_2002",
+      "ok": true,
+      "detail": "('-5.15', -5.15)"
+    },
+    {
+      "name": "A7_flag_ok_LT300_YOY_2002",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_LT300_YOY_2003",
+      "ok": true,
+      "detail": "(10.9, 10.9)"
+    },
+    {
+      "name": "A6_comp_LT300_YOY_2003",
+      "ok": true,
+      "detail": "('10.87', 10.87)"
+    },
+    {
+      "name": "A7_flag_ok_LT300_YOY_2003",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_LT300_YOY_2004",
+      "ok": true,
+      "detail": "(-5.9, -5.9)"
+    },
+    {
+      "name": "A6_comp_LT300_YOY_2004",
+      "ok": true,
+      "detail": "('-5.88', -5.88)"
+    },
+    {
+      "name": "A7_flag_ok_LT300_YOY_2004",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_LT300_YOY_2005",
+      "ok": true,
+      "detail": "(-3.1, -3.1)"
+    },
+    {
+      "name": "A6_comp_LT300_YOY_2005",
+      "ok": true,
+      "detail": "('-3.12', -3.12)"
+    },
+    {
+      "name": "A7_flag_ok_LT300_YOY_2005",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_LT300_YOY_2006",
+      "ok": true,
+      "detail": "(-2.2, -2.2)"
+    },
+    {
+      "name": "A6_comp_LT300_YOY_2006",
+      "ok": true,
+      "detail": "('-2.15', -2.15)"
+    },
+    {
+      "name": "A7_flag_ok_LT300_YOY_2006",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_LT300_YOY_2007",
+      "ok": true,
+      "detail": "(-6.6, -6.6)"
+    },
+    {
+      "name": "A6_comp_LT300_YOY_2007",
+      "ok": true,
+      "detail": "('-6.59', -6.59)"
+    },
+    {
+      "name": "A7_flag_ok_LT300_YOY_2007",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_LT300_YOY_2008",
+      "ok": true,
+      "detail": "(-1.2, -1.2)"
+    },
+    {
+      "name": "A6_comp_LT300_YOY_2008",
+      "ok": true,
+      "detail": "('-1.18', -1.18)"
+    },
+    {
+      "name": "A7_flag_ok_LT300_YOY_2008",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_LT300_YOY_2009",
+      "ok": true,
+      "detail": "(0.0, 0.0)"
+    },
+    {
+      "name": "A6_comp_LT300_YOY_2009",
+      "ok": true,
+      "detail": "('0.0', 0.0)"
+    },
+    {
+      "name": "A7_flag_ok_LT300_YOY_2009",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_LT300_YOY_2010",
+      "ok": true,
+      "detail": "(-1.2, -1.2)"
+    },
+    {
+      "name": "A6_comp_LT300_YOY_2010",
+      "ok": true,
+      "detail": "('-1.19', -1.19)"
+    },
+    {
+      "name": "A7_flag_ok_LT300_YOY_2010",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_LT300_YOY_2011",
+      "ok": true,
+      "detail": "(-6.0, -6.0)"
+    },
+    {
+      "name": "A6_comp_LT300_YOY_2011",
+      "ok": true,
+      "detail": "('-6.02', -6.02)"
+    },
+    {
+      "name": "A7_flag_ok_LT300_YOY_2011",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_LT300_YOY_2012",
+      "ok": true,
+      "detail": "(-10.3, -10.3)"
+    },
+    {
+      "name": "A6_comp_LT300_YOY_2012",
+      "ok": true,
+      "detail": "('-10.26', -10.26)"
+    },
+    {
+      "name": "A7_flag_ok_LT300_YOY_2012",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_LT300_YOY_2013",
+      "ok": true,
+      "detail": "(-1.4, -1.4)"
+    },
+    {
+      "name": "A6_comp_LT300_YOY_2013",
+      "ok": true,
+      "detail": "('-1.43', -1.43)"
+    },
+    {
+      "name": "A7_flag_ok_LT300_YOY_2013",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_LT300_YOY_2014",
+      "ok": true,
+      "detail": "(-11.6, -11.6)"
+    },
+    {
+      "name": "A6_comp_LT300_YOY_2014",
+      "ok": true,
+      "detail": "('-11.59', -11.59)"
+    },
+    {
+      "name": "A7_flag_ok_LT300_YOY_2014",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_LT300_YOY_2015",
+      "ok": true,
+      "detail": "(-4.9, -4.9)"
+    },
+    {
+      "name": "A6_comp_LT300_YOY_2015",
+      "ok": true,
+      "detail": "('-4.92', -4.92)"
+    },
+    {
+      "name": "A7_flag_ok_LT300_YOY_2015",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_LT300_YOY_2016",
+      "ok": true,
+      "detail": "(-1.7, -1.7)"
+    },
+    {
+      "name": "A6_comp_LT300_YOY_2016",
+      "ok": true,
+      "detail": "('-1.72', -1.72)"
+    },
+    {
+      "name": "A7_flag_ok_LT300_YOY_2016",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_LT300_YOY_2017",
+      "ok": true,
+      "detail": "(-3.5, -3.5)"
+    },
+    {
+      "name": "A6_comp_LT300_YOY_2017",
+      "ok": true,
+      "detail": "('-3.51', -3.51)"
+    },
+    {
+      "name": "A7_flag_ok_LT300_YOY_2017",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_LT300_YOY_2018",
+      "ok": true,
+      "detail": "(9.1, 9.1)"
+    },
+    {
+      "name": "A6_comp_LT300_YOY_2018",
+      "ok": true,
+      "detail": "('9.09', 9.09)"
+    },
+    {
+      "name": "A7_flag_ok_LT300_YOY_2018",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_LT300_YOY_2019",
+      "ok": true,
+      "detail": "(6.7, 6.7)"
+    },
+    {
+      "name": "A6_comp_LT300_YOY_2019",
+      "ok": true,
+      "detail": "('6.67', 6.67)"
+    },
+    {
+      "name": "A7_flag_ok_LT300_YOY_2019",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_LT300_YOY_2020",
+      "ok": true,
+      "detail": "(-3.1, -3.1)"
+    },
+    {
+      "name": "A6_comp_LT300_YOY_2020",
+      "ok": true,
+      "detail": "('-3.13', -3.13)"
+    },
+    {
+      "name": "A7_flag_ok_LT300_YOY_2020",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_LT300_YOY_2021",
+      "ok": true,
+      "detail": "(9.7, 9.7)"
+    },
+    {
+      "name": "A6_comp_LT300_YOY_2021",
+      "ok": true,
+      "detail": "('9.68', 9.68)"
+    },
+    {
+      "name": "A7_flag_ok_LT300_YOY_2021",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_LT300_YOY_2022",
+      "ok": true,
+      "detail": "(0.0, 0.0)"
+    },
+    {
+      "name": "A6_comp_LT300_YOY_2022",
+      "ok": true,
+      "detail": "('0.0', 0.0)"
+    },
+    {
+      "name": "A7_flag_ok_LT300_YOY_2022",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_LT300_YOY_2023",
+      "ok": true,
+      "detail": "(2.9, 2.9)"
+    },
+    {
+      "name": "A6_comp_LT300_YOY_2023",
+      "ok": true,
+      "detail": "('2.94', 2.94)"
+    },
+    {
+      "name": "A7_flag_ok_LT300_YOY_2023",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_LT300_YOY_2024",
+      "ok": true,
+      "detail": "(0.0, 0.0)"
+    },
+    {
+      "name": "A6_comp_LT300_YOY_2024",
+      "ok": true,
+      "detail": "('0.0', 0.0)"
+    },
+    {
+      "name": "A7_flag_ok_LT300_YOY_2024",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_LT300_YOY_2025",
+      "ok": true,
+      "detail": "(0.0, 0.0)"
+    },
+    {
+      "name": "A6_comp_LT300_YOY_2025",
+      "ok": true,
+      "detail": "('0.0', 0.0)"
+    },
+    {
+      "name": "A7_flag_ok_LT300_YOY_2025",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_FATAL_RATE_YOY_1998",
+      "ok": true,
+      "detail": "(-12.0, -12.0)"
+    },
+    {
+      "name": "A5_printed_FATAL_RATE_YOY_1999",
+      "ok": true,
+      "detail": "(-10.5, -10.5)"
+    },
+    {
+      "name": "A6_comp_FATAL_RATE_YOY_1999",
+      "ok": true,
+      "detail": "('-10.5', -10.5)"
+    },
+    {
+      "name": "A7_flag_ok_FATAL_RATE_YOY_1999",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_FATAL_RATE_YOY_2000",
+      "ok": true,
+      "detail": "(-24.0, -24.0)"
+    },
+    {
+      "name": "A6_comp_FATAL_RATE_YOY_2000",
+      "ok": true,
+      "detail": "('-23.98', -23.98)"
+    },
+    {
+      "name": "A7_flag_ok_FATAL_RATE_YOY_2000",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_FATAL_RATE_YOY_2001",
+      "ok": true,
+      "detail": "(-1.3, -1.3)"
+    },
+    {
+      "name": "A6_comp_FATAL_RATE_YOY_2001",
+      "ok": true,
+      "detail": "('-1.34', -1.34)"
+    },
+    {
+      "name": "A7_flag_ok_FATAL_RATE_YOY_2001",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_FATAL_RATE_YOY_2002",
+      "ok": true,
+      "detail": "(None, None)"
+    },
+    {
+      "name": "A6_comp_FATAL_RATE_YOY_2002",
+      "ok": true,
+      "detail": "('-22.45', -22.45)"
+    },
+    {
+      "name": "A5_printed_FATAL_RATE_YOY_2003",
+      "ok": true,
+      "detail": "(8.8, 8.8)"
+    },
+    {
+      "name": "A6_comp_FATAL_RATE_YOY_2003",
+      "ok": true,
+      "detail": "('8.77', 8.77)"
+    },
+    {
+      "name": "A7_flag_ok_FATAL_RATE_YOY_2003",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_FATAL_RATE_YOY_2004",
+      "ok": true,
+      "detail": "(0.0, 0.0)"
+    },
+    {
+      "name": "A6_comp_FATAL_RATE_YOY_2004",
+      "ok": true,
+      "detail": "('0.0', 0.0)"
+    },
+    {
+      "name": "A7_flag_ok_FATAL_RATE_YOY_2004",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_FATAL_RATE_YOY_2005",
+      "ok": true,
+      "detail": "(-13.7, -13.7)"
+    },
+    {
+      "name": "A6_comp_FATAL_RATE_YOY_2005",
+      "ok": true,
+      "detail": "('-13.71', -13.71)"
+    },
+    {
+      "name": "A7_flag_ok_FATAL_RATE_YOY_2005",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_FATAL_RATE_YOY_2006",
+      "ok": true,
+      "detail": "(-10.3, -10.3)"
+    },
+    {
+      "name": "A6_comp_FATAL_RATE_YOY_2006",
+      "ok": true,
+      "detail": "('-10.28', -10.28)"
+    },
+    {
+      "name": "A7_flag_ok_FATAL_RATE_YOY_2006",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_FATAL_RATE_YOY_2007",
+      "ok": true,
+      "detail": "(-5.2, -5.2)"
+    },
+    {
+      "name": "A6_comp_FATAL_RATE_YOY_2007",
+      "ok": true,
+      "detail": "('-5.21', -5.21)"
+    },
+    {
+      "name": "A7_flag_ok_FATAL_RATE_YOY_2007",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_FATAL_RATE_YOY_2008",
+      "ok": true,
+      "detail": "(-4.4, -4.4)"
+    },
+    {
+      "name": "A6_comp_FATAL_RATE_YOY_2008",
+      "ok": true,
+      "detail": "('-4.4', -4.4)"
+    },
+    {
+      "name": "A7_flag_ok_FATAL_RATE_YOY_2008",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_FATAL_RATE_YOY_2009",
+      "ok": true,
+      "detail": "(-5.7, -5.7)"
+    },
+    {
+      "name": "A6_comp_FATAL_RATE_YOY_2009",
+      "ok": true,
+      "detail": "('-5.75', -5.75)"
+    },
+    {
+      "name": "A7_flag_ok_FATAL_RATE_YOY_2009",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_FATAL_RATE_YOY_2010",
+      "ok": true,
+      "detail": "(-4.9, -4.9)"
+    },
+    {
+      "name": "A6_comp_FATAL_RATE_YOY_2010",
+      "ok": true,
+      "detail": "('-4.88', -4.88)"
+    },
+    {
+      "name": "A7_flag_ok_FATAL_RATE_YOY_2010",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_FATAL_RATE_YOY_2011",
+      "ok": true,
+      "detail": "(1.3, 1.3)"
+    },
+    {
+      "name": "A6_comp_FATAL_RATE_YOY_2011",
+      "ok": true,
+      "detail": "('1.28', 1.28)"
+    },
+    {
+      "name": "A7_flag_ok_FATAL_RATE_YOY_2011",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_FATAL_RATE_YOY_2012",
+      "ok": true,
+      "detail": "(-7.6, -7.6)"
+    },
+    {
+      "name": "A6_comp_FATAL_RATE_YOY_2012",
+      "ok": true,
+      "detail": "('-7.59', -7.59)"
+    },
+    {
+      "name": "A7_flag_ok_FATAL_RATE_YOY_2012",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_FATAL_RATE_YOY_2013",
+      "ok": true,
+      "detail": "(-2.7, -2.7)"
+    },
+    {
+      "name": "A6_comp_FATAL_RATE_YOY_2013",
+      "ok": true,
+      "detail": "('-2.74', -2.74)"
+    },
+    {
+      "name": "A7_flag_ok_FATAL_RATE_YOY_2013",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_FATAL_RATE_YOY_2014",
+      "ok": true,
+      "detail": "(-18.3, -18.3)"
+    },
+    {
+      "name": "A6_comp_FATAL_RATE_YOY_2014",
+      "ok": true,
+      "detail": "('-18.31', -18.31)"
+    },
+    {
+      "name": "A7_flag_ok_FATAL_RATE_YOY_2014",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_FATAL_RATE_YOY_2015",
+      "ok": true,
+      "detail": "(-8.6, -8.6)"
+    },
+    {
+      "name": "A6_comp_FATAL_RATE_YOY_2015",
+      "ok": true,
+      "detail": "('-8.62', -8.62)"
+    },
+    {
+      "name": "A7_flag_ok_FATAL_RATE_YOY_2015",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_FATAL_RATE_YOY_2016",
+      "ok": true,
+      "detail": "(0.0, 0.0)"
+    },
+    {
+      "name": "A6_comp_FATAL_RATE_YOY_2016",
+      "ok": true,
+      "detail": "('0.0', 0.0)"
+    },
+    {
+      "name": "A7_flag_ok_FATAL_RATE_YOY_2016",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_FATAL_RATE_YOY_2017",
+      "ok": true,
+      "detail": "(-1.9, -1.9)"
+    },
+    {
+      "name": "A6_comp_FATAL_RATE_YOY_2017",
+      "ok": true,
+      "detail": "('-1.89', -1.89)"
+    },
+    {
+      "name": "A7_flag_ok_FATAL_RATE_YOY_2017",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_FATAL_RATE_YOY_2018",
+      "ok": true,
+      "detail": "(-1.9, -1.9)"
+    },
+    {
+      "name": "A6_comp_FATAL_RATE_YOY_2018",
+      "ok": true,
+      "detail": "('-1.92', -1.92)"
+    },
+    {
+      "name": "A7_flag_ok_FATAL_RATE_YOY_2018",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_FATAL_RATE_YOY_2019",
+      "ok": true,
+      "detail": "(-9.8, -9.8)"
+    },
+    {
+      "name": "A6_comp_FATAL_RATE_YOY_2019",
+      "ok": true,
+      "detail": "('-9.8', -9.8)"
+    },
+    {
+      "name": "A7_flag_ok_FATAL_RATE_YOY_2019",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_FATAL_RATE_YOY_2020",
+      "ok": true,
+      "detail": "(0.0, 0.0)"
+    },
+    {
+      "name": "A6_comp_FATAL_RATE_YOY_2020",
+      "ok": true,
+      "detail": "('0.0', 0.0)"
+    },
+    {
+      "name": "A7_flag_ok_FATAL_RATE_YOY_2020",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_FATAL_RATE_YOY_2021",
+      "ok": true,
+      "detail": "(-6.5, -6.5)"
+    },
+    {
+      "name": "A6_comp_FATAL_RATE_YOY_2021",
+      "ok": true,
+      "detail": "('-6.52', -6.52)"
+    },
+    {
+      "name": "A7_flag_ok_FATAL_RATE_YOY_2021",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_FATAL_RATE_YOY_2022",
+      "ok": true,
+      "detail": "(0.0, 0.0)"
+    },
+    {
+      "name": "A6_comp_FATAL_RATE_YOY_2022",
+      "ok": true,
+      "detail": "('0.0', 0.0)"
+    },
+    {
+      "name": "A7_flag_ok_FATAL_RATE_YOY_2022",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_FATAL_RATE_YOY_2023",
+      "ok": true,
+      "detail": "(-9.3, -9.3)"
+    },
+    {
+      "name": "A6_comp_FATAL_RATE_YOY_2023",
+      "ok": true,
+      "detail": "('-9.3', -9.3)"
+    },
+    {
+      "name": "A7_flag_ok_FATAL_RATE_YOY_2023",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_FATAL_RATE_YOY_2024",
+      "ok": true,
+      "detail": "(0.0, 0.0)"
+    },
+    {
+      "name": "A6_comp_FATAL_RATE_YOY_2024",
+      "ok": true,
+      "detail": "('0.0', 0.0)"
+    },
+    {
+      "name": "A7_flag_ok_FATAL_RATE_YOY_2024",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_FATAL_RATE_YOY_2025",
+      "ok": true,
+      "detail": "(-2.6, -2.6)"
+    },
+    {
+      "name": "A6_comp_FATAL_RATE_YOY_2025",
+      "ok": true,
+      "detail": "('-2.56', -2.56)"
+    },
+    {
+      "name": "A7_flag_ok_FATAL_RATE_YOY_2025",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_DEATHS_YOY_1998",
+      "ok": true,
+      "detail": "(-19.3, -19.3)"
+    },
+    {
+      "name": "A5_printed_DEATHS_YOY_1999",
+      "ok": true,
+      "detail": "(3.6, 3.6)"
+    },
+    {
+      "name": "A6_comp_DEATHS_YOY_1999",
+      "ok": true,
+      "detail": "('3.57', 3.57)"
+    },
+    {
+      "name": "A7_flag_ok_DEATHS_YOY_1999",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_DEATHS_YOY_2000",
+      "ok": true,
+      "detail": "(10.3, 10.3)"
+    },
+    {
+      "name": "A6_comp_DEATHS_YOY_2000",
+      "ok": true,
+      "detail": "('10.34', 10.34)"
+    },
+    {
+      "name": "A7_flag_ok_DEATHS_YOY_2000",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_DEATHS_YOY_2001",
+      "ok": true,
+      "detail": "(8.7, 8.7)"
+    },
+    {
+      "name": "A6_comp_DEATHS_YOY_2001",
+      "ok": true,
+      "detail": "('8.7', 8.7)"
+    },
+    {
+      "name": "A7_flag_ok_DEATHS_YOY_2001",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_DEATHS_YOY_2002",
+      "ok": true,
+      "detail": "(None, None)"
+    },
+    {
+      "name": "A6_comp_DEATHS_YOY_2002",
+      "ok": true,
+      "detail": "('-5.2', -5.2)"
+    },
+    {
+      "name": "A5_printed_DEATHS_YOY_2003",
+      "ok": true,
+      "detail": "(10.9, 10.9)"
+    },
+    {
+      "name": "A6_comp_DEATHS_YOY_2003",
+      "ok": true,
+      "detail": "('3.69', 3.69)"
+    },
+    {
+      "name": "A5_printed_DEATHS_YOY_2004",
+      "ok": true,
+      "detail": "(-4.3, -4.3)"
+    },
+    {
+      "name": "A6_comp_DEATHS_YOY_2004",
+      "ok": true,
+      "detail": "('-4.26', -4.26)"
+    },
+    {
+      "name": "A7_flag_ok_DEATHS_YOY_2004",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_DEATHS_YOY_2005",
+      "ok": true,
+      "detail": "(-11.8, -11.8)"
+    },
+    {
+      "name": "A6_comp_DEATHS_YOY_2005",
+      "ok": true,
+      "detail": "('-11.76', -11.76)"
+    },
+    {
+      "name": "A7_flag_ok_DEATHS_YOY_2005",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_DEATHS_YOY_2006",
+      "ok": true,
+      "detail": "(-1.9, -1.9)"
+    },
+    {
+      "name": "A6_comp_DEATHS_YOY_2006",
+      "ok": true,
+      "detail": "('-1.93', -1.93)"
+    },
+    {
+      "name": "A7_flag_ok_DEATHS_YOY_2006",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_DEATHS_YOY_2007",
+      "ok": true,
+      "detail": "(-3.5, -3.5)"
+    },
+    {
+      "name": "A6_comp_DEATHS_YOY_2007",
+      "ok": true,
+      "detail": "('-3.53', -3.53)"
+    },
+    {
+      "name": "A7_flag_ok_DEATHS_YOY_2007",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_DEATHS_YOY_2008",
+      "ok": true,
+      "detail": "(-0.6, -0.6)"
+    },
+    {
+      "name": "A6_comp_DEATHS_YOY_2008",
+      "ok": true,
+      "detail": "('-0.6', -0.6)"
+    },
+    {
+      "name": "A7_flag_ok_DEATHS_YOY_2008",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_DEATHS_YOY_2009",
+      "ok": true,
+      "detail": "(-10.7, -10.7)"
+    },
+    {
+      "name": "A6_comp_DEATHS_YOY_2009",
+      "ok": true,
+      "detail": "('-10.72', -10.72)"
+    },
+    {
+      "name": "A7_flag_ok_DEATHS_YOY_2009",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_DEATHS_YOY_2010",
+      "ok": true,
+      "detail": "(0.8, 0.8)"
+    },
+    {
+      "name": "A6_comp_DEATHS_YOY_2010",
+      "ok": true,
+      "detail": "('0.78', 0.78)"
+    },
+    {
+      "name": "A7_flag_ok_DEATHS_YOY_2010",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_DEATHS_YOY_2011",
+      "ok": true,
+      "detail": "(-3.7, -3.7)"
+    },
+    {
+      "name": "A6_comp_DEATHS_YOY_2011",
+      "ok": true,
+      "detail": "('-3.68', -3.68)"
+    },
+    {
+      "name": "A7_flag_ok_DEATHS_YOY_2011",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_DEATHS_YOY_2012",
+      "ok": true,
+      "detail": "(0.2, 0.2)"
+    },
+    {
+      "name": "A6_comp_DEATHS_YOY_2012",
+      "ok": true,
+      "detail": "('0.22', 0.22)"
+    },
+    {
+      "name": "A7_flag_ok_DEATHS_YOY_2012",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_DEATHS_YOY_2013",
+      "ok": true,
+      "detail": "(3.5, 3.5)"
+    },
+    {
+      "name": "A6_comp_DEATHS_YOY_2013",
+      "ok": true,
+      "detail": "('3.49', 3.49)"
+    },
+    {
+      "name": "A7_flag_ok_DEATHS_YOY_2013",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_DEATHS_YOY_2014",
+      "ok": true,
+      "detail": "(-4.1, -4.1)"
+    },
+    {
+      "name": "A6_comp_DEATHS_YOY_2014",
+      "ok": true,
+      "detail": "('-4.1', -4.1)"
+    },
+    {
+      "name": "A7_flag_ok_DEATHS_YOY_2014",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_DEATHS_YOY_2015",
+      "ok": true,
+      "detail": "(-2.2, -2.2)"
+    },
+    {
+      "name": "A6_comp_DEATHS_YOY_2015",
+      "ok": true,
+      "detail": "('-2.16', -2.16)"
+    },
+    {
+      "name": "A7_flag_ok_DEATHS_YOY_2015",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_DEATHS_YOY_2016",
+      "ok": true,
+      "detail": "(-1.8, -1.8)"
+    },
+    {
+      "name": "A6_comp_DEATHS_YOY_2016",
+      "ok": true,
+      "detail": "('-1.82', -1.82)"
+    },
+    {
+      "name": "A7_flag_ok_DEATHS_YOY_2016",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_DEATHS_YOY_2017",
+      "ok": true,
+      "detail": "(10.1, 10.1)"
+    },
+    {
+      "name": "A6_comp_DEATHS_YOY_2017",
+      "ok": true,
+      "detail": "('10.13', 10.13)"
+    },
+    {
+      "name": "A7_flag_ok_DEATHS_YOY_2017",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_DEATHS_YOY_2018",
+      "ok": true,
+      "detail": "(9.5, 9.5)"
+    },
+    {
+      "name": "A6_comp_DEATHS_YOY_2018",
+      "ok": true,
+      "detail": "('9.45', 9.45)"
+    },
+    {
+      "name": "A7_flag_ok_DEATHS_YOY_2018",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_DEATHS_YOY_2019",
+      "ok": true,
+      "detail": "(-5.7, -5.7)"
+    },
+    {
+      "name": "A6_comp_DEATHS_YOY_2019",
+      "ok": true,
+      "detail": "('-5.7', -5.7)"
+    },
+    {
+      "name": "A7_flag_ok_DEATHS_YOY_2019",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_DEATHS_YOY_2020",
+      "ok": true,
+      "detail": "(2.1, 2.1)"
+    },
+    {
+      "name": "A6_comp_DEATHS_YOY_2020",
+      "ok": true,
+      "detail": "('2.08', 2.08)"
+    },
+    {
+      "name": "A7_flag_ok_DEATHS_YOY_2020",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_DEATHS_YOY_2021",
+      "ok": true,
+      "detail": "(0.9, 0.9)"
+    },
+    {
+      "name": "A6_comp_DEATHS_YOY_2021",
+      "ok": true,
+      "detail": "('0.87', 0.87)"
+    },
+    {
+      "name": "A7_flag_ok_DEATHS_YOY_2021",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_DEATHS_YOY_2022",
+      "ok": true,
+      "detail": "(6.9, 6.9)"
+    },
+    {
+      "name": "A6_comp_DEATHS_YOY_2022",
+      "ok": true,
+      "detail": "('6.88', 6.88)"
+    },
+    {
+      "name": "A7_flag_ok_DEATHS_YOY_2022",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_DEATHS_YOY_2023",
+      "ok": true,
+      "detail": "(-9.3, -9.3)"
+    },
+    {
+      "name": "A6_comp_DEATHS_YOY_2023",
+      "ok": true,
+      "detail": "('-9.31', -9.31)"
+    },
+    {
+      "name": "A7_flag_ok_DEATHS_YOY_2023",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_DEATHS_YOY_2024",
+      "ok": true,
+      "detail": "(4.1, 4.1)"
+    },
+    {
+      "name": "A6_comp_DEATHS_YOY_2024",
+      "ok": true,
+      "detail": "('4.07', 4.07)"
+    },
+    {
+      "name": "A7_flag_ok_DEATHS_YOY_2024",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_DEATHS_YOY_2025",
+      "ok": true,
+      "detail": "(7.1, 7.1)"
+    },
+    {
+      "name": "A6_comp_DEATHS_YOY_2025",
+      "ok": true,
+      "detail": "('7.15', 7.15)"
+    },
+    {
+      "name": "A7_flag_ok_DEATHS_YOY_2025",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_DISEASE_YOY_1998",
+      "ok": true,
+      "detail": "(-13.3, -13.3)"
+    },
+    {
+      "name": "A5_printed_DISEASE_YOY_1999",
+      "ok": true,
+      "detail": "(48.6, 48.6)"
+    },
+    {
+      "name": "A6_comp_DISEASE_YOY_1999",
+      "ok": true,
+      "detail": "('48.64', 48.64)"
+    },
+    {
+      "name": "A7_flag_ok_DISEASE_YOY_1999",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_DISEASE_YOY_2000",
+      "ok": true,
+      "detail": "(48.3, 48.3)"
+    },
+    {
+      "name": "A6_comp_DISEASE_YOY_2000",
+      "ok": true,
+      "detail": "('48.28', 48.28)"
+    },
+    {
+      "name": "A7_flag_ok_DISEASE_YOY_2000",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_DISEASE_YOY_2001",
+      "ok": true,
+      "detail": "(39.5, 39.5)"
+    },
+    {
+      "name": "A6_comp_DISEASE_YOY_2001",
+      "ok": true,
+      "detail": "('39.55', 39.55)"
+    },
+    {
+      "name": "A7_flag_ok_DISEASE_YOY_2001",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_DISEASE_YOY_2002",
+      "ok": true,
+      "detail": "(-4.2, -4.2)"
+    },
+    {
+      "name": "A6_comp_DISEASE_YOY_2002",
+      "ok": true,
+      "detail": "('-4.17', -4.17)"
+    },
+    {
+      "name": "A7_flag_ok_DISEASE_YOY_2002",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_DISEASE_YOY_2003",
+      "ok": true,
+      "detail": "(68.5, 68.5)"
+    },
+    {
+      "name": "A6_comp_DISEASE_YOY_2003",
+      "ok": true,
+      "detail": "('68.54', 68.54)"
+    },
+    {
+      "name": "A7_flag_ok_DISEASE_YOY_2003",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_DISEASE_YOY_2004",
+      "ok": true,
+      "detail": "(0.6, 0.6)"
+    },
+    {
+      "name": "A6_comp_DISEASE_YOY_2004",
+      "ok": true,
+      "detail": "('0.58', 0.58)"
+    },
+    {
+      "name": "A7_flag_ok_DISEASE_YOY_2004",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_DISEASE_YOY_2005",
+      "ok": true,
+      "detail": "(-18.4, -18.4)"
+    },
+    {
+      "name": "A6_comp_DISEASE_YOY_2005",
+      "ok": true,
+      "detail": "('-18.38', -18.38)"
+    },
+    {
+      "name": "A7_flag_ok_DISEASE_YOY_2005",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_DISEASE_YOY_2006",
+      "ok": true,
+      "detail": "(36.6, 36.6)"
+    },
+    {
+      "name": "A6_comp_DISEASE_YOY_2006",
+      "ok": true,
+      "detail": "('36.56', 36.56)"
+    },
+    {
+      "name": "A7_flag_ok_DISEASE_YOY_2006",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_DISEASE_YOY_2007",
+      "ok": true,
+      "detail": "(12.1, 12.1)"
+    },
+    {
+      "name": "A6_comp_DISEASE_YOY_2007",
+      "ok": true,
+      "detail": "('12.09', 12.09)"
+    },
+    {
+      "name": "A7_flag_ok_DISEASE_YOY_2007",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_DISEASE_YOY_2008",
+      "ok": true,
+      "detail": "(-15.1, -15.1)"
+    },
+    {
+      "name": "A6_comp_DISEASE_YOY_2008",
+      "ok": true,
+      "detail": "('-15.15', -15.15)"
+    },
+    {
+      "name": "A7_flag_ok_DISEASE_YOY_2008",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_DISEASE_YOY_2009",
+      "ok": true,
+      "detail": "(-10.4, -10.4)"
+    },
+    {
+      "name": "A6_comp_DISEASE_YOY_2009",
+      "ok": true,
+      "detail": "('-10.41', -10.41)"
+    },
+    {
+      "name": "A7_flag_ok_DISEASE_YOY_2009",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_DISEASE_YOY_2010",
+      "ok": true,
+      "detail": "(-10.5, -10.5)"
+    },
+    {
+      "name": "A6_comp_DISEASE_YOY_2010",
+      "ok": true,
+      "detail": "('-10.53', -10.53)"
+    },
+    {
+      "name": "A7_flag_ok_DISEASE_YOY_2010",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_DISEASE_YOY_2011",
+      "ok": true,
+      "detail": "(-7.1, -7.1)"
+    },
+    {
+      "name": "A6_comp_DISEASE_YOY_2011",
+      "ok": true,
+      "detail": "('-7.13', -7.13)"
+    },
+    {
+      "name": "A7_flag_ok_DISEASE_YOY_2011",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_DISEASE_YOY_2012",
+      "ok": true,
+      "detail": "(3.1, 3.1)"
+    },
+    {
+      "name": "A6_comp_DISEASE_YOY_2012",
+      "ok": true,
+      "detail": "('3.1', 3.1)"
+    },
+    {
+      "name": "A7_flag_ok_DISEASE_YOY_2012",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_DISEASE_YOY_2013",
+      "ok": true,
+      "detail": "(2.1, 2.1)"
+    },
+    {
+      "name": "A6_comp_DISEASE_YOY_2013",
+      "ok": true,
+      "detail": "('2.07', 2.07)"
+    },
+    {
+      "name": "A7_flag_ok_DISEASE_YOY_2013",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_DISEASE_YOY_2014",
+      "ok": true,
+      "detail": "(0.7, 0.7)"
+    },
+    {
+      "name": "A6_comp_DISEASE_YOY_2014",
+      "ok": true,
+      "detail": "('0.67', 0.67)"
+    },
+    {
+      "name": "A7_flag_ok_DISEASE_YOY_2014",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_DISEASE_YOY_2015",
+      "ok": true,
+      "detail": "(3.1, 3.1)"
+    },
+    {
+      "name": "A6_comp_DISEASE_YOY_2015",
+      "ok": true,
+      "detail": "('3.14', 3.14)"
+    },
+    {
+      "name": "A7_flag_ok_DISEASE_YOY_2015",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_DISEASE_YOY_2016",
+      "ok": true,
+      "detail": "(-0.5, -0.5)"
+    },
+    {
+      "name": "A6_comp_DISEASE_YOY_2016",
+      "ok": true,
+      "detail": "('-0.54', -0.54)"
+    },
+    {
+      "name": "A7_flag_ok_DISEASE_YOY_2016",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_DISEASE_YOY_2017",
+      "ok": true,
+      "detail": "(16.6, 16.6)"
+    },
+    {
+      "name": "A6_comp_DISEASE_YOY_2017",
+      "ok": true,
+      "detail": "('16.59', 16.59)"
+    },
+    {
+      "name": "A7_flag_ok_DISEASE_YOY_2017",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_DISEASE_YOY_2018",
+      "ok": true,
+      "detail": "(24.9, 24.9)"
+    },
+    {
+      "name": "A6_comp_DISEASE_YOY_2018",
+      "ok": true,
+      "detail": "('24.94', 24.94)"
+    },
+    {
+      "name": "A7_flag_ok_DISEASE_YOY_2018",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_DISEASE_YOY_2019",
+      "ok": true,
+      "detail": "(32.4, 32.4)"
+    },
+    {
+      "name": "A6_comp_DISEASE_YOY_2019",
+      "ok": true,
+      "detail": "('32.44', 32.44)"
+    },
+    {
+      "name": "A7_flag_ok_DISEASE_YOY_2019",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_DISEASE_YOY_2020",
+      "ok": true,
+      "detail": "(5.3, 5.3)"
+    },
+    {
+      "name": "A6_comp_DISEASE_YOY_2020",
+      "ok": true,
+      "detail": "('5.27', 5.27)"
+    },
+    {
+      "name": "A7_flag_ok_DISEASE_YOY_2020",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_DISEASE_YOY_2021",
+      "ok": true,
+      "detail": "(27.8, 27.8)"
+    },
+    {
+      "name": "A6_comp_DISEASE_YOY_2021",
+      "ok": true,
+      "detail": "('27.75', 27.75)"
+    },
+    {
+      "name": "A7_flag_ok_DISEASE_YOY_2021",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_DISEASE_YOY_2022",
+      "ok": true,
+      "detail": "(13.2, 13.2)"
+    },
+    {
+      "name": "A6_comp_DISEASE_YOY_2022",
+      "ok": true,
+      "detail": "('13.21', 13.21)"
+    },
+    {
+      "name": "A7_flag_ok_DISEASE_YOY_2022",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_DISEASE_YOY_2023",
+      "ok": true,
+      "detail": "(0.9, 0.9)"
+    },
+    {
+      "name": "A6_comp_DISEASE_YOY_2023",
+      "ok": true,
+      "detail": "('0.85', 0.85)"
+    },
+    {
+      "name": "A7_flag_ok_DISEASE_YOY_2023",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_DISEASE_YOY_2024",
+      "ok": true,
+      "detail": "(15.7, 15.7)"
+    },
+    {
+      "name": "A6_comp_DISEASE_YOY_2024",
+      "ok": true,
+      "detail": "('15.72', 15.72)"
+    },
+    {
+      "name": "A7_flag_ok_DISEASE_YOY_2024",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A5_printed_DISEASE_YOY_2025",
+      "ok": true,
+      "detail": "(25.3, 25.3)"
+    },
+    {
+      "name": "A6_comp_DISEASE_YOY_2025",
+      "ok": true,
+      "detail": "('25.29', 25.29)"
+    },
+    {
+      "name": "A7_flag_ok_DISEASE_YOY_2025",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "A8_missing_exactly_2_2002",
+      "ok": true,
+      "detail": "[('FATAL_RATE_YOY', 2002), ('DEATHS_YOY', 2002)]"
+    },
+    {
+      "name": "A9_yoy_flag_counts",
+      "ok": true,
+      "detail": "{'no_base_year': 5, 'ok': 132, 'missing_printed': 2, 'mismatch_gt_0.2pp': 1}"
+    },
+    {
+      "name": "B1_industry_11_rows",
+      "ok": true,
+      "detail": "11"
+    },
+    {
+      "name": "B2_size_7_rows",
+      "ok": true,
+      "detail": "7"
+    },
+    {
+      "name": "B3_industry_in_text_전체",
+      "ok": true,
+      "detail": "전\\s*체\\s+22,754,436\\s+147,130"
+    },
+    {
+      "name": "B3_industry_in_text_광업",
+      "ok": true,
+      "detail": "광\\s*업\\s+8,931\\s+2,444"
+    },
+    {
+      "name": "B3_industry_in_text_제조업",
+      "ok": true,
+      "detail": "제\\s*조\\s*업\\s+4,119,765\\s+32,847"
+    },
+    {
+      "name": "B3_industry_in_text_건설업",
+      "ok": true,
+      "detail": "건\\s*설\\s*업\\s+2,345,955\\s+36,059"
+    },
+    {
+      "name": "B3_industry_in_text_전기·가스·증기·수도사업",
+      "ok": true,
+      "detail": "전\\s*기\\s*·\\s*가\\s*스\\s*·\\s*증\\s*기\\s*·\\s*수\\s*도\\s*사\\s*업\\s+81,882\\s+112"
+    },
+    {
+      "name": "B3_industry_in_text_운수창고통신업",
+      "ok": true,
+      "detail": "운\\s*수\\s*창\\s*고\\s*통\\s*신\\s*업\\s+1,573,058\\s+17,709"
+    },
+    {
+      "name": "B3_industry_in_text_임업",
+      "ok": true,
+      "detail": "임\\s*업\\s+163,733\\s+1,002"
+    },
+    {
+      "name": "B3_industry_in_text_어업",
+      "ok": true,
+      "detail": "어\\s*업\\s+6,213\\s+42"
+    },
+    {
+      "name": "B3_industry_in_text_농업",
+      "ok": true,
+      "detail": "농\\s*업\\s+124,494\\s+759"
+    },
+    {
+      "name": "B3_industry_in_text_금융및보험업",
+      "ok": true,
+      "detail": "금\\s*융\\s*및\\s*보\\s*험\\s*업\\s+876,409\\s+663"
+    },
+    {
+      "name": "B3_industry_in_text_기타의사업",
+      "ok": true,
+      "detail": "기\\s*타\\s*의\\s*사\\s*업\\s+13,297,336\\s+55,493"
+    },
+    {
+      "name": "B4_size_in_text_5인미만",
+      "ok": true,
+      "detail": "5\\s*인\\s*미\\s*만\\s+3,773,309\\s+42,153"
+    },
+    {
+      "name": "B4_size_in_text_5인~49인",
+      "ok": true,
+      "detail": "5\\s*인\\s*\\~\\s*4\\s*9\\s*인\\s+9,396,962\\s+59,373"
+    },
+    {
+      "name": "B4_size_in_text_50인~99인",
+      "ok": true,
+      "detail": "5\\s*0\\s*인\\s*\\~\\s*9\\s*9\\s*인\\s+2,290,342\\s+11,826"
+    },
+    {
+      "name": "B4_size_in_text_100인~299인",
+      "ok": true,
+      "detail": "1\\s*0\\s*0\\s*인\\s*\\~\\s*2\\s*9\\s*9\\s*인\\s+2,837,326\\s+14,904"
+    },
+    {
+      "name": "B4_size_in_text_300인~999인",
+      "ok": true,
+      "detail": "3\\s*0\\s*0\\s*인\\s*\\~\\s*9\\s*9\\s*9\\s*인\\s+2,067,441\\s+9,194"
+    },
+    {
+      "name": "B4_size_in_text_1,000인이상",
+      "ok": true,
+      "detail": "1\\s*,\\s*0\\s*0\\s*0\\s*인\\s*이\\s*상\\s+2,232,396\\s+9,680"
+    },
+    {
+      "name": "B5_ind_rate_2025_전체",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B5_ind_rate_2025_광업",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B5_ind_rate_2025_제조업",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B5_ind_rate_2025_건설업",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B5_ind_rate_2025_전기·가스·증기·수도사업",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B5_ind_rate_2025_운수창고통신업",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B5_ind_rate_2025_임업",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B5_ind_rate_2025_어업",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B5_ind_rate_2025_농업",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B5_ind_rate_2025_금융및보험업",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B5_ind_rate_2025_기타의사업",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B6_size_rate_2025_전체",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B6_size_rate_2025_5인미만",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B6_size_rate_2025_5인~49인",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B6_size_rate_2025_50인~99인",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B6_size_rate_2025_100인~299인",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B6_size_rate_2025_300인~999인",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "B6_size_rate_2025_1,000인이상",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "C1_q_rows_24",
+      "ok": true,
+      "detail": "24"
+    },
+    {
+      "name": "C2_Q2_rate",
+      "ok": true,
+      "detail": "('0.32', '0.32')"
+    },
+    {
+      "name": "C2_Q2_accident_rate",
+      "ok": true,
+      "detail": "('0.24', '0.24')"
+    },
+    {
+      "name": "C2_Q2_disease_rate",
+      "ok": true,
+      "detail": "('0.09', '0.09')"
+    },
+    {
+      "name": "C2_Q2_fatality_rate_10k",
+      "ok": true,
+      "detail": "('0.45', '0.45')"
+    },
+    {
+      "name": "C2_Q2_accident_fatality_rate_10k",
+      "ok": true,
+      "detail": "('0.17', '0.17')"
+    },
+    {
+      "name": "C2_Q2_disease_fatality_rate_10k",
+      "ok": true,
+      "detail": "('0.27', '0.27')"
+    },
+    {
+      "name": "C2_Q2_victims",
+      "ok": true,
+      "detail": "('75,872', '75872.0')"
+    },
+    {
+      "name": "C2_Q2_accident_victims",
+      "ok": true,
+      "detail": "('55,453', '55453.0')"
+    },
+    {
+      "name": "C2_Q2_disease_victims",
+      "ok": true,
+      "detail": "('20,419', '20419.0')"
+    },
+    {
+      "name": "C2_Q2_deaths",
+      "ok": true,
+      "detail": "('1,049', '1049.0')"
+    },
+    {
+      "name": "C2_Q2_accident_deaths",
+      "ok": true,
+      "detail": "('409', '409.0')"
+    },
+    {
+      "name": "C2_Q2_disease_deaths",
+      "ok": true,
+      "detail": "('640', '640.0')"
+    },
+    {
+      "name": "C2_Q3_rate",
+      "ok": true,
+      "detail": "('0.50', '0.5')"
+    },
+    {
+      "name": "C2_Q3_accident_rate",
+      "ok": true,
+      "detail": "('0.36', '0.36')"
+    },
+    {
+      "name": "C2_Q3_disease_rate",
+      "ok": true,
+      "detail": "('0.13', '0.13')"
+    },
+    {
+      "name": "C2_Q3_fatality_rate_10k",
+      "ok": true,
+      "detail": "('0.66', '0.66')"
+    },
+    {
+      "name": "C2_Q3_accident_fatality_rate_10k",
+      "ok": true,
+      "detail": "('0.25', '0.25')"
+    },
+    {
+      "name": "C2_Q3_disease_fatality_rate_10k",
+      "ok": true,
+      "detail": "('0.41', '0.41')"
+    },
+    {
+      "name": "C2_Q3_victims",
+      "ok": true,
+      "detail": "('118,028', '118028.0')"
+    },
+    {
+      "name": "C2_Q3_accident_victims",
+      "ok": true,
+      "detail": "('86,532', '86532.0')"
+    },
+    {
+      "name": "C2_Q3_disease_victims",
+      "ok": true,
+      "detail": "('31,496', '31496.0')"
+    },
+    {
+      "name": "C2_Q3_deaths",
+      "ok": true,
+      "detail": "('1,564', '1564.0')"
+    },
+    {
+      "name": "C2_Q3_accident_deaths",
+      "ok": true,
+      "detail": "('584', '584.0')"
+    },
+    {
+      "name": "C2_Q3_disease_deaths",
+      "ok": true,
+      "detail": "('980', '980.0')"
+    },
+    {
+      "name": "D1_rate_1998_2025",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D2_rate_2003_2017",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D3_rate_2017_2025",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D4_fatal_1998_2025",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D5_disease_1998_2025",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D6_deaths_2024_2025",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D7_disease_share_2025",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D8_rate_recalc_2025",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D9_rate_recalc_2024",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D10_counterfactual_0.6869",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D11_counterfactual_pct_precise_3.05",
+      "ok": true,
+      "detail": "3.05"
+    },
+    {
+      "name": "D11b_counterfactual_pct_rounded_repr_3.06",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D12_victims_effect_3.05",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D13_denom_effect_-5.86",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D14_net_-2.99",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D15_lt300_2025_0.7009",
+      "ok": true,
+      "detail": "0.7009"
+    },
+    {
+      "name": "D16_lt300_2024_0.7030",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D17_ge300_2025_0.4389",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D18_ge300_2024_0.4989",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D19_workers_gap_2025_156660",
+      "ok": true,
+      "detail": "(156660, 156660)"
+    },
+    {
+      "name": "D20_workers_gap_2024_0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D21_closure_victims_deaths",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D22_gap_share_0.69",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D23_window_rate_1998-2025",
+      "ok": true,
+      "detail": "(-4.41, -4.41)"
+    },
+    {
+      "name": "D23_window_rate_2002-2025",
+      "ok": true,
+      "detail": "(-15.58, -15.58)"
+    },
+    {
+      "name": "D23_window_rate_2011-2025",
+      "ok": true,
+      "detail": "(0.0, 0.0)"
+    },
+    {
+      "name": "D24_cagr_present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D25_rate_2019_2022_12.07",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D26_8102_ratio_2.6",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D27_8102_anchors_all_present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D28_quarterly_page_matches_q2",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D29_indicator_annual_consistency",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "D30_q3_minus_q2",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "E1_attachments_62",
+      "ok": true,
+      "detail": "62"
+    },
+    {
+      "name": "E2_att_top_q3",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "E3_att_2025_annual_present",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "E4_breaks_6",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "F1_manifest_6",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "F2_sha_kr_idx1514.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "F2_sha_kr_idx1514_stat_full.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "F2_sha_kr_idx8102.html",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "F2_sha_kr_att_2025_annual.hwp",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "F2_sha_kr_att_2026Q2.hwpx",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "F2_sha_kr_att_2026Q3.hwpx",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "F3_8102_definition",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "F4_8102_2001년 2.6명",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "F4_8102_2010년 1.36명",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "F4_8102_2021년 1.07명",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "F4_8102_2022년에 1.10명",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "F4_8102_2023년에 0.98명",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "F4_8102_2,248명",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "F4_8102_2,098명",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "F5_1514_1998~2001년 자료와 2002년 이후 ",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "F5_1514_1998~2010년 연도자료와 2011년 이",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "F5_1514_'14.7.1.부터 발생한 재해",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "F5_1514_2015년 이후 산업재해현황 연도자료",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "F5_1514_18.1.1.부터 확대 적용",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "F5_1514_2026-12-08",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}

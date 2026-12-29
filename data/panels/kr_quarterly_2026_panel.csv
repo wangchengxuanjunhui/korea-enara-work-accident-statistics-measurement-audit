@@ -1,0 +1,25 @@
+period_label,period_code,metric_code,metric_ko,metric_en,value
+2026 Q2 cumulative (Jan-Jun),Q2,rate,재해율,Injury rate (%),0.32
+2026 Q2 cumulative (Jan-Jun),Q2,accident_rate,사고재해율,Accident rate (%),0.24
+2026 Q2 cumulative (Jan-Jun),Q2,disease_rate,질병재해율,Disease rate (%),0.09
+2026 Q2 cumulative (Jan-Jun),Q2,fatality_rate_10k,사망만인율,"Fatality rate per 10,000",0.45
+2026 Q2 cumulative (Jan-Jun),Q2,accident_fatality_rate_10k,사고사망만인율,"Accident fatality rate per 10,000",0.17
+2026 Q2 cumulative (Jan-Jun),Q2,disease_fatality_rate_10k,질병사망만인율,"Disease fatality rate per 10,000",0.27
+2026 Q2 cumulative (Jan-Jun),Q2,victims,재해자수,Injured workers (persons),75872.0
+2026 Q2 cumulative (Jan-Jun),Q2,accident_victims,사고재해자수,Accident victims,55453.0
+2026 Q2 cumulative (Jan-Jun),Q2,disease_victims,질병재해자수,Disease cases,20419.0
+2026 Q2 cumulative (Jan-Jun),Q2,deaths,사망자수,Fatalities,1049.0
+2026 Q2 cumulative (Jan-Jun),Q2,accident_deaths,사고사망자수,Accident fatalities,409.0
+2026 Q2 cumulative (Jan-Jun),Q2,disease_deaths,질병사망자수,Disease fatalities,640.0
+2026 Q3 cumulative (Jan-Sep),Q3,rate,재해율,Injury rate (%),0.5
+2026 Q3 cumulative (Jan-Sep),Q3,accident_rate,사고재해율,Accident rate (%),0.36
+2026 Q3 cumulative (Jan-Sep),Q3,disease_rate,질병재해율,Disease rate (%),0.13
+2026 Q3 cumulative (Jan-Sep),Q3,fatality_rate_10k,사망만인율,"Fatality rate per 10,000",0.66
+2026 Q3 cumulative (Jan-Sep),Q3,accident_fatality_rate_10k,사고사망만인율,"Accident fatality rate per 10,000",0.25
+2026 Q3 cumulative (Jan-Sep),Q3,disease_fatality_rate_10k,질병사망만인율,"Disease fatality rate per 10,000",0.41
+2026 Q3 cumulative (Jan-Sep),Q3,victims,재해자수,Injured workers (persons),118028.0
+2026 Q3 cumulative (Jan-Sep),Q3,accident_victims,사고재해자수,Accident victims,86532.0
+2026 Q3 cumulative (Jan-Sep),Q3,disease_victims,질병재해자수,Disease cases,31496.0
+2026 Q3 cumulative (Jan-Sep),Q3,deaths,사망자수,Fatalities,1564.0
+2026 Q3 cumulative (Jan-Sep),Q3,accident_deaths,사고사망자수,Accident fatalities,584.0
+2026 Q3 cumulative (Jan-Sep),Q3,disease_deaths,질병사망자수,Disease fatalities,980.0

@@ -1,0 +1,24 @@
+panel,series,period_or_year,value,unit,note
+A,allcause_printed,2025,0.99,per_10000,indicator 8102
+A,allcause_recomputed,2025,0.9879,per_10000,"2,248 / 22,754,436"
+A,accident_printed,2025,0.38,per_10000,indicator 1514
+A,accident_recomputed,2025,0.3832,per_10000,"872 / 22,754,436"
+A,ratio_printed,2025,2.6,ratio,all-cause / accident
+A,ratio_recomputed,2025,2.58,ratio,all-cause / accident
+B,q2_rate,2026 Q2 cumulative,0.32,percent,webpage narrative
+B,q3_rate,2026 Q3 cumulative,0.50,percent,latest attachment
+B,q2_victims,2026 Q2 cumulative,75872,persons,webpage narrative
+B,q3_victims,2026 Q3 cumulative,118028,persons,latest attachment
+B,q2_deaths,2026 Q2 cumulative,1049,persons,webpage narrative
+B,q3_deaths,2026 Q3 cumulative,1564,persons,latest attachment
+B,q2_disease,2026 Q2 cumulative,20419,cases,webpage narrative
+B,q3_disease,2026 Q3 cumulative,31496,cases,latest attachment
+C,2014_ascertainment_injury_rate,2014,-10.17,percent_change,
+C,2014_ascertainment_victims,2014,-1.00,percent_change,
+C,2014_ascertainment_deaths,2014,-4.10,percent_change,
+C,2015_death_definition_injury_rate,2015,-5.66,percent_change,
+C,2015_death_definition_victims,2015,-0.86,percent_change,
+C,2015_death_definition_deaths,2015,-2.16,percent_change,
+C,2018_commuting_exclusion_injury_rate,2018,12.50,percent_change,
+C,2018_commuting_exclusion_victims,2018,13.86,percent_change,
+C,2018_commuting_exclusion_deaths,2018,9.45,percent_change,

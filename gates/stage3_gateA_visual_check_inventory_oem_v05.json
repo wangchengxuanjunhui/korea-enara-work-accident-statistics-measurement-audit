@@ -1,0 +1,124 @@
+{
+  "generated": "2026-12-29 17:35:38",
+  "gate": "A",
+  "scope": "OEM v0.5 proof set (manuscript v0.5 + STROBE v5 + Supplementary Table S1), 110 dpi",
+  "docs": {
+    "manuscript": {
+      "pdf": "Manuscript_v0.5_OEM_门A校样.pdf",
+      "pdf_bytes": 780502,
+      "pdf_sha256": "b8331c126dbb3ce520e4e677bf36bc480ab4638cd54b57ce0a9af9e3aedd293b",
+      "pages": 15,
+      "rendered": 15,
+      "inspected": 15,
+      "missing": 0,
+      "sheets": [
+        {
+          "sheet": "manuscript_sheet01.png",
+          "pages": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "bytes": 1429311
+        },
+        {
+          "sheet": "manuscript_sheet02.png",
+          "pages": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "bytes": 1464345
+        },
+        {
+          "sheet": "manuscript_sheet03.png",
+          "pages": [
+            9,
+            10,
+            11,
+            12
+          ],
+          "bytes": 968657
+        },
+        {
+          "sheet": "manuscript_sheet04.png",
+          "pages": [
+            13,
+            14,
+            15
+          ],
+          "bytes": 478323
+        }
+      ],
+      "rendered_png_sha256": {
+        "1": "2a507144640270af3b33990124b731c2e8def69d49fbc5b1a4ef51929887bcd5",
+        "2": "b656773ca2705209223ae58069f93f4af422f08cab5514cc787b668a5961917d",
+        "3": "fa9f9a7cf387e4a101e4ee1561dd787c49d70744c7759cfc7e47ec3a9518617b",
+        "4": "3324d25f207b7747ff2ef9f6e38a9a55257b9bf602a634c2893229cd8ea5170f",
+        "5": "9d6bfed615d77b1b6d294b6fadee40384ac4e764b552f49917c23fc87e30406c",
+        "6": "e08151e7c3d92094ab453b5bc1902a84c2d7d255fe049be1f9111b35e2dd8035",
+        "7": "e261e4d8383e9a5cfe4c0bffb75641946173f7a116ad080b87fe92dc83fa7393",
+        "8": "b22e705dbc9c1eb0c651c15430536bd1b778cc6abac8925a9d51cc7b06406fce",
+        "9": "53245823d22c51ee7da60cceb5b6d879091b4c0c9bd75fdff66852219ac448ee",
+        "10": "bfa50210a9e0c2f7979faa035d5af7473f10d0b814eb6edbd5d27ae82fdd18e8",
+        "11": "3f4a940b24e3a1bf524effe20616df4c563146e2d51da9175d91ea4a201f73ca",
+        "12": "f4c6ba026b55d7739556839240463d6df031548a38ddbce82feb6e9d8a5b5fba",
+        "13": "c02ae2145bd3a7e67e5d66a80140debb475132f51a1fa6ca0f92c6c277f7c845",
+        "14": "1f9cd46f23484d988b0c3280ee593aa32d7ed789e1dc9b84e0c72b1cd5b8ebd2",
+        "15": "c8398853980951395bc1c39c0da4a3fce3ae7bc1db7463bc1e743e9521fe7b6f"
+      }
+    },
+    "strobe": {
+      "pdf": "STROBE_v5_OEM_门A校样.pdf",
+      "pdf_bytes": 138857,
+      "pdf_sha256": "e6a992e9b72af57a8ccb6b2058b20e25bb90739353a25b5d42a27b629d53cd57",
+      "pages": 2,
+      "rendered": 2,
+      "inspected": 2,
+      "missing": 0,
+      "sheets": [
+        {
+          "sheet": "strobe_sheet01.png",
+          "pages": [
+            1,
+            2
+          ],
+          "bytes": 563007
+        }
+      ],
+      "rendered_png_sha256": {
+        "1": "a5e0d45138be980bd99d9a455479af8dc33fb872b8614b15f3efd9fc199e35ae",
+        "2": "a1d44895276f3e1418868977b9118cf7a16f33f756f92afb9fb04fb3904a2528"
+      }
+    },
+    "table_s1": {
+      "pdf": "Table_S1_OEM_门A校样.pdf",
+      "pdf_bytes": 138548,
+      "pdf_sha256": "1b3d20c2e3615f4fe700ace32ad94f40cdf5fb13273b556839e4664150adf74e",
+      "pages": 1,
+      "rendered": 1,
+      "inspected": 1,
+      "missing": 0,
+      "sheets": [
+        {
+          "sheet": "table_s1_sheet01.png",
+          "pages": [
+            1
+          ],
+          "bytes": 151078
+        }
+      ],
+      "rendered_png_sha256": {
+        "1": "8219520175b83a76361581906f37a37b70ca2ab3f2f41a6da29d58a1cf3ead44"
+      }
+    }
+  },
+  "declared": 18,
+  "rendered": 18,
+  "inspected": 18,
+  "missing": 0,
+  "all_pass": true,
+  "visual_findings": []
+}

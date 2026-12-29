@@ -1,0 +1,1157 @@
+{
+  "generated_at": "2026-12-29 14:49:03",
+  "script": "verify_hist_annual_kr.py",
+  "script_sha256": "b71a9a8053c778e9382071adf9d98427e53a7b40b39472ed3595c94d7fcec028",
+  "n_checks": 160,
+  "n_fail": 0,
+  "all_pass": true,
+  "fails": [],
+  "checks": [
+    {
+      "id": "A1",
+      "desc": "历史年度报告与压缩包 12 件已下载且 SHA-256 与抓取清单一致",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "id": "A2_kr_att_2010_annual.hwp",
+      "desc": "文件头为 OLE(HWP) 或 zip",
+      "ok": true,
+      "detail": "d0cf11e0a1b11ae1"
+    },
+    {
+      "id": "A2_kr_att_2013_annual.hwp",
+      "desc": "文件头为 OLE(HWP) 或 zip",
+      "ok": true,
+      "detail": "d0cf11e0a1b11ae1"
+    },
+    {
+      "id": "A2_kr_att_2014_annual.hwp",
+      "desc": "文件头为 OLE(HWP) 或 zip",
+      "ok": true,
+      "detail": "d0cf11e0a1b11ae1"
+    },
+    {
+      "id": "A2_kr_att_2015_annual.hwp",
+      "desc": "文件头为 OLE(HWP) 或 zip",
+      "ok": true,
+      "detail": "d0cf11e0a1b11ae1"
+    },
+    {
+      "id": "A2_kr_att_2017_annual.hwp",
+      "desc": "文件头为 OLE(HWP) 或 zip",
+      "ok": true,
+      "detail": "d0cf11e0a1b11ae1"
+    },
+    {
+      "id": "A2_kr_att_2018_annual.hwp",
+      "desc": "文件头为 OLE(HWP) 或 zip",
+      "ok": true,
+      "detail": "d0cf11e0a1b11ae1"
+    },
+    {
+      "id": "A2_kr_att_2019_annual.hwp",
+      "desc": "文件头为 OLE(HWP) 或 zip",
+      "ok": true,
+      "detail": "d0cf11e0a1b11ae1"
+    },
+    {
+      "id": "A2_kr_att_2021_annual.hwp",
+      "desc": "文件头为 OLE(HWP) 或 zip",
+      "ok": true,
+      "detail": "d0cf11e0a1b11ae1"
+    },
+    {
+      "id": "A2_kr_att_2024_annual.hwp",
+      "desc": "文件头为 OLE(HWP) 或 zip",
+      "ok": true,
+      "detail": "d0cf11e0a1b11ae1"
+    },
+    {
+      "id": "A2_kr_att_2007.zip",
+      "desc": "文件头为 OLE(HWP) 或 zip",
+      "ok": true,
+      "detail": "504b030414000000"
+    },
+    {
+      "id": "A2_kr_att_2008.zip",
+      "desc": "文件头为 OLE(HWP) 或 zip",
+      "ok": true,
+      "detail": "504b030414000000"
+    },
+    {
+      "id": "A2_kr_att_2009.zip",
+      "desc": "文件头为 OLE(HWP) 或 zip",
+      "ok": true,
+      "detail": "504b030414000000"
+    },
+    {
+      "id": "A3_kaohn_2002",
+      "desc": "官方 2002/2003 발생현황 PDF 冻结",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A3_kaohn_2003",
+      "desc": "官方 2002/2003 발생현황 PDF 冻结",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "B_2010_rate",
+      "desc": "2010 年报 rate 在提取文本中命中 0.69",
+      "ok": true,
+      "detail": "0.69"
+    },
+    {
+      "id": "B_2010_victims",
+      "desc": "2010 年报 victims 在提取文本中命中 98,645",
+      "ok": true,
+      "detail": "98,645"
+    },
+    {
+      "id": "B_2010_deaths",
+      "desc": "2010 年报 deaths 在提取文本中命中 2,200",
+      "ok": true,
+      "detail": "2,200"
+    },
+    {
+      "id": "B_2010_acc_deaths",
+      "desc": "2010 年报 acc_deaths 在提取文本中命中 1,383",
+      "ok": true,
+      "detail": "1,383"
+    },
+    {
+      "id": "B_2010_dis_deaths",
+      "desc": "2010 年报 dis_deaths 在提取文本中命中 817",
+      "ok": true,
+      "detail": "817"
+    },
+    {
+      "id": "B_2010_disease",
+      "desc": "2010 年报 disease 在提取文本中命中 7,803",
+      "ok": true,
+      "detail": "7,803"
+    },
+    {
+      "id": "B_2010_rate_prev",
+      "desc": "2010 年报 rate_prev 在提取文本中命中 0.70",
+      "ok": true,
+      "detail": "0.70"
+    },
+    {
+      "id": "B_2010_victims_prev",
+      "desc": "2010 年报 victims_prev 在提取文本中命中 97,821",
+      "ok": true,
+      "detail": "97,821"
+    },
+    {
+      "id": "B_2010_deaths_prev",
+      "desc": "2010 年报 deaths_prev 在提取文本中命中 2,181",
+      "ok": true,
+      "detail": "2,181"
+    },
+    {
+      "id": "B_2013_rate",
+      "desc": "2013 年报 rate 在提取文本中命中 0.59",
+      "ok": true,
+      "detail": "0.59"
+    },
+    {
+      "id": "B_2013_victims",
+      "desc": "2013 年报 victims 在提取文本中命中 91,824",
+      "ok": true,
+      "detail": "91,824"
+    },
+    {
+      "id": "B_2013_acc_victims",
+      "desc": "2013 年报 acc_victims 在提取文本中命中 84,197",
+      "ok": true,
+      "detail": "84,197"
+    },
+    {
+      "id": "B_2013_disease",
+      "desc": "2013 年报 disease 在提取文本中命中 7,627",
+      "ok": true,
+      "detail": "7,627"
+    },
+    {
+      "id": "B_2013_deaths",
+      "desc": "2013 年报 deaths 在提取文本中命中 1,929",
+      "ok": true,
+      "detail": "1,929"
+    },
+    {
+      "id": "B_2013_acc_deaths",
+      "desc": "2013 年报 acc_deaths 在提取文本中命中 1,090",
+      "ok": true,
+      "detail": "1,090"
+    },
+    {
+      "id": "B_2013_dis_deaths",
+      "desc": "2013 年报 dis_deaths 在提取文本中命中 839",
+      "ok": true,
+      "detail": "839"
+    },
+    {
+      "id": "B_2014_rate",
+      "desc": "2014 年报 rate 在提取文本中命中 0.53",
+      "ok": true,
+      "detail": "0.53"
+    },
+    {
+      "id": "B_2014_victims",
+      "desc": "2014 年报 victims 在提取文本中命中 90,909",
+      "ok": true,
+      "detail": "90,909"
+    },
+    {
+      "id": "B_2014_acc_victims",
+      "desc": "2014 年报 acc_victims 在提取文本中命中 83,231",
+      "ok": true,
+      "detail": "83,231"
+    },
+    {
+      "id": "B_2014_disease",
+      "desc": "2014 年报 disease 在提取文本中命中 7,678",
+      "ok": true,
+      "detail": "7,678"
+    },
+    {
+      "id": "B_2014_deaths",
+      "desc": "2014 年报 deaths 在提取文本中命中 1,850",
+      "ok": true,
+      "detail": "1,850"
+    },
+    {
+      "id": "B_2014_acc_deaths",
+      "desc": "2014 年报 acc_deaths 在提取文本中命中 992",
+      "ok": true,
+      "detail": "992"
+    },
+    {
+      "id": "B_2014_dis_deaths",
+      "desc": "2014 年报 dis_deaths 在提取文本中命中 858",
+      "ok": true,
+      "detail": "858"
+    },
+    {
+      "id": "B_2015_rate",
+      "desc": "2015 年报 rate 在提取文本中命中 0.50",
+      "ok": true,
+      "detail": "0.50"
+    },
+    {
+      "id": "B_2015_victims",
+      "desc": "2015 年报 victims 在提取文本中命中 90,129",
+      "ok": true,
+      "detail": "90,129"
+    },
+    {
+      "id": "B_2015_acc_victims",
+      "desc": "2015 年报 acc_victims 在提取文本中命中 82,210",
+      "ok": true,
+      "detail": "82,210"
+    },
+    {
+      "id": "B_2015_disease",
+      "desc": "2015 年报 disease 在提取文本中命中 7,919",
+      "ok": true,
+      "detail": "7,919"
+    },
+    {
+      "id": "B_2015_deaths",
+      "desc": "2015 年报 deaths 在提取文本中命中 1,810",
+      "ok": true,
+      "detail": "1,810"
+    },
+    {
+      "id": "B_2015_acc_deaths",
+      "desc": "2015 年报 acc_deaths 在提取文本中命中 955",
+      "ok": true,
+      "detail": "955"
+    },
+    {
+      "id": "B_2015_dis_deaths",
+      "desc": "2015 年报 dis_deaths 在提取文本中命中 855",
+      "ok": true,
+      "detail": "855"
+    },
+    {
+      "id": "B_2018_rate",
+      "desc": "2018 年报 rate 在提取文本中命中 0.54",
+      "ok": true,
+      "detail": "0.54"
+    },
+    {
+      "id": "B_2018_victims",
+      "desc": "2018 年报 victims 在提取文本中命中 102,305",
+      "ok": true,
+      "detail": "102,305"
+    },
+    {
+      "id": "B_2018_acc_victims",
+      "desc": "2018 年报 acc_victims 在提取文本中命中 90,832",
+      "ok": true,
+      "detail": "90,832"
+    },
+    {
+      "id": "B_2018_disease",
+      "desc": "2018 年报 disease 在提取文本中命中 11,473",
+      "ok": true,
+      "detail": "11,473"
+    },
+    {
+      "id": "B_2018_deaths",
+      "desc": "2018 年报 deaths 在提取文本中命中 2,142",
+      "ok": true,
+      "detail": "2,142"
+    },
+    {
+      "id": "B_2018_acc_deaths",
+      "desc": "2018 年报 acc_deaths 在提取文本中命中 971",
+      "ok": true,
+      "detail": "971"
+    },
+    {
+      "id": "B_2018_dis_deaths",
+      "desc": "2018 年报 dis_deaths 在提取文本中命中 1,171",
+      "ok": true,
+      "detail": "1,171"
+    },
+    {
+      "id": "B_2019_rate",
+      "desc": "2019 年报 rate 在提取文本中命中 0.58",
+      "ok": true,
+      "detail": "0.58"
+    },
+    {
+      "id": "B_2019_victims",
+      "desc": "2019 年报 victims 在提取文本中命中 109,242",
+      "ok": true,
+      "detail": "109,242"
+    },
+    {
+      "id": "B_2019_acc_victims",
+      "desc": "2019 年报 acc_victims 在提取文本中命中 94,047",
+      "ok": true,
+      "detail": "94,047"
+    },
+    {
+      "id": "B_2019_disease",
+      "desc": "2019 年报 disease 在提取文本中命中 15,195",
+      "ok": true,
+      "detail": "15,195"
+    },
+    {
+      "id": "B_2019_deaths",
+      "desc": "2019 年报 deaths 在提取文本中命中 2,020",
+      "ok": true,
+      "detail": "2,020"
+    },
+    {
+      "id": "B_2019_acc_deaths",
+      "desc": "2019 年报 acc_deaths 在提取文本中命中 855",
+      "ok": true,
+      "detail": "855"
+    },
+    {
+      "id": "B_2019_dis_deaths",
+      "desc": "2019 年报 dis_deaths 在提取文本中命中 1,165",
+      "ok": true,
+      "detail": "1,165"
+    },
+    {
+      "id": "B_2021_rate",
+      "desc": "2021 年报 rate 在提取文本中命中 0.63",
+      "ok": true,
+      "detail": "0.63"
+    },
+    {
+      "id": "B_2021_victims",
+      "desc": "2021 年报 victims 在提取文本中命中 122,713",
+      "ok": true,
+      "detail": "122,713"
+    },
+    {
+      "id": "B_2021_acc_victims",
+      "desc": "2021 年报 acc_victims 在提取文本中命中 102,278",
+      "ok": true,
+      "detail": "102,278"
+    },
+    {
+      "id": "B_2021_disease",
+      "desc": "2021 年报 disease 在提取文本中命中 20,435",
+      "ok": true,
+      "detail": "20,435"
+    },
+    {
+      "id": "B_2021_deaths",
+      "desc": "2021 年报 deaths 在提取文本中命中 2,080",
+      "ok": true,
+      "detail": "2,080"
+    },
+    {
+      "id": "B_2021_acc_deaths",
+      "desc": "2021 年报 acc_deaths 在提取文本中命中 828",
+      "ok": true,
+      "detail": "828"
+    },
+    {
+      "id": "B_2021_dis_deaths",
+      "desc": "2021 年报 dis_deaths 在提取文本中命中 1,252",
+      "ok": true,
+      "detail": "1,252"
+    },
+    {
+      "id": "B_2024_rate",
+      "desc": "2024 年报 rate 在提取文本中命中 0.67",
+      "ok": true,
+      "detail": "0.67"
+    },
+    {
+      "id": "B_2024_victims",
+      "desc": "2024 年报 victims 在提取文本中命中 142,771",
+      "ok": true,
+      "detail": "142,771"
+    },
+    {
+      "id": "B_2024_acc_victims",
+      "desc": "2024 年报 acc_victims 在提取文本中命中 115,773",
+      "ok": true,
+      "detail": "115,773"
+    },
+    {
+      "id": "B_2024_disease",
+      "desc": "2024 年报 disease 在提取文本中命中 26,998",
+      "ok": true,
+      "detail": "26,998"
+    },
+    {
+      "id": "B_2024_deaths",
+      "desc": "2024 年报 deaths 在提取文本中命中 2,098",
+      "ok": true,
+      "detail": "2,098"
+    },
+    {
+      "id": "B_2024_acc_deaths",
+      "desc": "2024 年报 acc_deaths 在提取文本中命中 827",
+      "ok": true,
+      "detail": "827"
+    },
+    {
+      "id": "B_2024_dis_deaths",
+      "desc": "2024 年报 dis_deaths 在提取文本中命中 1,271",
+      "ok": true,
+      "detail": "1,271"
+    },
+    {
+      "id": "B_match_rate_2013",
+      "desc": "表列 2013 재해율 = 年报",
+      "ok": true,
+      "detail": "(0.59, '0.59')"
+    },
+    {
+      "id": "B_match_deaths_2013",
+      "desc": "表列 2013 사망자수 = 年报",
+      "ok": true,
+      "detail": "(1929.0, '1,929')"
+    },
+    {
+      "id": "B_match_disease_2013",
+      "desc": "表列 2013 질병자수 = 年报",
+      "ok": true,
+      "detail": "(7627.0, '7,627')"
+    },
+    {
+      "id": "B_match_rate_2014",
+      "desc": "表列 2014 재해율 = 年报",
+      "ok": true,
+      "detail": "(0.53, '0.53')"
+    },
+    {
+      "id": "B_match_deaths_2014",
+      "desc": "表列 2014 사망자수 = 年报",
+      "ok": true,
+      "detail": "(1850.0, '1,850')"
+    },
+    {
+      "id": "B_match_disease_2014",
+      "desc": "表列 2014 질병자수 = 年报",
+      "ok": true,
+      "detail": "(7678.0, '7,678')"
+    },
+    {
+      "id": "B_match_rate_2015",
+      "desc": "表列 2015 재해율 = 年报",
+      "ok": true,
+      "detail": "(0.5, '0.50')"
+    },
+    {
+      "id": "B_match_deaths_2015",
+      "desc": "表列 2015 사망자수 = 年报",
+      "ok": true,
+      "detail": "(1810.0, '1,810')"
+    },
+    {
+      "id": "B_match_disease_2015",
+      "desc": "表列 2015 질병자수 = 年报",
+      "ok": true,
+      "detail": "(7919.0, '7,919')"
+    },
+    {
+      "id": "B_match_rate_2018",
+      "desc": "表列 2018 재해율 = 年报",
+      "ok": true,
+      "detail": "(0.54, '0.54')"
+    },
+    {
+      "id": "B_match_deaths_2018",
+      "desc": "表列 2018 사망자수 = 年报",
+      "ok": true,
+      "detail": "(2142.0, '2,142')"
+    },
+    {
+      "id": "B_match_disease_2018",
+      "desc": "表列 2018 질병자수 = 年报",
+      "ok": true,
+      "detail": "(11473.0, '11,473')"
+    },
+    {
+      "id": "B_match_rate_2019",
+      "desc": "表列 2019 재해율 = 年报",
+      "ok": true,
+      "detail": "(0.58, '0.58')"
+    },
+    {
+      "id": "B_match_deaths_2019",
+      "desc": "表列 2019 사망자수 = 年报",
+      "ok": true,
+      "detail": "(2020.0, '2,020')"
+    },
+    {
+      "id": "B_match_disease_2019",
+      "desc": "表列 2019 질병자수 = 年报",
+      "ok": true,
+      "detail": "(15195.0, '15,195')"
+    },
+    {
+      "id": "B_match_rate_2021",
+      "desc": "表列 2021 재해율 = 年报",
+      "ok": true,
+      "detail": "(0.63, '0.63')"
+    },
+    {
+      "id": "B_match_deaths_2021",
+      "desc": "表列 2021 사망자수 = 年报",
+      "ok": true,
+      "detail": "(2080.0, '2,080')"
+    },
+    {
+      "id": "B_match_disease_2021",
+      "desc": "表列 2021 질병자수 = 年报",
+      "ok": true,
+      "detail": "(20435.0, '20,435')"
+    },
+    {
+      "id": "B_match_rate_2024",
+      "desc": "表列 2024 재해율 = 年报",
+      "ok": true,
+      "detail": "(0.67, '0.67')"
+    },
+    {
+      "id": "B_match_deaths_2024",
+      "desc": "表列 2024 사망자수 = 年报",
+      "ok": true,
+      "detail": "(2098.0, '2,098')"
+    },
+    {
+      "id": "B_match_disease_2024",
+      "desc": "表列 2024 질병자수 = 年报",
+      "ok": true,
+      "detail": "(26998.0, '26,998')"
+    },
+    {
+      "id": "B_2010_rate",
+      "desc": "表列 2010 재해율 0.69 与 2010 年报一致",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "B_2010_disease",
+      "desc": "表列 2010 질병자수 7,803 与 2010 年报一致",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "B_2010_deaths_diff",
+      "desc": "表列 2010 사망자수 1,931 与 2010 年报 2,200 差 269，属改定后/改定前口径差",
+      "ok": true,
+      "detail": "269"
+    },
+    {
+      "id": "B_2010_fatal_diff",
+      "desc": "表列 2010 사고성 사망만인율 0.78 与 2010 年报 0.97 差 0.19，同一口径差",
+      "ok": true,
+      "detail": "0.78"
+    },
+    {
+      "id": "C_kid_2002_deaths",
+      "desc": "KAOHN 2002 年报数字 2,605 命中",
+      "ok": true,
+      "detail": "2,605"
+    },
+    {
+      "id": "C_kid_2002_acc",
+      "desc": "KAOHN 2002 年报数字 1,378 命中",
+      "ok": true,
+      "detail": "1,378"
+    },
+    {
+      "id": "C_kid_2002_dis",
+      "desc": "KAOHN 2002 年报数字 1,227 命中",
+      "ok": true,
+      "detail": "1,227"
+    },
+    {
+      "id": "C_kid_2002_victims",
+      "desc": "KAOHN 2002 年报数字 81,911 命中",
+      "ok": true,
+      "detail": "81,911"
+    },
+    {
+      "id": "C_kid_2002_rate",
+      "desc": "KAOHN 2002 年报数字 0.77 命中",
+      "ok": true,
+      "detail": "0.77"
+    },
+    {
+      "id": "C_kid_2002_fatal_rate_10k",
+      "desc": "KAOHN 2002 年报数字 2.46 命中",
+      "ok": true,
+      "detail": "2.46"
+    },
+    {
+      "id": "C_kid_2002_acc_rate_10k",
+      "desc": "KAOHN 2002 年报数字 1.30 命中",
+      "ok": true,
+      "detail": "1.30"
+    },
+    {
+      "id": "C_kid_2002_workers",
+      "desc": "KAOHN 2002 年报数字 10,571,279 命中",
+      "ok": true,
+      "detail": "10,571,279"
+    },
+    {
+      "id": "C_kid_2002_disease_req",
+      "desc": "KAOHN 2002 年报数字 4,190 命中",
+      "ok": true,
+      "detail": "4,190"
+    },
+    {
+      "id": "C_kid_2003_deaths",
+      "desc": "KAOHN 2003 年报数字 2,923 命中",
+      "ok": true,
+      "detail": "2,923"
+    },
+    {
+      "id": "C_kid_2003_acc",
+      "desc": "KAOHN 2003 年报数字 1,533 命中",
+      "ok": true,
+      "detail": "1,533"
+    },
+    {
+      "id": "C_kid_2003_dis",
+      "desc": "KAOHN 2003 年报数字 1,390 命中",
+      "ok": true,
+      "detail": "1,390"
+    },
+    {
+      "id": "C_kid_2003_victims",
+      "desc": "KAOHN 2003 年报数字 94,924 命中",
+      "ok": true,
+      "detail": "94,924"
+    },
+    {
+      "id": "C_kid_2003_rate",
+      "desc": "KAOHN 2003 年报数字 0.90 命中",
+      "ok": true,
+      "detail": "0.90"
+    },
+    {
+      "id": "C_kid_2003_fatal_rate_10k",
+      "desc": "KAOHN 2003 年报数字 2.76 命中",
+      "ok": true,
+      "detail": "2.76"
+    },
+    {
+      "id": "C_kid_2003_acc_rate_10k",
+      "desc": "KAOHN 2003 年报数字 1.45 命中",
+      "ok": true,
+      "detail": "1.45"
+    },
+    {
+      "id": "C_kid_2003_workers",
+      "desc": "KAOHN 2003 年报数字 10,599,345 命中",
+      "ok": true,
+      "detail": "10,599,345"
+    },
+    {
+      "id": "C_kid_2003_disease_req",
+      "desc": "KAOHN 2003 年报数字 7,740 命中",
+      "ok": true,
+      "detail": "7,740"
+    },
+    {
+      "id": "C_sum2002",
+      "desc": "2002 업무상사고 1,378 + 질병사망 1,227 = 2,605",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "C_sum2003",
+      "desc": "2003 업무상사고 1,533 + 질병사망 1,390 = 2,923",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "C_dis2002",
+      "desc": "2002 질병자수 5,417 = 요양 4,190 + 사망 1,227 = 表列 2002",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "C_dis2003",
+      "desc": "2003 질병자수 9,130 = 요양 7,740 + 사망 1,390 = 表列 2003",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "C_printed_yoy",
+      "desc": "表列 2003 사망자수 YoY 印刷 10.9",
+      "ok": true,
+      "detail": "10.9"
+    },
+    {
+      "id": "C_recompute_levels",
+      "desc": "2,605 → 2,701 复算 3.69%（与印刷差 7.21 个百分点）",
+      "ok": true,
+      "detail": "3.69"
+    },
+    {
+      "id": "C_old_basis_yoy",
+      "desc": "변경전 2,605 → 2,923 官方增幅 12.21%",
+      "ok": true,
+      "detail": "12.21"
+    },
+    {
+      "id": "C_implied_base",
+      "desc": "10.9% 隐含基期 2,435 至 2,436，表列 2002 为 2,605，且官方改定后系列自 2003 起无 2002 值",
+      "ok": true,
+      "detail": "2435.5"
+    },
+    {
+      "id": "C_lt300_equal",
+      "desc": "同表 2003 年 300인 미만 재해율 YoY 同为 10.9，由 0.92 至 1.02 复算 10.87%",
+      "ok": true,
+      "detail": "10.87"
+    },
+    {
+      "id": "C_blank_2002",
+      "desc": "2002 사망자수 YoY 与 사고성 사망만인율 YoY 两格印刷空，官方注记 1998~2001 与 2002 起口径不同",
+      "ok": true,
+      "detail": "printed '-' (official break at 2002)"
+    },
+    {
+      "id": "C_fatal_splice_1998_2001",
+      "desc": "表列 사고성 사망만인율 1998 至 2001 与 2002/2003 年报一致",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "C_fatal_splice_2002_2003",
+      "desc": "表列 사고성 사망만인율 2002 年 1.14 与年报 1.30 不同，2003 年 1.24 与年报 1.45 不同，该行 2002 年起改用改定后口径",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "C_implied_2002_acc_deaths",
+      "desc": "表列 1.14‱ 乘 2002 근로자수 10,571,279 反推改定后 사고사망 约 1,205 人，加 질병사망 1,227 人 得 2,432 人，与 10.9% 隐含基期同区间",
+      "ok": true,
+      "detail": "1205.1"
+    },
+    {
+      "id": "C_blank_2002_recompute",
+      "desc": "按表列 2,748→2,605 复算 −5.20%，1.47→1.14 复算 −22.45%",
+      "ok": true,
+      "detail": "[-5.2, -22.45]"
+    },
+    {
+      "id": "D_2014_def",
+      "desc": "2014 年报统计对象仍写 산재요양 승인 + 지방노동관서 산업재해조사표 제출(산재 미보고 포함)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "D_2015_def",
+      "desc": "2015 年报统计对象改为 근로복지공단의 산재요양이 승인된 재해",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "D_2013_footnote",
+      "desc": "2013 年报脚注已列 사업장외 교통사고·체육행사·폭력행위·1년 경과 사고사망자 제외",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "D_2014_footnote",
+      "desc": "2014 年报同一脚注存在",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "D_2018_footnote",
+      "desc": "2018 年报脚注写明 통상 출퇴근 재해 自 18.1.1 扩大适用且不计入 재해자수",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "E_2013_2014_rate",
+      "desc": "2013_2014 rate 0.59→0.53 = -0.06 个百分点 / -10.17%",
+      "ok": true,
+      "detail": "[-0.06, -10.17]"
+    },
+    {
+      "id": "E_2013_2014_victims",
+      "desc": "2013_2014 victims 91,824→90,909 = -915 / -1.00%",
+      "ok": true,
+      "detail": "[-915, -1.0]"
+    },
+    {
+      "id": "E_2013_2014_acc",
+      "desc": "2013_2014 acc 84,197→83,231 = -966 / -1.15%",
+      "ok": true,
+      "detail": "[-966, -1.15]"
+    },
+    {
+      "id": "E_2013_2014_dis",
+      "desc": "2013_2014 dis 7,627→7,678 = +51 / +0.67%",
+      "ok": true,
+      "detail": "[51, 0.67]"
+    },
+    {
+      "id": "E_2013_2014_deaths",
+      "desc": "2013_2014 deaths 1,929→1,850 = -79 / -4.10%",
+      "ok": true,
+      "detail": "[-79, -4.1]"
+    },
+    {
+      "id": "E_2013_2014_acc_deaths",
+      "desc": "2013_2014 acc_deaths 1,090→992 = -98 / -8.99%",
+      "ok": true,
+      "detail": "[-98, -8.99]"
+    },
+    {
+      "id": "E_2013_2014_dis_deaths",
+      "desc": "2013_2014 dis_deaths 839→858 = +19 / +2.26%",
+      "ok": true,
+      "detail": "[19, 2.26]"
+    },
+    {
+      "id": "E_2014_2015_rate",
+      "desc": "2014_2015 rate 0.53→0.5 = -0.03 个百分点 / -5.66%",
+      "ok": true,
+      "detail": "[-0.03, -5.66]"
+    },
+    {
+      "id": "E_2014_2015_victims",
+      "desc": "2014_2015 victims 90,909→90,129 = -780 / -0.86%",
+      "ok": true,
+      "detail": "[-780, -0.86]"
+    },
+    {
+      "id": "E_2014_2015_acc",
+      "desc": "2014_2015 acc 83,231→82,210 = -1,021 / -1.23%",
+      "ok": true,
+      "detail": "[-1021, -1.23]"
+    },
+    {
+      "id": "E_2014_2015_dis",
+      "desc": "2014_2015 dis 7,678→7,919 = +241 / +3.14%",
+      "ok": true,
+      "detail": "[241, 3.14]"
+    },
+    {
+      "id": "E_2014_2015_deaths",
+      "desc": "2014_2015 deaths 1,850→1,810 = -40 / -2.16%",
+      "ok": true,
+      "detail": "[-40, -2.16]"
+    },
+    {
+      "id": "E_2014_2015_acc_deaths",
+      "desc": "2014_2015 acc_deaths 992→955 = -37 / -3.73%",
+      "ok": true,
+      "detail": "[-37, -3.73]"
+    },
+    {
+      "id": "E_2014_2015_dis_deaths",
+      "desc": "2014_2015 dis_deaths 858→855 = -3 / -0.35%",
+      "ok": true,
+      "detail": "[-3, -0.35]"
+    },
+    {
+      "id": "E_2017_2018_rate",
+      "desc": "2017_2018 rate 0.48→0.54 = +0.06 个百分点 / +12.50%",
+      "ok": true,
+      "detail": "[0.06, 12.5]"
+    },
+    {
+      "id": "E_2017_2018_victims",
+      "desc": "2017_2018 victims 89,848→102,305 = +12,457 / +13.86%",
+      "ok": true,
+      "detail": "[12457, 13.86]"
+    },
+    {
+      "id": "E_2017_2018_acc",
+      "desc": "2017_2018 acc 80,665→90,832 = +10,167 / +12.60%",
+      "ok": true,
+      "detail": "[10167, 12.6]"
+    },
+    {
+      "id": "E_2017_2018_dis",
+      "desc": "2017_2018 dis 9,183→11,473 = +2,290 / +24.94%",
+      "ok": true,
+      "detail": "[2290, 24.94]"
+    },
+    {
+      "id": "E_2017_2018_deaths",
+      "desc": "2017_2018 deaths 1,957→2,142 = +185 / +9.45%",
+      "ok": true,
+      "detail": "[185, 9.45]"
+    },
+    {
+      "id": "E_2017_2018_acc_deaths",
+      "desc": "2017_2018 acc_deaths 964→971 = +7 / +0.73%",
+      "ok": true,
+      "detail": "[7, 0.73]"
+    },
+    {
+      "id": "E_2017_2018_dis_deaths",
+      "desc": "2017_2018 dis_deaths 993→1,171 = +178 / +17.93%",
+      "ok": true,
+      "detail": "[178, 17.93]"
+    },
+    {
+      "id": "E_2014_published",
+      "desc": "2014 年报印 0.06%p(10.2%) 减 与 915명(1.0%) 减 与复算吻合",
+      "ok": true,
+      "detail": "-10.169491525423723"
+    },
+    {
+      "id": "E_2015_published",
+      "desc": "2015 年报印 0.03%p(5.7%) 减 与 780명(0.9%) 减 与复算吻合",
+      "ok": true,
+      "detail": "-5.660377358490576"
+    },
+    {
+      "id": "E_2018_published",
+      "desc": "2018 年报印 0.06%p 增 与 12,457명(13.9%) 增 与复算吻合",
+      "ok": true,
+      "detail": "13.864526756299522"
+    },
+    {
+      "id": "E_2017_press_release",
+      "desc": "2017 年 HWP 为 보도자료 纯文本（2,542 字符），2017 年比较数取自 2018 年报",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "summary": {
+    "basis_switch": {
+      "old_basis_2002_2003": {
+        "deaths_2002": 2605,
+        "deaths_2003": 2923,
+        "acc_2002": 1378,
+        "acc_2003": 1533,
+        "dis_2002": 1227,
+        "dis_2003": 1390
+      },
+      "revised_series_2003": {
+        "deaths": 2701,
+        "fatal_rate_10k": 1.24
+      },
+      "indicator_2002_2003": {
+        "deaths_2002": 2605,
+        "deaths_2003": 2701,
+        "deaths_yoy_printed_2003": 10.9
+      }
+    },
+    "recomputed": {
+      "yoy_levels_2003": 3.69,
+      "yoy_old_basis_2003": 12.21,
+      "implied_base_for_10_9": 2435.5,
+      "lt300_yoy_2003": 10.87,
+      "blank_2002_deaths": -5.2,
+      "blank_2002_fatal": -22.45
+    },
+    "break_steps": {
+      "2013_2014": {
+        "rate": {
+          "from": 0.59,
+          "to": 0.53,
+          "pct": -0.05999999999999994
+        },
+        "victims": {
+          "from": 91824,
+          "to": 90909,
+          "pct": -1.0
+        },
+        "acc": {
+          "from": 84197,
+          "to": 83231,
+          "pct": -1.15
+        },
+        "dis": {
+          "from": 7627,
+          "to": 7678,
+          "pct": 0.67
+        },
+        "deaths": {
+          "from": 1929,
+          "to": 1850,
+          "pct": -4.1
+        },
+        "acc_deaths": {
+          "from": 1090,
+          "to": 992,
+          "pct": -8.99
+        },
+        "dis_deaths": {
+          "from": 839,
+          "to": 858,
+          "pct": 2.26
+        }
+      },
+      "2014_2015": {
+        "rate": {
+          "from": 0.53,
+          "to": 0.5,
+          "pct": -0.030000000000000027
+        },
+        "victims": {
+          "from": 90909,
+          "to": 90129,
+          "pct": -0.86
+        },
+        "acc": {
+          "from": 83231,
+          "to": 82210,
+          "pct": -1.23
+        },
+        "dis": {
+          "from": 7678,
+          "to": 7919,
+          "pct": 3.14
+        },
+        "deaths": {
+          "from": 1850,
+          "to": 1810,
+          "pct": -2.16
+        },
+        "acc_deaths": {
+          "from": 992,
+          "to": 955,
+          "pct": -3.73
+        },
+        "dis_deaths": {
+          "from": 858,
+          "to": 855,
+          "pct": -0.35
+        }
+      },
+      "2017_2018": {
+        "rate": {
+          "from": 0.48,
+          "to": 0.54,
+          "pct": 0.06000000000000005
+        },
+        "victims": {
+          "from": 89848,
+          "to": 102305,
+          "pct": 13.86
+        },
+        "acc": {
+          "from": 80665,
+          "to": 90832,
+          "pct": 12.6
+        },
+        "dis": {
+          "from": 9183,
+          "to": 11473,
+          "pct": 24.94
+        },
+        "deaths": {
+          "from": 1957,
+          "to": 2142,
+          "pct": 9.45
+        },
+        "acc_deaths": {
+          "from": 964,
+          "to": 971,
+          "pct": 0.73
+        },
+        "dis_deaths": {
+          "from": 993,
+          "to": 1171,
+          "pct": 17.93
+        }
+      }
+    },
+    "files": {
+      "2010": {
+        "bytes": 370688,
+        "sha256": "3d73f67b9decad6b3721299469b04561c0075745fa3d02b3a909601f8e047f14"
+      },
+      "2013": {
+        "bytes": 1075712,
+        "sha256": "53b5978597bb6ef7460f303776bd8a5a0403b0da34762f365626be0cfc6315aa"
+      },
+      "2014": {
+        "bytes": 1209344,
+        "sha256": "11a7943222ed171d308a419784b7fdaff638f0ef713637ce844bab155f23dd56"
+      },
+      "2015": {
+        "bytes": 1231872,
+        "sha256": "7c8eea3ce41620592ebdc9f62727d91fa59f1eb0d7398ca2ab6ef6f25d248f88"
+      },
+      "2018": {
+        "bytes": 514048,
+        "sha256": "2bea1e0b0d96ee91cf75eb383facfdf9895f6d4b1d03a4cd6766ed7b6ca592a6"
+      },
+      "2019": {
+        "bytes": 1305088,
+        "sha256": "65fe79fecd4c20a6ae2ea9f8921ac133c2ca3af1d12c2d0407ae6888c3bac95d"
+      },
+      "2021": {
+        "bytes": 1450496,
+        "sha256": "8abcb6527783511789f2ca998ec342739f8c10566ccd1f1d7d7b0853f291714a"
+      },
+      "2024": {
+        "bytes": 1564672,
+        "sha256": "52687df15675bef14b3f8b8404384b6098d838785e8120c783ec448badec30f7"
+      }
+    },
+    "kaohn": {
+      "kaohn_2002": {
+        "bytes": 203866,
+        "sha256": "7e6c4ff7e946be0510d1b5b96d095e560a5ea3f05d7add6711c0a5290cb9a55f"
+      },
+      "kaohn_2003": {
+        "bytes": 200040,
+        "sha256": "3368d936fa05f4176548fe704dec496729e17f35d4e47d76b88f5ca37bc655cd"
+      }
+    }
+  }
+}

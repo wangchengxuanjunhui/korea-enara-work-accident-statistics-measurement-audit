@@ -1,0 +1,164 @@
+{
+  "generated": "2026-12-29 17:35:10",
+  "journal": "Occupational and Environmental Medicine (OEM)",
+  "article_type": "Original research",
+  "sources": {
+    "manuscript": {
+      "file": "Manuscript_draft_v0.5.md",
+      "sha256": "ee07f3c02ca125fc0820a68e03d64d0d76d26ce376bc264360520081017a969f"
+    },
+    "strobe": {
+      "file": "STROBE_checklist_en_v5_Korea.md",
+      "sha256": "d4adf5c3f9e7ae329770d78a38142bf883018fa85ea6b690061e00f7d122d8e9"
+    },
+    "table_s1": {
+      "file": "Table_S1_full_series_1998_2025.md",
+      "sha256": "019ed5494a5093107c90bd344ef87a3662fcf03c96e343266b9df369b946088d"
+    }
+  },
+  "outputs": {
+    "manuscript": {
+      "docx": "Manuscript_v0.5_OEM_门A校样.docx",
+      "pdf": "Manuscript_v0.5_OEM_门A校样.pdf",
+      "docx_bytes": 1689250,
+      "pdf_bytes": 780502,
+      "docx_sha256": "0be9bef16c3577fc9b5088f05b6599e1332254d7bbbacd099c0526397fb2b99c",
+      "pdf_sha256": "b8331c126dbb3ce520e4e677bf36bc480ab4638cd54b57ce0a9af9e3aedd293b",
+      "pages": 15,
+      "words": 6603,
+      "counts": {
+        "title": 1,
+        "h1": 11,
+        "p": 68,
+        "h2": 20,
+        "numitem": 16,
+        "table": 4,
+        "image": 3,
+        "reference_entries": 16
+      }
+    },
+    "strobe": {
+      "docx": "STROBE_v5_OEM_门A校样.docx",
+      "pdf": "STROBE_v5_OEM_门A校样.pdf",
+      "docx_bytes": 42710,
+      "pdf_bytes": 138857,
+      "docx_sha256": "0aa728de7bc79851dccbad9df095b2aeeb3f0fa3585f9a86a6e13d672fc2f3af",
+      "pdf_sha256": "e6a992e9b72af57a8ccb6b2058b20e25bb90739353a25b5d42a27b629d53cd57",
+      "pages": 2,
+      "words": 1623,
+      "counts": {
+        "title": 1,
+        "p": 3,
+        "table": 1
+      }
+    },
+    "table_s1": {
+      "docx": "Table_S1_OEM_门A校样.docx",
+      "pdf": "Table_S1_OEM_门A校样.pdf",
+      "docx_bytes": 39499,
+      "pdf_bytes": 138548,
+      "docx_sha256": "fdb1152f0e5079960d0a3b4d0752cb3da87d4e105871de27c62eeb8af41dccfa",
+      "pdf_sha256": "1b3d20c2e3615f4fe700ace32ad94f40cdf5fb13273b556839e4664150adf74e",
+      "pages": 1,
+      "words": 409,
+      "counts": {
+        "title": 1,
+        "p": 1,
+        "table": 1
+      }
+    }
+  },
+  "checks": {
+    "manuscript": {
+      "docx_paras": 123,
+      "docx_tables": 4,
+      "pdf_pages": 15,
+      "no_placeholder": true,
+      "docx_chars": 43683,
+      "pdf_chars": 44619,
+      "paras_missing_in_pdf": 0,
+      "paras_missing_sample": [],
+      "table_cells_missing_in_pdf": 0,
+      "table_cells_missing_sample": [],
+      "has_page_field": true,
+      "manual_page_breaks": 0,
+      "embedded_media": 3,
+      "anonymity": {
+        "no_author_name": true,
+        "no_cumt_email": true,
+        "no_orcid": true,
+        "at_sign_count": 0
+      },
+      "required_strings": {
+        "title_korea": true,
+        "oem_self_cites_in_refs": 3
+      },
+      "abstract_words": 247,
+      "keyword_count": 3,
+      "keywords": [
+        "Occupational injuries",
+        "Data accuracy",
+        "Population surveillance"
+      ],
+      "table_source_count": 4,
+      "table_docx_count": 4,
+      "table_rows_match_source": true,
+      "table_rows_expected": [
+        7,
+        9,
+        17,
+        3
+      ],
+      "table_rows_docx": [
+        7,
+        9,
+        17,
+        3
+      ],
+      "image_blocks_source": 3,
+      "reference_entries_source": 16
+    },
+    "strobe": {
+      "docx_paras": 5,
+      "docx_tables": 1,
+      "pdf_pages": 2,
+      "no_placeholder": true,
+      "docx_chars": 11597,
+      "pdf_chars": 11965,
+      "paras_missing_in_pdf": 0,
+      "paras_missing_sample": [],
+      "table_cells_missing_in_pdf": 0,
+      "table_cells_missing_sample": [],
+      "has_page_field": true,
+      "manual_page_breaks": 0,
+      "embedded_media": 0
+    },
+    "table_s1": {
+      "docx_paras": 3,
+      "docx_tables": 1,
+      "pdf_pages": 1,
+      "no_placeholder": true,
+      "docx_chars": 2317,
+      "pdf_chars": 2664,
+      "paras_missing_in_pdf": 0,
+      "paras_missing_sample": [],
+      "table_cells_missing_in_pdf": 0,
+      "table_cells_missing_sample": [],
+      "has_page_field": true,
+      "manual_page_breaks": 0,
+      "embedded_media": 0
+    }
+  },
+  "format": {
+    "page": "A4",
+    "font": "Times New Roman",
+    "body_pt": 12,
+    "margins_cm": {
+      "manuscript": 2.2,
+      "strobe_table_s1_landscape": 1.5
+    },
+    "manuscript_headings": "level-1 BOLD CAPS, level-2 bold sentence case (BMJ hierarchy)",
+    "figure_width_cm": 15.2,
+    "rule": "BMJ Author Hub formatting used for OEM: Word document, tables in source order, references in main text (snapshot 2026-12-27)"
+  }
+}

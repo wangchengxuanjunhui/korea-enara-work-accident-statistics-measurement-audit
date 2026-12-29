@@ -1,0 +1,62 @@
+{
+  "task": "round-027 Korea candidate 2 stage 3 v0.5 OEM proof set: Gate C + proof writing-gate",
+  "generated_at": "2026-12-29 17:35:38",
+  "gateC": [
+    {
+      "key": "manuscript",
+      "docx": "Manuscript_v0.5_OEM_门A校样.docx",
+      "bytes": 1689250,
+      "sha256": "0be9bef16c3577fc9b5088f05b6599e1332254d7bbbacd099c0526397fb2b99c",
+      "returncode": 0,
+      "fail": 0,
+      "warn": 0,
+      "ok": true,
+      "log": "gateC_oem_v05_proof_1_20261229.log",
+      "log_sha256": "b601e64b04048405ac94e05002df00c7b15629181d579224f9509c70284bdd38",
+      "tail": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-韩国工作事故统计测量审计\\Manuscript_v0.5_OEM_门A校样.docx（40623 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）"
+    },
+    {
+      "key": "strobe",
+      "docx": "STROBE_v5_OEM_门A校样.docx",
+      "bytes": 42710,
+      "sha256": "0aa728de7bc79851dccbad9df095b2aeeb3f0fa3585f9a86a6e13d672fc2f3af",
+      "returncode": 0,
+      "fail": 0,
+      "warn": 0,
+      "ok": true,
+      "log": "gateC_oem_v05_proof_2_20261229.log",
+      "log_sha256": "4933770adb742ddb29ee2c5a1b2c1515ac95562e9a9428ca5089c3bf80e9efba",
+      "tail": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-韩国工作事故统计测量审计\\STROBE_v5_OEM_门A校样.docx（1677 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）"
+    },
+    {
+      "key": "table_s1",
+      "docx": "Table_S1_OEM_门A校样.docx",
+      "bytes": 39499,
+      "sha256": "fdb1152f0e5079960d0a3b4d0752cb3da87d4e105871de27c62eeb8af41dccfa",
+      "returncode": 0,
+      "fail": 0,
+      "warn": 0,
+      "ok": true,
+      "log": "gateC_oem_v05_proof_3_20261229.log",
+      "log_sha256": "6f514c6afce2514724e3828043ea8f3b0dc49baaea9559cb5a488ee377f7826e",
+      "tail": "== 机械检查：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-韩国工作事故统计测量审计\\Table_S1_OEM_门A校样.docx（336 字）==\n\n结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）"
+    }
+  ],
+  "writing_gate": {
+    "docx": "Manuscript_v0.5_OEM_门A校样.docx",
+    "returncode": 0,
+    "verdict": "PASS",
+    "reason": "无阻断项、无警告项",
+    "ai_score": 29.8,
+    "ai_risk": "low",
+    "ai_under_40": true,
+    "finding_counts": {
+      "limitation_marker": 1,
+      "long_sentence": 60
+    },
+    "passed": true,
+    "log": "oem_v05_writing_gate_proof_Manuscript_20261229.log",
+    "log_sha256": "fb16c5b8762ddf0d27f384b17372b4940cb5d93ebe7ac0680b8cb8070f4dbe81"
+  },
+  "all_pass": true
+}

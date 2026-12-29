@@ -1,0 +1,34 @@
+{
+  "generated_at": "2026-12-29 17:36:41",
+  "doc": "阶段3_v0.5_OEM门A校样与门C与校样writing-gate记录_20261229.md",
+  "writing_check": {
+    "returncode": 0,
+    "stdout": "字数: 4311\n引号对数: 0\n破折号: 0 (要求 0)\n分号: 0 (要求 0)\n省略号: 0 (上限 5)\nAI腔词: 无\n结论: 通过",
+    "stderr": ""
+  },
+  "gate_text": {
+    "returncode": 0,
+    "raw": "{\n \"ok\": true,\n \"target\": \"C:\\\\Users\\\\ThinkBook\\\\Desktop\\\\MyAIWork\\\\论文流水线\\\\阶段3-B-韩国工作事故统计测量审计\\\\阶段3_v0.5_OEM门A校样与门C与校样writing-gate记录_20261229.md\",\n \"kind\": \"md\",\n \"chars\": 4791,\n \"fail\": 0,\n \"warn\": 0,\n \"findings\": [],\n \"seed_claims\": []\n}",
+    "json": {
+      "ok": true,
+      "target": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-韩国工作事故统计测量审计\\阶段3_v0.5_OEM门A校样与门C与校样writing-gate记录_20261229.md",
+      "kind": "md",
+      "chars": 4791,
+      "fail": 0,
+      "warn": 0,
+      "findings": [],
+      "seed_claims": []
+    }
+  },
+  "writing_gate": {
+    "returncode": 0,
+    "raw": "[\n  {\n    \"file\": \"C:\\\\Users\\\\ThinkBook\\\\Desktop\\\\MyAIWork\\\\论文流水线\\\\阶段3-B-韩国工作事故统计测量审计\\\\阶段3_v0.5_OEM门A校样与门C与校样writing-gate记录_20261229.md\",\n    \"chars\": 4791,\n    \"level\": \"PASS\",\n    \"reason\": \"无阻断项、无警告项\",\n    \"ai\": {\n      \"available\": true,\n      \"ai_score\": 53.0,\n      \"risk\": \"low\",\n      \"paragraphs\": [\n        {\n          \"index\": 0,\n          \"score\": 10.0,\n          \"len\": 46\n        },\n        {\n          \"index\": 1,\n          \"score\": 21.0,\n          \"len\": 243\n        },\n        {\n          \"index\": 2,\n          \"score\": 5.0,\n          \"len\": 15\n        },\n        {\n          \"index\": 3,\n          \"score\": 23.4,\n          \"len\": 529\n        },\n        {\n          \"index\": 4,\n          \"score\": 21.5,\n          \"len\": 193\n        },\n        {\n          \"index\": 5,\n          \"score\": 24.0,\n          \"len\": 179\n        },\n        {\n          \"index\": 6,\n          \"score\": 10.0,\n          \"len\": 51\n        },\n        {\n          \"index\": 7,\n          \"score\": 19.0,\n          \"len\": 201\n        },\n        {\n          \"index\": 8,\n          \"score\": 28.4,\n          \"len\": 191\n        },\n        {\n          \"index\": 9,\n          \"score\": 24.0,\n          \"len\": 188\n        },\n        {\n          \"index\": 10,\n          \"score\": 24.5,\n          \"len\": 321\n        },\n        {\n          \"index\": 11,\n          \"score\": 4.3,\n          \"len\": 13\n        },\n        {\n          \"index\": 12,\n          \"score\": 19.5,\n          \"len\": 313\n        },\n        {\n          \"index\": 13,\n          \"score\": 10.0,\n          \"len\": 299\n        },\n        {\n          \"index\": 14,\n          \"score\": 19.0,\n          \"len\": 370\n        },\n        {\n          \"index\": 15,\n          \"score\": 30.6,\n          \"len\": 25\n        },\n        {\n          \"index\": 16,\n          \"score\": 31.2,\n          \"len\": 351\n        },\n        {\n          \"index\": 17,\n          \"score\": 16.0,\n          \"len\": 250\n        },\n        {\n          \"index\": 18,\n          \"score\": 24.0,\n          \"len\": 158\n        },\n        {\n          \"index\": 19,\n          \"score\": 3.7,\n          \"len\": 11\n        },\n        {\n          \"index\": 20,\n          \"score\": 21.3,\n          \"len\": 373\n        },\n        {\n          \"index\": 21,\n          \"score\": 3.7,\n          \"len\": 11\n        },\n        {\n          \"index\": 22,\n          \"score\": 11.0,\n          \"len\": 219\n        },\n        {\n          \"index\": 23,\n          \"score\": 7.5,\n          \"len\": 184\n        }\n      ]\n    },\n    \"findings\": [\n      {\n        \"rule\": \"limitation_marker\",\n        \"label\": \"局限性表述\",\n        \"severity\": \"advisory\",\n        \"advice\": \"局限是证据透明度的一部分，保留事实；只把跨章节分散的表述集中到方法定位 1 处 + 结论边界 1 处。\",\n        \"match\": \"局限\",\n        \"offset\": 3673,\n        \"end\": 3675,\n        \"line\": 28,\n        \"paragraph\": 10\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"下一步：新建公开 GitHub 仓库并做匿名回读一致，补 Title Page …\",\n        \"line\": 39,\n        \"paragraph\": 15,\n        \"offset\": 4606\n      }\n    ],\n    \"suppressed\": []\n  }\n]",
+    "level": "PASS",
+    "reason": "无阻断项、无警告项",
+    "ai_score": 53.0,
+    "ai_risk": "low"
+  },
+  "all_pass": true,
+  "doc_bytes": 7000,
+  "doc_sha256": "4d250e391faca1b5bd2582d7f1934b06416fef7a9cfde31150d6c4020f54483c"
+}

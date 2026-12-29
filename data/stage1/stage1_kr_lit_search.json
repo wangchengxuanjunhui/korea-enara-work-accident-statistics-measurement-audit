@@ -1,0 +1,87 @@
+{
+  "generated_at": "2026-12-29 14:20 +08:00",
+  "stage": "stage 1",
+  "candidate": "round-027 candidate 2 (P1): Korea e-나라지표 1514 산업재해 현황 1998-2025 measurement audit",
+  "tools": "paper_search (OpenAlex, Crossref, PubMed, Europe PMC) 6 queries run 2026-12-29; reference_verify on 10 candidate records (8 VERIFIED, 2 CHECK corrected); Semantic Scholar not used at this stage (rate-limited in radar round); no Scopus/Web of Science/Embase/CNKI/Google Scholar; abstract/snippet only, no full text read",
+  "radar_quick_search_ref": "论文流水线/选题雷达/round027_lit_search.json (2026-12-29 09:45, Q1 Q2 Korea queries, 4 paper_get confirmations)",
+  "queries": [
+    {
+      "id": "S1",
+      "query": "South Korea occupational accident statistics time series industrial disaster rate measurement",
+      "sources": ["openalex", "crossref", "pubmed", "europepmc"],
+      "returned": 10,
+      "relevant_hits": [
+        {"title": "The Prediction of Industrial Accident Rate in Korea: A Time Series Analysis", "authors": "Choi E, Jeon GS, Lee WK, Kim YS", "year": 2016, "doi": "10.5807/kjohn.2016.25.1.65", "note": "time-series prediction on 2001-2014 industrial accident statistics; no measurement audit"},
+        {"title": "A Study on Industrial Accident Rate Forecasting and Program Development of Estimated Zero Accident Time in Korea", "authors": "Kim TG, Kang YS, Lee HW", "year": 2011, "venue": "Industrial Health", "doi": "10.2486/indhealth.ms1174", "note": "forecasting/program development, not statistics audit"}
+      ],
+      "direct_measurement_audit_hit": false
+    },
+    {
+      "id": "S2",
+      "query": "Korea industrial accident death statistics definition change commuter accident comparability",
+      "sources": ["openalex", "crossref", "pubmed", "europepmc"],
+      "returned": 10,
+      "relevant_hits": [],
+      "direct_measurement_audit_hit": false
+    },
+    {
+      "id": "S3",
+      "query": "occupational injuries South Korea trends industry workers compensation statistics",
+      "sources": ["pubmed", "europepmc", "crossref", "openalex"],
+      "returned": 10,
+      "relevant_hits": [
+        {"title": "The Trend of Occupational Injuries in Korea from 2001 to 2010", "authors": "Rhee KY, Choe SW, Kim YS, Koo KH", "year": 2013, "venue": "Safety and Health at Work", "doi": "10.5491/shaw.2013.4.1.63", "note": "descriptive trend 2001-2010; does not audit official series discontinuities"},
+        {"title": "Epidemiology of occupational injuries in construction workers between 2009 and 2018 in South Korea", "authors": "Jung S, Kim TK, Kim YJ, Kim SY", "year": 2022, "venue": "American Journal of Industrial Medicine", "doi": "10.1002/ajim.23448", "note": "construction subgroup, WC data"},
+        {"title": "Early Effects of the Serious Accidents Punishment Act on Occupational Health Outcomes in Korea: A Nationwide Difference-in-Differences Study (2017-2023)", "authors": "Park H, Woo M, Lee W", "year": 2026, "venue": "American Journal of Industrial Medicine", "doi": "10.1002/ajim.70099", "note": "SAPA effect DiD, not a measurement audit"},
+        {"title": "Trends in the incidence of work-related traumatic limb amputations in South Korea from 2004 to 2013", "authors": "Jeon I, Leigh JH, Ro JS, Bang MS", "year": 2019, "venue": "Prosthetics and Orthotics International", "doi": "10.1177/0309364619838356", "note": "specific injury outcome trend"}
+      ],
+      "direct_measurement_audit_hit": false
+    },
+    {
+      "id": "S4",
+      "query": "Korea Serious Accidents Punishment Act occupational injury fatality evaluation",
+      "sources": ["pubmed", "europepmc", "crossref", "openalex"],
+      "returned": 10,
+      "relevant_hits": [
+        {"title": "Early Effects of the Serious Accidents Punishment Act on Occupational Health Outcomes in Korea: A Nationwide Difference-in-Differences Study (2017-2023)", "authors": "Park H, Woo M, Lee W", "year": 2026, "doi": "10.1002/ajim.70099"},
+        {"title": "Impact of the Serious Accidents Punishment Act on Occupational Injury Rates in Korea's Manufacturing Sector: An Interrupted Time-Series Analysis", "authors": "Lee J, Oh J, Park H, Yoon JH", "year": 2026, "venue": "Safety and Health at Work", "doi": "10.1016/j.shaw.2026.05.002"},
+        {"title": "Challengeable Legislation Against Fatal Occupational Accidents in Republic of Korea: Serious Accidents Punishment Act of Korea", "authors": "Kang SK", "year": 2022, "venue": "Safety and Health at Work", "doi": "10.1016/j.shaw.2022.01.005"},
+        {"title": "Sex and gender differences in the effects of the Serious Accidents Punishment Act on construction injury rates by company size in South Korea: an interrupted time-series analysis", "authors": "Lee J, Oh J, Park H, Yoon JH", "year": 2026, "venue": "Frontiers in Public Health", "doi": "10.3389/fpubh.2026.2000571"}
+      ],
+      "direct_measurement_audit_hit": false
+    },
+    {
+      "id": "S5",
+      "query": "occupational accident statistics comparability underreporting official statistics measurement audit",
+      "sources": ["pubmed", "europepmc", "crossref", "openalex"],
+      "returned": 10,
+      "relevant_hits": [
+        {"title": "Challenges and Future Directions for International and Cross-Cultural Comparability", "authors": "de Jong J", "year": 2025, "venue": "Journal of Official Statistics", "doi": "10.1177/0282423x251331330", "note": "general survey methodology, not occupational injury statistics"},
+        {"title": "Audit sampling as a quality standard for multisource official statistics", "authors": "Zhang LC", "year": 2023, "venue": "Spanish Journal of Statistics", "doi": "10.37830/sjs.2023.1.05", "note": "official statistics methodology, not occupational injury"}
+      ],
+      "direct_measurement_audit_hit": false
+    },
+    {
+      "id": "S6",
+      "query": "Korea occupational disease claims workers compensation increase 2020 2025",
+      "sources": ["pubmed", "europepmc", "crossref", "openalex"],
+      "returned": 10,
+      "relevant_hits": [
+        {"title": "Psychosocial Characteristics and Occupational Stressors of Workplace Suicides in Republic of Korea: Evidence From National Workers' Compensation Claims, 2010-2019", "authors": "Jang J, Kim I", "year": 2026, "venue": "Safety and Health at Work", "doi": "10.1016/j.shaw.2026.05.005"},
+        {"title": "Occupational Morbidity and Fatal Injuries in Thailand, 2007-2024: A Nationwide Time-trend Study Using Workers' Compensation Records", "authors": "Wangupadcha P, Thi WM, Lunnoo T, Hardthakwong B", "year": 2026, "venue": "Safety and Health at Work", "doi": "10.1016/j.shaw.2026.07.005", "note": "same genre comparator for another country, not Korea audit"},
+        {"title": "Occupational disease issues in high-tech industries of South Korea: analysis of governmental data on the semiconductor and display industries", "authors": "Yoon C, Chung J, Lee J, Kong JO", "year": 2025, "venue": "Annals of Occupational and Environmental Medicine", "doi": "10.35371/aoem.2025.37.e6"}
+      ],
+      "direct_measurement_audit_hit": false
+    }
+  ],
+  "nearest_papers": [
+    {"title": "The Trend of Occupational Injuries in Korea from 2001 to 2010", "authors": "Rhee KY, Choe SW, Kim YS, Koo KH", "year": 2013, "venue": "Safety and Health at Work", "doi": "10.5491/shaw.2013.4.1.63", "verified": "VERIFIED", "relation": "10-year descriptive trend of injury characteristics; no audit of 1998-2025 official series breaks, denominator change or 2002-2025 revisions"},
+    {"title": "The Prediction of Industrial Accident Rate in Korea: A Time Series Analysis", "authors": "Choi E, Jeon GS, Lee WK, Kim YS", "year": 2016, "venue": "Korean Journal of Occupational Health Nursing", "doi": "10.5807/kjohn.2016.25.1.65", "verified": "VERIFIED", "relation": "time-series forecasting on 2001-2014 industrial accident statistics; no measurement discontinuity audit"},
+    {"title": "Early Effects of the Serious Accidents Punishment Act on Occupational Health Outcomes in Korea: A Nationwide Difference-in-Differences Study (2017-2023)", "authors": "Park H, Woo M, Lee W", "year": 2026, "venue": "American Journal of Industrial Medicine", "doi": "10.1002/ajim.70099", "verified": "VERIFIED", "relation": "policy effect DiD on 2017-2023 outcomes; does not audit the definition/denominator changes of the official annual series"},
+    {"title": "Trend Analysis of Construction Industrial Accidents in Korea from 2011 to 2015", "authors": "Jo BW, Lee YS, Kim JH, Khan RMA", "year": 2017, "venue": "Sustainability", "doi": "10.3390/su9081297", "verified": "CHECK (title corrected from radar short title; DOI confirmed)"},
+    {"title": "Differential 1-year recovery trajectories of injured workers by industrial accident type: a longitudinal analysis of work accidents, occupational diseases, and commuting accidents from the Panel Study of Workers' Compensation Insurance in Korea", "authors": "Park SG, Hwang SH", "year": 2026, "venue": "Journal of Occupational Health", "doi": "10.1093/joccuh/uiag053", "verified": "CHECK (title corrected; DOI confirmed)"},
+    {"title": "Occupational Morbidity and Fatal Injuries in Thailand, 2007-2024: A Nationwide Time-trend Study Using Workers' Compensation Records", "authors": "Wangupadcha P, Thi WM, Lunnoo T, Hardthakwong B", "year": 2026, "venue": "Safety and Health at Work", "doi": "10.1016/j.shaw.2026.07.005", "verified": "VERIFIED", "relation": "same genre in another country: WC time-trend description"}
+  ],
+  "verification": {"reference_verify_run": "2026-12-29", "input": 10, "verified": 8, "check": 2, "not_found": 0, "check_action": "2 titles corrected per registry records (Jo 2017; Park & Hwang 2026), DOIs confirmed"},
+  "gap": "Within the queried indexes (OpenAlex/Crossref/PubMed/Europe PMC, 6 queries) and round-027 radar quick search (Q1-Q2), no peer-reviewed paper was found that audits the Korean e-나라지표 1514 industrial accident annual series (stts_cd=151401, 1998-2025) for definitional breakpoints, denominator reconciliation (2025 가입자수 22,754,436 vs 21,420,560, +6.2%; breakdown gap 156,660), the 2002 missing YoY cells, the 2018-01-01 commuter-accident exclusion, the indicator narrative vs latest Q3 attachment mismatch, or the disease-claims vs deaths divergence. Search limits: Semantic Scholar not queried at stage 1, no Scopus/WoS/Embase/CNKI/Google Scholar, abstract/snippet only, no full text read, Korean-language journal coverage incomplete."
+}

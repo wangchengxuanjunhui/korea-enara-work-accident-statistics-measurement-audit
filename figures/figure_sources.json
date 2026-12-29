@@ -1,0 +1,151 @@
+{
+  "generated_at": "2026-12-29 17:07:39",
+  "dpi": 600,
+  "script": "_src/round027_korea/stage3/make_figures_kr.py",
+  "generated_script_sha256": "85b90e903a4683036158a23fff82379509064990a4bb514cd3bf4e42c4da58c6",
+  "captions_file": "figure_captions.md",
+  "captions_bytes": 3256,
+  "captions_sha256": "5dd301eaed3a473e6be34ee521c43979c9547c3a1299bfc463d4505efc550062",
+  "source_panels": {
+    "kr_annual_1998_2025_panel.csv": {
+      "bytes": 27305,
+      "sha256": "5411b82266dba353d7f594bfa0fd22e5788955230930ca4b5d6402255e640aea"
+    },
+    "kr_industry_2025_2024_panel.csv": {
+      "bytes": 1505,
+      "sha256": "d92781f5862475e1ecdb5280f59cd0fcb4c6ea0561187a438cde9e070b12930f"
+    },
+    "kr_size_2025_2024_panel.csv": {
+      "bytes": 1016,
+      "sha256": "ce25a2354bf2a8fd7da3fcc6ee8c5540613a85abaf9f57263541cf41df4557bb"
+    },
+    "kr_quarterly_2026_panel.csv": {
+      "bytes": 2286,
+      "sha256": "8b5edc76db907c2ce03181994c4e09c7e98d02350dd53e6b3664c3f435f3654a"
+    },
+    "kr_external_8102_panel.csv": {
+      "bytes": 377,
+      "sha256": "4023bb762f9c706187eabcfaec726cd925e5191518ee536c0e542eaf03403d78"
+    },
+    "kr_break_register.csv": {
+      "bytes": 2196,
+      "sha256": "2e75d3b83273a92c132198b88b09b96e8978bc37c3b00abfef4bd4b83256fece"
+    },
+    "stage2_kr_results.json": {
+      "bytes": 14426,
+      "sha256": "1516cc86d57a6868d9c28d80311830867d6ec78d8d6cba27d431ceff14d998b2"
+    }
+  },
+  "figures": {
+    "Figure1": {
+      "png": {
+        "file": "Figure1_Korea_annual_series_breaks.png",
+        "bytes": 777537,
+        "sha256": "73fd0312b3fdac6fe7bc13c9ad1622bf8f2943f589a620ac24de9f8fe7e9e4b5",
+        "width_px": 4016,
+        "height_px": 6240,
+        "dpi": [
+          599.9988,
+          599.9988
+        ],
+        "mode": "RGB"
+      },
+      "tif": {
+        "file": "Figure1_Korea_annual_series_breaks.tif",
+        "bytes": 1183368,
+        "sha256": "06c5b3ad57816e203f67efbab0f0967ba76f7377ea5901bed169d8a8dd8f2c1a",
+        "width_px": 4016,
+        "height_px": 6240,
+        "dpi": [
+          600.0,
+          600.0
+        ],
+        "mode": "RGB"
+      },
+      "source_csv": "Figure1_source.csv",
+      "source_csv_bytes": 5435,
+      "source_csv_sha256": "e9823f7d36029dbe328bfe2398d7e1c56e6a678414924829be0ca6c952c9de9e",
+      "source_csv_rows": 140,
+      "source_panels": [
+        "kr_annual_1998_2025_panel.csv",
+        "kr_break_register.csv"
+      ],
+      "panels": "A overall and <300 worker injury rates, B accident fatality rate, C deaths, D occupational disease cases"
+    },
+    "Figure2": {
+      "png": {
+        "file": "Figure2_Korea_rate_decline_denominator_closure.png",
+        "bytes": 534343,
+        "sha256": "4919b7a15b195d6160a123b12ee4502afad6a429effc680c8d66a5d7da97a35a",
+        "width_px": 4016,
+        "height_px": 5520,
+        "dpi": [
+          599.9988,
+          599.9988
+        ],
+        "mode": "RGB"
+      },
+      "tif": {
+        "file": "Figure2_Korea_rate_decline_denominator_closure.tif",
+        "bytes": 1138268,
+        "sha256": "cf4a7e56b8d26500bd292dce1a46609d0a573b85908cd3de45669c6e90f49d62",
+        "width_px": 4016,
+        "height_px": 5520,
+        "dpi": [
+          600.0,
+          600.0
+        ],
+        "mode": "RGB"
+      },
+      "source_csv": "Figure2_source.csv",
+      "source_csv_bytes": 1257,
+      "source_csv_sha256": "eb5acedb1600fb1ea30d639c075e3830320087c012f882379e0e61b9de8a8cac",
+      "source_csv_rows": 21,
+      "source_panels": [
+        "kr_annual_1998_2025_panel.csv",
+        "kr_industry_2025_2024_panel.csv",
+        "kr_size_2025_2024_panel.csv",
+        "stage2_kr_results.json"
+      ],
+      "panels": "A 2024 to 2025 indices, B log decomposition and counterfactual rate, C component closure gap"
+    },
+    "Figure3": {
+      "png": {
+        "file": "Figure3_Korea_external_products_rule_steps.png",
+        "bytes": 587596,
+        "sha256": "e07815a8dec0b511982c98eb39c3dbd12078daa14ff6396198402dcb652a4e4d",
+        "width_px": 4016,
+        "height_px": 5520,
+        "dpi": [
+          599.9988,
+          599.9988
+        ],
+        "mode": "RGB"
+      },
+      "tif": {
+        "file": "Figure3_Korea_external_products_rule_steps.tif",
+        "bytes": 1198510,
+        "sha256": "a38449ae347bb0d7e0cc717eba173f929e67c35f389c5dcaa1c21c85f4cc2ca2",
+        "width_px": 4016,
+        "height_px": 5520,
+        "dpi": [
+          600.0,
+          600.0
+        ],
+        "mode": "RGB"
+      },
+      "source_csv": "Figure3_source.csv",
+      "source_csv_bytes": 1449,
+      "source_csv_sha256": "01f7b669d0ad6c8ef919091bc60bf801ef6954e4ddb371803be5a6583981b35c",
+      "source_csv_rows": 23,
+      "source_panels": [
+        "kr_annual_1998_2025_panel.csv",
+        "kr_quarterly_2026_panel.csv",
+        "kr_external_8102_panel.csv",
+        "kr_break_register.csv",
+        "stage2_kr_results.json"
+      ],
+      "panels": "A 8102 and 1514 2025 fatality rates, B 2026 Q2 and Q3 cumulative reports, C annual step changes around 2014, 2015 and 2018 rules"
+    }
+  }
+}

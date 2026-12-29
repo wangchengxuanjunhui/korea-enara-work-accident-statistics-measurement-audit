@@ -1,0 +1,30 @@
+{
+  "generated_at": "2026-12-29",
+  "based_on": "Manuscript_draft_v0.4.md",
+  "input_bytes": 44744,
+  "input_sha256": "408c6e5d46dc24b6c95cdd4073e040ad19e984398a5810497459df5b0d226309",
+  "output": "Manuscript_draft_v0.5.md",
+  "output_bytes": 44735,
+  "output_sha256": "ee07f3c02ca125fc0820a68e03d64d0d76d26ce376bc264360520081017a969f",
+  "output_lines": 273,
+  "output_words": 6873,
+  "abstract_words": 247,
+  "main_words": 4490,
+  "n_edits": 5,
+  "changed_lines": [
+    134,
+    238,
+    239
+  ],
+  "edit_counts": {
+    "Orellana and colleagues used capture-recapture met": 1,
+    "Kreshpaj and colleagues found under-reporting": 1,
+    "Wangupadcha and colleagues described national tren": 1,
+    "| Counterfactual 2025 rate with 2024 denominator (": 1,
+    "| 2025 rate with component-sum denominator (%) | -": 1
+  },
+  "strobe_output": "STROBE_checklist_en_v5_Korea.md",
+  "strobe_bytes": 12045,
+  "strobe_sha256": "d4adf5c3f9e7ae329770d78a38142bf883018fa85ea6b690061e00f7d122d8e9",
+  "references": 16
+}

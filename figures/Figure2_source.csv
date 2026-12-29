@@ -1,0 +1,22 @@
+panel,metric,period_or_year,value,unit,note
+A,injured_workers,2024,142771,persons,published
+A,injured_workers,2025,147130,persons,published
+A,insured_workers,2024,21420560,persons,published
+A,insured_workers,2025,22754436,persons,published
+A,published_injury_rate,2024,0.67,percent,printed
+A,published_injury_rate,2025,0.65,percent,printed
+A,index_2025_base_2024,injured_workers,103.05,index,
+A,index_2025_base_2024,insured_workers,106.23,index,
+A,index_2025_base_2024,published_injury_rate,97.01,index,
+B,log_victim_effect,2024-2025,3.0075,percent,ln(victim ratio) x 100
+B,log_denominator_effect,2024-2025,-6.0409,percent,-ln(insured ratio) x 100
+B,log_net_change,2024-2025,-3.0334,percent,sum of log contributions
+B,recomputed_injury_rate,2024,0.6665,percent,precision
+B,recomputed_injury_rate,2025,0.6466,percent,precision
+B,counterfactual_rate_2025,2025,0.6869,percent,2025 victims / 2024 insured
+C,insured_gap_industry,2024,0,workers,exact closure
+C,insured_gap_size,2024,0,workers,exact closure
+C,insured_gap_industry,2025,156660,workers,0.69% of total
+C,insured_gap_size,2025,156660,workers,0.69% of total
+C,published_insured_total,2025,22754436,workers,published
+C,component_insured_sum,2025,22597776,workers,industry and size

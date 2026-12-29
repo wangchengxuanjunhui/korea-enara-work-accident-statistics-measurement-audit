@@ -1,0 +1,38 @@
+{
+  "generated_at": "2026-12-29 17:31:16",
+  "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-韩国工作事故统计测量审计\\阶段3_v0.5_语言精修与AI率达标记录_20261229.md",
+  "bytes": 4224,
+  "sha256": "da79f07755f689ffdec72cf373ce51787f58cdf9d66709de1cf632bb7be75287",
+  "writing_check": {
+    "cmd": [
+      "C:\\Python314\\python.exe",
+      "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\_ops\\scripts\\writing_check.py",
+      "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-韩国工作事故统计测量审计\\阶段3_v0.5_语言精修与AI率达标记录_20261229.md"
+    ],
+    "returncode": 0,
+    "stdout": "字数: 2410\n引号对数: 0\n破折号: 0 (要求 0)\n分号: 0 (要求 0)\n省略号: 0 (上限 5)\nAI腔词: 无\n结论: 通过\n",
+    "stderr": ""
+  },
+  "gate_text_raw": {
+    "cmd": [
+      "C:\\Python314\\python.exe",
+      "C:\\Users\\ThinkBook\\.dsh\\skills\\submission-gate\\scripts\\gate_text.py",
+      "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-韩国工作事故统计测量审计\\阶段3_v0.5_语言精修与AI率达标记录_20261229.md",
+      "--json"
+    ],
+    "returncode": 0,
+    "stdout": "{\n \"ok\": true,\n \"target\": \"C:\\\\Users\\\\ThinkBook\\\\Desktop\\\\MyAIWork\\\\论文流水线\\\\阶段3-B-韩国工作事故统计测量审计\\\\阶段3_v0.5_语言精修与AI率达标记录_20261229.md\",\n \"kind\": \"md\",\n \"chars\": 2728,\n \"fail\": 0,\n \"warn\": 0,\n \"findings\": [],\n \"seed_claims\": []\n}\n",
+    "stderr": ""
+  },
+  "writing_gate_raw": {
+    "cmd": [
+      "C:\\Python314\\python.exe",
+      "C:\\Users\\ThinkBook\\.dsh\\tools\\writing-gate\\writing-gate.py",
+      "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-韩国工作事故统计测量审计\\阶段3_v0.5_语言精修与AI率达标记录_20261229.md",
+      "--json"
+    ],
+    "returncode": 0,
+    "stdout": "[\n  {\n    \"file\": \"C:\\\\Users\\\\ThinkBook\\\\Desktop\\\\MyAIWork\\\\论文流水线\\\\阶段3-B-韩国工作事故统计测量审计\\\\阶段3_v0.5_语言精修与AI率达标记录_20261229.md\",\n    \"chars\": 2728,\n    \"level\": \"PASS\",\n    \"reason\": \"无阻断项、无警告项\",\n    \"ai\": {\n      \"available\": true,\n      \"ai_score\": 49.3,\n      \"risk\": \"low\",\n      \"paragraphs\": [\n        {\n          \"index\": 0,\n          \"score\": 8.7,\n          \"len\": 26\n        },\n        {\n          \"index\": 1,\n          \"score\": 16.0,\n          \"len\": 235\n        },\n        {\n          \"index\": 2,\n          \"score\": 4.7,\n          \"len\": 14\n        },\n        {\n          \"index\": 3,\n          \"score\": 19.0,\n          \"len\": 418\n        },\n        {\n          \"index\": 4,\n          \"score\": 19.0,\n          \"len\": 253\n        },\n        {\n          \"index\": 5,\n          \"score\": 16.0,\n          \"len\": 121\n        },\n        {\n          \"index\": 6,\n          \"score\": 24.0,\n          \"len\": 194\n        },\n        {\n          \"index\": 7,\n          \"score\": 3.3,\n          \"len\": 10\n        },\n        {\n          \"index\": 8,\n          \"score\": 19.0,\n          \"len\": 337\n        },\n        {\n          \"index\": 9,\n          \"score\": 19.0,\n          \"len\": 236\n        },\n        {\n          \"index\": 10,\n          \"score\": 16.0,\n          \"len\": 114\n        },\n        {\n          \"index\": 11,\n          \"score\": 3.7,\n          \"len\": 11\n        },\n        {\n          \"index\": 12,\n          \"score\": 12.5,\n          \"len\": 311\n        },\n        {\n          \"index\": 13,\n          \"score\": 3.7,\n          \"len\": 11\n        },\n        {\n          \"index\": 14,\n          \"score\": 7.5,\n          \"len\": 178\n        },\n        {\n          \"index\": 15,\n          \"score\": 7.5,\n          \"len\": 233\n        }\n      ]\n    },\n    \"findings\": [\n      {\n        \"rule\": \"limitation_marker\",\n        \"label\": \"局限性表述\",\n        \"severity\": \"advisory\",\n        \"advice\": \"局限是证据透明度的一部分，保留事实；只把跨章节分散的表述集中到方法定位 1 处 + 结论边界 1 处。\",\n        \"match\": \"局限\",\n        \"offset\": 1055,\n        \"end\": 1057,\n        \"line\": 9,\n        \"paragraph\": 4\n      },\n      {\n        \"rule\": \"long_sentence\",\n        \"label\": \"超长句\",\n        \"severity\": \"advisory\",\n        \"advice\": \"拆成 2-3 个短句，主谓宾显性化。\",\n        \"match\": \"下一步：按 OEM 格式以 v0.5 与 STROBE v5 生成投稿 Word…\",\n        \"line\": 26,\n        \"paragraph\": 11,\n        \"offset\": 2494\n      }\n    ],\n    \"suppressed\": []\n  }\n]\n",
+    "stderr": ""
+  }
+}

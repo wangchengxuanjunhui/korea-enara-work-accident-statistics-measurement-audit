@@ -1,0 +1,290 @@
+{
+  "checks_total": 47,
+  "passed": 47,
+  "failed": 0,
+  "all_pass": true,
+  "checks": [
+    {
+      "id": "H_v02",
+      "desc": "v0.2 hash unchanged",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "H_v03",
+      "desc": "v0.3 hash matches record",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "H_st2",
+      "desc": "STROBE v2 unchanged",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "H_st3",
+      "desc": "STROBE v3 hash matches record",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V1_all_ok",
+      "desc": "all five v1 vendors ok stop",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V1_models",
+      "desc": "v1 models as recorded",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V1_p0_none",
+      "desc": "four vendors say P0 none / P0_REMAINS no",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V1_glm_p0",
+      "desc": "GLM raised P0_REMAINS yes with superlative issue",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V1_ling_mislabel",
+      "desc": "Ling has explicit P0: none at end",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V3_T_12.50% single-year rise",
+      "desc": "v0.3 contains 12.50% single-year rise",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V3_T_2002 accident fatality rate is on the revised basis",
+      "desc": "v0.3 contains 2002 accident fatality rate is on the revised basis",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V3_T_printed 1.30 per 10,000",
+      "desc": "v0.3 contains printed 1.30 per 10,000",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V3_T_19,073,438",
+      "desc": "v0.3 contains 19,073,438",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V3_T_18,560,142",
+      "desc": "v0.3 contains 18,560,142",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V3_T_0.4841%",
+      "desc": "v0.3 contains 0.4841%",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V3_T_0.5364%",
+      "desc": "v0.3 contains 0.5364%",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V3_T_+10.80%",
+      "desc": "v0.3 contains +10.80%",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V3_T_-2.69%",
+      "desc": "v0.3 contains -2.69%",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V3_T_0.6511%",
+      "desc": "v0.3 contains 0.6511%",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V3_T_-2.32%",
+      "desc": "v0.3 contains -2.32%",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V3_T_-4.10%",
+      "desc": "v0.3 contains -4.10%",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V3_T_-12.02%",
+      "desc": "v0.3 contains -12.02%",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V3_T_coal mining and quarrying",
+      "desc": "v0.3 contains coal mining and quarrying",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V3_T_138.29%",
+      "desc": "v0.3 contains 138.29%",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V3_T_4.61%",
+      "desc": "v0.3 contains 4.61%",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V3_T_1,520",
+      "desc": "v0.3 contains 1,520",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V3_T_7,411",
+      "desc": "v0.3 contains 7,411",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V3_T_DeepSeek Harness",
+      "desc": "v0.3 contains DeepSeek Harness",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V3_T_Supplementary Table S1",
+      "desc": "v0.3 contains Supplementary Table S1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V3_T_Treat the printed cell as a hard break",
+      "desc": "v0.3 contains Treat the printed cell as a hard break",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V3_T_pre-specified as 0.2 percentage points",
+      "desc": "v0.3 contains pre-specified as 0.2 percentage points",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V3_T_the 2002 and 2003 reports came from",
+      "desc": "v0.3 contains the 2002 and 2003 reports came from",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V3_T_within the databases searched we identified no study",
+      "desc": "v0.3 contains within the databases searched we identified no study",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V3_A_largest single-year",
+      "desc": "v0.3 removed largest single-year",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V3_A_second-largest",
+      "desc": "v0.3 removed second-largest",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V3_A_within rounding error",
+      "desc": "v0.3 removed within rounding error",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V3_A_2003 and 2004 reports",
+      "desc": "v0.3 removed 2003 and 2004 reports",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V3_A_conventional tolerance",
+      "desc": "v0.3 removed conventional tolerance",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V3_A_we found no study",
+      "desc": "v0.3 removed we found no study",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V3_A_property of the total column",
+      "desc": "v0.3 removed property of the total column",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V3_A_Holm Ingelsrud",
+      "desc": "v0.3 removed Holm Ingelsrud",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V3_A_Lilley",
+      "desc": "v0.3 removed Lilley",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V3_A_linkage studies",
+      "desc": "v0.3 removed linkage studies",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V3_refs",
+      "desc": "16 references 1-16, 3 OEM self-cites, 3 removed absent",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "REC",
+      "desc": "v0.3 reconciliation 238 checks 0 failed",
+      "ok": true,
+      "detail": "(238, 238, 0)"
+    },
+    {
+      "id": "GATES",
+      "desc": "v0.3 document gates all_pass true",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "PQG",
+      "desc": "paper_quality_gate PASS 100/100",
+      "ok": true,
+      "detail": ""
+    }
+  ]
+}
