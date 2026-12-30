@@ -200,9 +200,10 @@ strobe = raw_by_path["docs/STROBE_checklist_en_v1_3_JAS.md"].decode("utf-8")
 check("STROBE v1.3 hash prefix",
       remote["docs/STROBE_checklist_en_v1_3_JAS.md"]["sha256"].startswith("89669989"),
       remote["docs/STROBE_checklist_en_v1_3_JAS.md"]["sha256"])
-check("STROBE v1.3 content", "Reported" in strobe and "v1.3" in strobe and "33" in strobe)
+check("STROBE v1.3 content", "Reported" in strobe and "v1_3" in strobe and "33" in strobe)
 numdoc = raw_by_path["docs/数字对账_en_v1.3_JAS_2026-12-31.md"].decode("utf-8")
-check("numbers report content", "507" in numdoc and "v1.3" in numdoc and "Table 1" in numdoc)
+check("numbers report content",
+      "507" in numdoc and "v1.3" in numdoc and "0.0939" in numdoc and "2.577982" in numdoc)
 supp = raw_by_path["docs/Supplementary_Tables_S1_S6_Korea_JAS_v1_3.md"].decode("utf-8")
 check("supplementary S1-S6", "Table S6" in supp and "Table S1" in supp)
 selfdoc = raw_by_path["docs/论证链自检.md"].decode("utf-8")
