@@ -15,10 +15,13 @@ This repository was updated on 2026-12-31 for the Journal of Applied Statistics
 submission version v1.3 (single-anonymised main manuscript, title "Six
 measurement operators for auditing official statistics: application to South
 Korea's work accident series, 1998-2025") and its stage-6 submission-readiness
-records. It contains no manuscript copy and no author-identifying text. Working
-records that name the author in the local archive are deposited here as
-redacted copies, with author identifiers replaced by neutral placeholders. The
-earlier v0.5 archive remains available in git history. Total files: 480 (excluding repo_manifest.json).
+records. The manuscript was submitted to the Journal of Applied Statistics on
+2026-12-31 (Submission ID 266688366); see
+`docs/submission_status_JAS_2026-12-31.md`. It contains no manuscript copy and
+no author-identifying text. Working records that name the author in the local
+archive are deposited here as redacted copies, with author identifiers
+replaced by neutral placeholders. The earlier v0.5 archive remains available
+in git history. Total files: 481 (excluding repo_manifest.json).
 
 ## What the study does
 
@@ -90,15 +93,16 @@ earlier v0.5 archive remains available in git history. Total files: 480 (excludi
   their fetch manifest, retrieved 31 December 2026.
 - `figures/`: three 600 dpi figures in PNG and TIFF, source CSVs, captions,
   the figure source manifest and the figure verification result.
-- `docs/`: 66 records: STROBE checklists for the OEM series (v1 to v5)
+- `docs/`: 67 records: STROBE checklists for the OEM series (v1 to v5)
   and the JAS series (v1 to v1.3), supplementary tables S1 to S6 (OEM and JAS
   v1 to v1.3), number reconciliation reports (OEM and JAS v1 to v1.3), Gate A
   page-inspection records, Gate B adversarial review records and Gate C check
   record, upgrade notes U1 to U17, revision records, the JAS target-journal
   recommendation and innovation assessment, stage-6 submission-readiness
   records (title page and cover letter verification, submission package
-  assembly verification, pre-submission readiness check), the argument-chain
-  self-check and the AI-use record.
+  assembly verification, pre-submission readiness check), the submission
+  status record of 2026-12-31, the argument-chain self-check and the AI-use
+  record.
 - `gates/`: 72 gate outputs: number reconciliation and doc gate records,
   Gate A page-inspection inventory and proof metadata, Gate B metadata, JAS
   check and reconcile results, Gate C summary, selection snapshot, stage-6

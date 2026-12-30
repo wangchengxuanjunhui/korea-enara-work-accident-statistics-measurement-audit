@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-31T05:47:33",
+ "generated_at": "2026-12-31T06:15:00",
  "repo": "korea-enara-work-accident-statistics-measurement-audit",
- "file_count": 480,
+ "file_count": 481,
  "files": {
   "README.md": {
-   "bytes": 10445,
-   "sha256": "c08568425b4253b95ce6ef2bf49be8d8f7a70a2db065d67c01349a78af19608f"
+   "bytes": 10646,
+   "sha256": "d29b622718e5a471fb76253d79e9b674287c685a64370aba0041410fc9a4afac"
   },
   "_stage_manifest.json": {
    "bytes": 31490,
@@ -328,8 +328,8 @@
    "sha256": "37a5c16030d6dfa13a0de3b470481d8b0b396a02b57f3fbc15a77b429ecb78e7"
   },
   "docs/AI使用记录.md": {
-   "bytes": 44561,
-   "sha256": "ae30ec1ec9181c044fac030d8bdd42601b2a430c1af48b68b04080caea8c6c7a"
+   "bytes": 45861,
+   "sha256": "a79c02eb92ce74c3c8fff864c140e4886c8ccde9bc85cf2a1fc33cc6cb59949f"
   },
   "docs/Numbers_traceability_stage3_v01_Korea.md": {
    "bytes": 2226,
@@ -540,8 +540,8 @@
    "sha256": "08c45b5a0f4c9c6f4a17d446035b4462c38cd30041aa1930b579bca2996a8135"
   },
   "docs/论证链自检.md": {
-   "bytes": 97370,
-   "sha256": "8ed0245c969721d43290bcc92a0b4f5e53ebbc53e8bf21c1f0c307c2e233f7a7"
+   "bytes": 99106,
+   "sha256": "d9ae8a2fedcb46c9a7a9976087419b49dcfa5e7e72675c298bf032258314625e"
   },
   "docs/门A_逐页目检记录_en_v1.1_JAS_2026-12-31.md": {
    "bytes": 6157,
@@ -1922,6 +1922,10 @@
   "scripts/stage3/verify_figures_kr.py": {
    "bytes": 8044,
    "sha256": "514cacd10b135ed9982d7f726f48c2e1ad4bb2529c08abf5b72a68cf75dda6f4"
+  },
+  "docs/submission_status_JAS_2026-12-31.md": {
+   "bytes": 3529,
+   "sha256": "ca002d649784de1c3b4e5a41c94450b6ae8796674b74b562cf531bfad75d4dc2"
   }
  }
 }
