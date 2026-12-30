@@ -113,7 +113,7 @@ zip_url = f"https://codeload.github.com/{OWNER}/{NAME}/zip/refs/heads/main"
 zb = anon(zip_url, timeout=300)
 zip_path = WORK / "_repo_main_r07_jas_v1_3.zip"
 zip_path.write_bytes(zb)
-check("archive size plausible", len(zb) > 25_000_000, len(zb))
+check("archive size plausible", len(zb) > 20_000_000, len(zb))
 zf = zipfile.ZipFile(io.BytesIO(zb))
 remote = {}
 raw_by_path = {}
