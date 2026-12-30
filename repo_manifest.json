@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T05:08:23",
+ "generated_at": "2026-12-31T05:12:07",
  "repo": "korea-enara-work-accident-statistics-measurement-audit",
  "file_count": 455,
  "files": {
@@ -629,7 +629,7 @@
   },
   "gates/Quality_gate_report.md": {
    "bytes": 308,
-   "sha256": "7ac7e403a836dc03b6881d9f97bfdb919e56d1722c53786d6fd41414883e3761"
+   "sha256": "88207f432fc25cdc307370118da3b2dde3cb090fb285133856f0c6b41e4a6341"
   },
   "gates/build_en_v1_1_JAS_meta.json": {
    "bytes": 12285,
