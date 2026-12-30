@@ -1,0 +1,574 @@
+{
+  "title_page_md": {
+    "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-韩国工作事故统计测量审计\\Title_Page_JAS_v1.3_2026-12-31.md",
+    "bytes": 3519,
+    "lines": 42,
+    "sha256": "ea54de53c89d6a612c3c4aa7c788409f935d8a3a9a5ceeb01f7c569b3893e46e"
+  },
+  "cover_letter_md": {
+    "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-韩国工作事故统计测量审计\\Cover_Letter_JAS_v1.3_2026-12-31.md",
+    "bytes": 8654,
+    "lines": 40,
+    "sha256": "1889d535e74e1e6edd599fddf2b45cf126dd193555c9220a80df31d3f53335ad"
+  },
+  "title_page_docx": {
+    "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-韩国工作事故统计测量审计\\Title_Page_JAS_v1.3_2026-12-31.docx",
+    "bytes": 37983,
+    "sha256": "605ba74872aaf7bbed2ef53362996b8cff3f6865bc941e62823df3d1872fcc48",
+    "paragraphs": 22
+  },
+  "cover_letter_docx": {
+    "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-韩国工作事故统计测量审计\\Cover_Letter_JAS_v1.3_2026-12-31.docx",
+    "bytes": 40017,
+    "sha256": "3db722381698cf1c306d09d1e74284351fd265be1382d6362d5f03b09afc4b51",
+    "paragraphs": 23
+  },
+  "title_page_pdf": {
+    "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round027_korea\\stage3\\retreat_r07\\Title_Page_JAS_v1.3_check.pdf",
+    "pages": 2,
+    "words": 430,
+    "bytes": 100114,
+    "sha256": "edda7ff60429672832e7c14296a6e897633cfe7427898ebabf60e356f80160ac"
+  },
+  "cover_letter_pdf": {
+    "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round027_korea\\stage3\\retreat_r07\\Cover_Letter_JAS_v1.3_check.pdf",
+    "pages": 3,
+    "words": 1224,
+    "bytes": 109689,
+    "sha256": "d32517ea7a3b8b152b8b3dba97ecc1aeff64c7a9ee15ae8e3de4d8a725bb05e4"
+  },
+  "manuscript": {
+    "bytes": 54934,
+    "sha256": "6640bd3210ce6e3b12eec51114144cc0bbfae488edaa38e2ecced0748eded55c",
+    "lines": 319,
+    "abstract_words": 182,
+    "keywords": 6,
+    "section_words": {
+      "introduction": 553,
+      "methods": 1685,
+      "results": 2074,
+      "discussion": 1065,
+      "conclusions": 185
+    },
+    "main_text_words": 5562,
+    "references": 20,
+    "jas_self_citations": 3,
+    "tables": 4,
+    "figures": 3
+  },
+  "checks_total": 102,
+  "checks_failed": 0,
+  "failed": [],
+  "checks": [
+    {
+      "name": "tp_md_title",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "tp_md_article_type",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "tp_md_short_title",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "tp_md_keywords_line",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "tp_md_single_author",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "tp_md_orcid_wang",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "tp_md_email",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "tp_md_affiliation",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "tp_md_repo",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "tp_md_strobe",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "tp_md_wordcounts",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "tp_md_selfcites_note",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "tp_md_credits_single",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "tp_md_ai_disclosure",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "tp_md_decls",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "tp_md_no_yang",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "tp_md_no_yang_orcid",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "tp_md_no_first_author",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "tp_md_no_second_author",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "tp_md_no_old_journal",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "tp_md_no_placeholders",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "tp_docx_title",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "tp_docx_article_type",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "tp_docx_short_title",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "tp_docx_keywords_line",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "tp_docx_single_author",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "tp_docx_orcid_wang",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "tp_docx_email",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "tp_docx_affiliation",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "tp_docx_repo",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "tp_docx_strobe",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "tp_docx_wordcounts",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "tp_docx_selfcites_note",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "tp_docx_credits_single",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "tp_docx_ai_disclosure",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "tp_docx_decls",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "tp_docx_no_yang",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "tp_docx_no_yang_orcid",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "tp_docx_no_first_author",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "tp_docx_no_second_author",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "tp_docx_no_old_journal",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "tp_docx_no_placeholders",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "tp_docx_no_markdown_artifacts",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "tp_md_single_corresponding_word",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "tp_md_author_heading_singular",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "cl_md_date",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "cl_md_journal",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "cl_md_publisher",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "cl_md_title",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "cl_md_research_article",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "cl_md_scope_quote_1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "cl_md_scope_quote_2",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "cl_md_scope_quote_3",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "cl_md_operators",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "cl_md_prior_disclosure",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "cl_md_not_elsewhere",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "cl_md_selfcites_3names",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "cl_md_three_jas",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "cl_md_key_numbers",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "cl_md_wordcounts",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "cl_md_repo",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "cl_md_signature",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "cl_md_orcid",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "cl_md_email",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "cl_md_anonymized",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "cl_md_no_reviewer_suggestions",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "cl_md_no_yang",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "cl_md_no_yang_orcid",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "cl_md_no_second_author",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "cl_md_no_placeholders",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "cl_docx_date",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "cl_docx_journal",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "cl_docx_publisher",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "cl_docx_title",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "cl_docx_research_article",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "cl_docx_scope_quote_1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "cl_docx_scope_quote_2",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "cl_docx_scope_quote_3",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "cl_docx_operators",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "cl_docx_prior_disclosure",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "cl_docx_not_elsewhere",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "cl_docx_selfcites_3names",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "cl_docx_three_jas",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "cl_docx_key_numbers",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "cl_docx_wordcounts",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "cl_docx_repo",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "cl_docx_signature",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "cl_docx_orcid",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "cl_docx_email",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "cl_docx_anonymized",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "cl_docx_no_reviewer_suggestions",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "cl_docx_no_yang",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "cl_docx_no_yang_orcid",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "cl_docx_no_second_author",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "cl_docx_no_placeholders",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "cl_docx_no_markdown_artifacts",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "tp_all_md_lines_in_docx",
+      "ok": true,
+      "detail": "missing=0: []"
+    },
+    {
+      "name": "cl_all_md_lines_in_docx",
+      "ok": true,
+      "detail": "missing=0: []"
+    },
+    {
+      "name": "cl_numbers_traceable_to_manuscript",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "tp_source_sha_unchanged",
+      "ok": true,
+      "detail": "ea54de53c89d6a61"
+    },
+    {
+      "name": "cl_source_sha_unchanged",
+      "ok": true,
+      "detail": "1889d535e74e1e6e"
+    },
+    {
+      "name": "manuscript_sha_unchanged",
+      "ok": true,
+      "detail": "6640bd3210ce6e3b"
+    }
+  ]
+}

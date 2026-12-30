@@ -1,0 +1,211 @@
+{
+  "unit": "R-07 step 3 U21 JAS v1.3 submission package verification (2026-12-31)",
+  "generated_at": "2026-12-31",
+  "artifacts": {
+    "manuscript": {
+      "file": "Manuscript_en_v1_3_JAS.md",
+      "bytes": 54934,
+      "sha256": "6640bd3210ce6e3b12eec51114144cc0bbfae488edaa38e2ecced0748eded55c"
+    },
+    "record": {
+      "file": "投稿包_JAS_v1.3组装与核验记录_2026-12-31.md",
+      "bytes": 10315,
+      "sha256": "f438739621d42ababa9276ac465d976e3ea04d6111b21f6d7d6b490542563daa"
+    },
+    "argument_chain": {
+      "file": "论证链自检.md",
+      "bytes": 94098,
+      "sha256": "ea43fa45789308ac8c67426d9f16eca5c555e79d7d726fa63a5eccf160cf01b4"
+    },
+    "ai_record": {
+      "file": "AI使用记录.md",
+      "bytes": 43016,
+      "sha256": "55d9de2a4b57be9a629399de8ce888a2251e03508a90d809ddaf2251d248d6e1"
+    },
+    "manifest": {
+      "file": "UPLOAD_MANIFEST.json",
+      "bytes": 4290,
+      "sha256": "de5a00d48099d83dddfd5dff09ce6a790f1dac87da6bf7666ba8ee159183fc3d"
+    },
+    "lane_progress": {
+      "file": "退稿处理车道进度.md",
+      "bytes": 528091,
+      "sha256": "d020f65b4329781d554e6b1be023b43abce56bdbc83906fae2fd668a89322b9e"
+    },
+    "task_pool": {
+      "file": "退稿处理任务池.md",
+      "bytes": 298962,
+      "sha256": "f75687fa80f13d1fab919cdb4235ed8341bb3b7d09ccf5d92c87b3d8067c855e"
+    }
+  },
+  "assertions": {
+    "total": 27,
+    "passed": 27,
+    "failed": 0
+  },
+  "checks": [
+    {
+      "id": "M-01",
+      "desc": "v1.3 manuscript unchanged 319 lines 54,934 bytes sha 6640bd32",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "M-02",
+      "desc": "earlier manuscripts and v0.6 unchanged",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "P-01",
+      "desc": "package exists with 12 files and manifest 8 upload items",
+      "ok": true,
+      "detail": "12"
+    },
+    {
+      "id": "P-02",
+      "desc": "manifest 4,290 bytes sha de5a00d4",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "P-03",
+      "desc": "all upload items bytes and sha match manifest",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "P-04",
+      "desc": "upload total 5,396,950 bytes and package total 7,300,716 bytes",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "P-05",
+      "desc": "documented docx hashes match",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "P-06",
+      "desc": "title page and cover letter copies byte-identical",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "P-07",
+      "desc": "three TIFF figures match source hashes",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "P-08",
+      "desc": "manifest metadata single-anonymized date 2026-12-31 issn/eissn",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-01",
+      "desc": "package verify 183 checks 0 failed PASS",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-02",
+      "desc": "package verify result 18,953 bytes sha 4373b7e5",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-03",
+      "desc": "meta 7,921 bytes sha 6d145fb4 and pages 31/9/3 tables 4/18/1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "R-01",
+      "desc": "U21 record exists 10,315 bytes sha f4387396",
+      "ok": true,
+      "detail": "(10315, 'f438739621d4')"
+    },
+    {
+      "id": "R-02",
+      "desc": "record carries manifest/doc hashes, 183 checks, visual PASS and next step",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A-01",
+      "desc": "论证链自检 carries U21 note, kept U20/U19 and exact hash",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A-02",
+      "desc": "AI使用记录 carries U21 note, kept U20, and exact hash",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "E-01",
+      "desc": "lane progress has U21 entry starting with manual re-read marker and record hashes",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "E-02",
+      "desc": "task pool has U21 sub-bullet under R-07 with hashes",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "E-03",
+      "desc": "U21 sub-bullet follows U20 sub-bullet and R-07 stays open",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "E-04",
+      "desc": "R-01 stays first open item and references T-0163 block",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "G-01",
+      "desc": "U21 gate logs exist for record, maintained records and three package DOCX",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "G-02",
+      "desc": "gate_text FAIL 0 WARN 0 on record, argument chain and three package DOCX",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "G-03",
+      "desc": "writing_check pass on record and two maintained records",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "G-04",
+      "desc": "writing-gate verdicts and no blocking items",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "G-05",
+      "desc": "paper_quality_gate PASS 100/100 and correspondence email PASS",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "U-01",
+      "desc": "v1.3 STROBE, supplementary and Gate A proof unchanged",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "status": "PASS"
+}

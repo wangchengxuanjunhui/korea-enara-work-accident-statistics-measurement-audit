@@ -1,0 +1,192 @@
+{
+  "unit": "R-07 step 3 U19 JAS v1.3 public repository sync and anonymous read-back verification (2026-12-31)",
+  "generated_at": "2026-12-31",
+  "artifacts": {
+    "manuscript": {
+      "file": "Manuscript_en_v1_3_JAS.md",
+      "bytes": 54934,
+      "sha256": "6640bd3210ce6e3b12eec51114144cc0bbfae488edaa38e2ecced0748eded55c"
+    },
+    "repo_sync_record": {
+      "file": "公开仓库同步_JAS_v1.3_2026-12-31.md",
+      "bytes": 10525,
+      "sha256": "7ddfc0af4002fb30f98162b1c369d83aec5fff5e629d028dd7a0b34c598bf13d"
+    },
+    "argument_chain": {
+      "file": "论证链自检.md",
+      "bytes": 89919,
+      "sha256": "0399c8fa8670e63a78dc4787ba5b5d7999b450a994570b298612f53cbff5b4e5"
+    },
+    "ai_record": {
+      "file": "AI使用记录.md",
+      "bytes": 41437,
+      "sha256": "1a3e72aa860fd55ee4377acb7127505d5f30add4f3d47b241948cb616f0f1f1d"
+    },
+    "quality_gate_report": {
+      "file": "Quality_gate_report.md",
+      "bytes": 308,
+      "sha256": "4506ec7854d7fc1eee84a9a5eed81817e798aeeaf5a747eeafc0fdf7cad6fa43"
+    },
+    "repo_sync_plan": {
+      "file": "repo_sync_r07_plan.json",
+      "bytes": 122996,
+      "sha256": "f812cd99d74c934eb435b58fa698e3ddbb12b1522908b755af376a97e370a533"
+    },
+    "sync_result": {
+      "file": "sync_repo_r07_jas_v1_3_result.json",
+      "bytes": 96068,
+      "sha256": "92a851bce1a0ab6bc7ba054a957e409a5778826b151531f695f677c4d6667353"
+    },
+    "verify_result": {
+      "file": "verify_repo_r07_jas_v1_3_result.json",
+      "bytes": 7664,
+      "sha256": "b123f6cd3567a0393afd5dbe2aaa0971e31d69d6cc31c9cfff5ad6f3ee8683da"
+    }
+  },
+  "assertions": {
+    "total": 23,
+    "passed": 23,
+    "failed": 0
+  },
+  "checks": [
+    {
+      "id": "M-01",
+      "desc": "v1.3 manuscript unchanged 319 lines 54,934 bytes sha 6640bd32",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "M-02",
+      "desc": "earlier manuscripts and v0.6 unchanged",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "R-01",
+      "desc": "repo sync record exists 10,525 bytes sha 7ddfc0af",
+      "ok": true,
+      "detail": "(10525, '7ddfc0af4002')"
+    },
+    {
+      "id": "R-02",
+      "desc": "record carries target repo, main and followup commits, file counts and archive verdict",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "R-03",
+      "desc": "record carries redaction, gates and next-step facts",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "P-01",
+      "desc": "plan previous head, totals and composition",
+      "ok": true,
+      "detail": "(194, 261, 455)"
+    },
+    {
+      "id": "P-02",
+      "desc": "sync result main commit, three followups and final head",
+      "ok": true,
+      "detail": "('13699f7ac6fcd680757dec42d37b68b97945ae11', 265)"
+    },
+    {
+      "id": "P-03",
+      "desc": "anonymous read-back PASS 65 checks and archive identity",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "P-04",
+      "desc": "plan entries include verify script and updated quality report matching sync result",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A-01",
+      "desc": "论证链自检 carries U19 note, kept U18 and exact hash",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A-02",
+      "desc": "AI使用记录 carries U19 note and exact hash",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A-03",
+      "desc": "quality gate report is a live PASS report and repo snapshot hash 88207f43 is recorded",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "E-01",
+      "desc": "lane progress has U19 entry starting with manual re-read marker and record hash",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "E-02",
+      "desc": "task pool has U19 sub-bullet under R-07 with hashes",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "E-03",
+      "desc": "U19 sub-bullet follows U18 sub-bullet and R-07 stays open",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "E-04",
+      "desc": "R-01 stays first open item and references T-0163 block",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "G-01",
+      "desc": "U19 gate logs exist for four documents and two quality scripts",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "G-02",
+      "desc": "gate_text FAIL 0 on four documents, three WARN 0 and AI record WARN 1 (T6 redaction wording)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "G-03",
+      "desc": "writing_check pass on four documents",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "G-04",
+      "desc": "writing-gate no blocking on four documents and verdicts recorded",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "G-05",
+      "desc": "paper_quality_gate PASS 100/100 and correspondence email PASS",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "U-01",
+      "desc": "v1.3 deliverables STROBE, supplementary and Gate A proof unchanged",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "U-02",
+      "desc": "record writing_check, gate_text and writing-gate logs are PASS with AI rate 56.7",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "status": "PASS"
+}

@@ -1,0 +1,200 @@
+{
+  "generated": "2026-12-31 05:28:56",
+  "package_dir": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-韩国工作事故统计测量审计\\投稿包_JAS_v1.3",
+  "manifest": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-韩国工作事故统计测量审计\\投稿包_JAS_v1.3\\UPLOAD_MANIFEST.json",
+  "manifest_sha256": "de5a00d48099d83dddfd5dff09ce6a790f1dac87da6bf7666ba8ee159183fc3d",
+  "manifest_bytes": 4290,
+  "sources": {
+    "Manuscript_en_v1_3_JAS.md": {
+      "bytes": 54934,
+      "sha256": "6640bd3210ce6e3b12eec51114144cc0bbfae488edaa38e2ecced0748eded55c"
+    },
+    "STROBE_checklist_en_v1_3_JAS.md": {
+      "bytes": 15530,
+      "sha256": "89669989aab31d5552a74664aee46675d6f4ace39b59aeadce7f9bc6a6d436cc"
+    },
+    "Supplementary_Tables_S1_S6_Korea_JAS_v1_3.md": {
+      "bytes": 27989,
+      "sha256": "ffc33f37ea135e9c75e1fed7fb6f87161f0dd3346925322a5a715ff1677ab95b"
+    },
+    "Title_Page_JAS_v1.3_2026-12-31.docx": {
+      "bytes": 37983,
+      "sha256": "605ba74872aaf7bbed2ef53362996b8cff3f6865bc941e62823df3d1872fcc48"
+    },
+    "Cover_Letter_JAS_v1.3_2026-12-31.docx": {
+      "bytes": 40017,
+      "sha256": "3db722381698cf1c306d09d1e74284351fd265be1382d6362d5f03b09afc4b51"
+    },
+    "GateA_proof_Manuscript_en_v1_3_JAS.docx": {
+      "bytes": 1693289,
+      "sha256": "f297849301aabbe73d2febb0910d94e34906e48a69ec470719dbf52c11183037"
+    },
+    "figures": {
+      "Figure1_Korea_annual_series_breaks.tif": {
+        "bytes": 1183368,
+        "sha256": "06c5b3ad57816e203f67efbab0f0967ba76f7377ea5901bed169d8a8dd8f2c1a"
+      },
+      "Figure2_Korea_rate_decline_denominator_closure.tif": {
+        "bytes": 1138268,
+        "sha256": "cf4a7e56b8d26500bd292dce1a46609d0a573b85908cd3de45669c6e90f49d62"
+      },
+      "Figure3_Korea_external_products_rule_steps.tif": {
+        "bytes": 1198510,
+        "sha256": "a38449ae347bb0d7e0cc717eba173f929e67c35f389c5dcaa1c21c85f4cc2ca2"
+      },
+      "Figure1_Korea_annual_series_breaks.png": {
+        "bytes": 777537,
+        "sha256": "73fd0312b3fdac6fe7bc13c9ad1622bf8f2943f589a620ac24de9f8fe7e9e4b5"
+      },
+      "Figure2_Korea_rate_decline_denominator_closure.png": {
+        "bytes": 534343,
+        "sha256": "4919b7a15b195d6160a123b12ee4502afad6a429effc680c8d66a5d7da97a35a"
+      },
+      "Figure3_Korea_external_products_rule_steps.png": {
+        "bytes": 587596,
+        "sha256": "e07815a8dec0b511982c98eb39c3dbd12078daa14ff6396198402dcb652a4e4d"
+      }
+    }
+  },
+  "docs": {
+    "manuscript": {
+      "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-韩国工作事故统计测量审计\\投稿包_JAS_v1.3\\Manuscript_en_v1_3_JAS.docx",
+      "bytes": 1693288,
+      "sha256": "d2a7ac3156845ca71d38ee9b363cdb1bb24a97ea9f66e61b2b5229502b720880",
+      "pages": 31,
+      "words": 7864,
+      "counts": {
+        "tables": 4,
+        "figures": 3,
+        "headings": [
+          "Abstract",
+          "1. Introduction",
+          "2. Methods",
+          "3. Results",
+          "4. Discussion",
+          "5. Conclusions",
+          "Declarations",
+          "References",
+          "Tables",
+          "Figure legends"
+        ],
+        "table_font_pt": {
+          "Table 1": 9.0,
+          "Table 2": 9.0,
+          "Table 3": 9.0,
+          "Table 4": 9.0
+        }
+      },
+      "pdf_pages": 31,
+      "text_equals_gateA_proof": true
+    },
+    "supplementary_tables": {
+      "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-韩国工作事故统计测量审计\\投稿包_JAS_v1.3\\Supplementary_Tables_S1_S6_Korea_JAS_v1_3.docx",
+      "bytes": 61635,
+      "sha256": "4eb24c7e6fc25850fc38f8830b7e84eef393ed106c9f9f3d48579baa0d356711",
+      "pages": 9,
+      "words": 3704,
+      "table_blocks": 18,
+      "blocks": 58
+    },
+    "strobe_checklist": {
+      "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-韩国工作事故统计测量审计\\投稿包_JAS_v1.3\\STROBE_checklist_en_v1_3_JAS.docx",
+      "bytes": 43881,
+      "sha256": "9c773bbc00357aab1c744545d6ef8bba86906138c539fb5a447ab0c8eccdd93c",
+      "pages": 3,
+      "words": 2056,
+      "table_blocks": 1,
+      "blocks": 5
+    },
+    "title_page": {
+      "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-韩国工作事故统计测量审计\\投稿包_JAS_v1.3\\Title_Page_JAS_v1.3_2026-12-31.docx",
+      "bytes": 37983,
+      "sha256": "605ba74872aaf7bbed2ef53362996b8cff3f6865bc941e62823df3d1872fcc48"
+    },
+    "cover_letter": {
+      "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-韩国工作事故统计测量审计\\投稿包_JAS_v1.3\\Cover_Letter_JAS_v1.3_2026-12-31.docx",
+      "bytes": 40017,
+      "sha256": "3db722381698cf1c306d09d1e74284351fd265be1382d6362d5f03b09afc4b51"
+    }
+  },
+  "pdfs": {
+    "manuscript": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round027_korea\\stage3\\retreat_r07\\pkg_JAS_v1_3_pdf\\Manuscript_en_v1_3_JAS.pdf",
+    "supplementary_tables": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round027_korea\\stage3\\retreat_r07\\pkg_JAS_v1_3_pdf\\Supplementary_Tables_S1_S6_Korea_JAS_v1_3.pdf",
+    "strobe_checklist": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round027_korea\\stage3\\retreat_r07\\pkg_JAS_v1_3_pdf\\STROBE_checklist_en_v1_3_JAS.pdf"
+  },
+  "upload_items": [
+    {
+      "order": 1,
+      "item": "Cover Letter",
+      "file": "Cover_Letter_JAS_v1.3_2026-12-31.docx",
+      "type": "DOCX",
+      "anonymized": false,
+      "sha256": "3db722381698cf1c306d09d1e74284351fd265be1382d6362d5f03b09afc4b51",
+      "bytes": 40017
+    },
+    {
+      "order": 2,
+      "item": "Title Page",
+      "file": "Title_Page_JAS_v1.3_2026-12-31.docx",
+      "type": "DOCX",
+      "anonymized": false,
+      "sha256": "605ba74872aaf7bbed2ef53362996b8cff3f6865bc941e62823df3d1872fcc48",
+      "bytes": 37983
+    },
+    {
+      "order": 3,
+      "item": "Manuscript (anonymized, 31 pages with continuous line numbers)",
+      "file": "Manuscript_en_v1_3_JAS.docx",
+      "type": "DOCX",
+      "anonymized": true,
+      "sha256": "d2a7ac3156845ca71d38ee9b363cdb1bb24a97ea9f66e61b2b5229502b720880",
+      "bytes": 1693288
+    },
+    {
+      "order": 4,
+      "item": "Supplementary Tables S1-S6",
+      "file": "Supplementary_Tables_S1_S6_Korea_JAS_v1_3.docx",
+      "type": "DOCX",
+      "anonymized": true,
+      "sha256": "4eb24c7e6fc25850fc38f8830b7e84eef393ed106c9f9f3d48579baa0d356711",
+      "bytes": 61635
+    },
+    {
+      "order": 5,
+      "item": "STROBE checklist (34 sub-items, 33 reported, 1 not applicable)",
+      "file": "STROBE_checklist_en_v1_3_JAS.docx",
+      "type": "DOCX",
+      "anonymized": true,
+      "sha256": "9c773bbc00357aab1c744545d6ef8bba86906138c539fb5a447ab0c8eccdd93c",
+      "bytes": 43881
+    },
+    {
+      "order": 6,
+      "item": "Figure 1",
+      "file": "Figures/Figure1.tif",
+      "type": "TIFF 600 dpi RGB",
+      "anonymized": true,
+      "sha256": "06c5b3ad57816e203f67efbab0f0967ba76f7377ea5901bed169d8a8dd8f2c1a",
+      "bytes": 1183368
+    },
+    {
+      "order": 7,
+      "item": "Figure 2",
+      "file": "Figures/Figure2.tif",
+      "type": "TIFF 600 dpi RGB",
+      "anonymized": true,
+      "sha256": "cf4a7e56b8d26500bd292dce1a46609d0a573b85908cd3de45669c6e90f49d62",
+      "bytes": 1138268
+    },
+    {
+      "order": 8,
+      "item": "Figure 3",
+      "file": "Figures/Figure3.tif",
+      "type": "TIFF 600 dpi RGB",
+      "anonymized": true,
+      "sha256": "a38449ae347bb0d7e0cc717eba173f929e67c35f389c5dcaa1c21c85f4cc2ca2",
+      "bytes": 1198510
+    }
+  ],
+  "source_hashes_unchanged": true
+}

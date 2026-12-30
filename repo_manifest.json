@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-31T05:12:07",
+ "generated_at": "2026-12-31T05:44:33",
  "repo": "korea-enara-work-accident-statistics-measurement-audit",
- "file_count": 455,
+ "file_count": 480,
  "files": {
   "README.md": {
-   "bytes": 9997,
-   "sha256": "aaf1b0c1f3656505da00c21d8975f17c8ef258721c54b0caac4c8f3a595ac52e"
+   "bytes": 10445,
+   "sha256": "c08568425b4253b95ce6ef2bf49be8d8f7a70a2db065d67c01349a78af19608f"
   },
   "_stage_manifest.json": {
    "bytes": 31490,
@@ -328,8 +328,8 @@
    "sha256": "37a5c16030d6dfa13a0de3b470481d8b0b396a02b57f3fbc15a77b429ecb78e7"
   },
   "docs/AI使用记录.md": {
-   "bytes": 41650,
-   "sha256": "5726f25d4e9303181e7bddb0c5a4a8a5cb9246ef0bc8a0bbead35bab0332b44d"
+   "bytes": 44494,
+   "sha256": "fbbd6a701f1ca1d82abf2153e910f82581a962dcba9db06ce016c15c0f31b036"
   },
   "docs/Numbers_traceability_stage3_v01_Korea.md": {
    "bytes": 2226,
@@ -406,6 +406,10 @@
   "docs/Table_S1_full_series_1998_2025.md": {
    "bytes": 3074,
    "sha256": "019ed5494a5093107c90bd344ef87a3662fcf03c96e343266b9df369b946088d"
+  },
+  "docs/TitlePage与CoverLetter制作核验记录_JAS_v1.3_2026-12-31.md": {
+   "bytes": 11750,
+   "sha256": "84a4d08ceb2613febb6756dec2b6da4204af2b45b3b7d350c7a8d7dde6cb6e54"
   },
   "docs/upgrade_U10_fix_hac_JAS.md": {
    "bytes": 7291,
@@ -503,6 +507,14 @@
    "bytes": 11307,
    "sha256": "9db4ba44e0af76cfe2ccbbbb09192fc64496c1e117c31ddd28fdf36bdc431211"
   },
+  "docs/投稿前检查记录_JAS_v1.3_2026-12-31.md": {
+   "bytes": 27454,
+   "sha256": "6f687138d54481a375fc06aeaa87721279aa857e62bf98c90aa647c11f304c91"
+  },
+  "docs/投稿包_JAS_v1.3组装与核验记录_2026-12-31.md": {
+   "bytes": 10576,
+   "sha256": "ec42475ef8fefbcaaf00391fe423d80db1ac7a3d5c4bc94c7d86289c704ecb58"
+  },
   "docs/数字对账_en_v1.1_JAS_2026-12-31.md": {
    "bytes": 5068,
    "sha256": "625d6d12ece230418adc45ac1bb63532fabdc1f054c83e4b5c2cd8b81110c902"
@@ -528,8 +540,8 @@
    "sha256": "08c45b5a0f4c9c6f4a17d446035b4462c38cd30041aa1930b579bca2996a8135"
   },
   "docs/论证链自检.md": {
-   "bytes": 90089,
-   "sha256": "07d580adb0e8cf1e3eed5ad740ec1fd3845c92fff188bc1f1e3e9f1d9f39756e"
+   "bytes": 97367,
+   "sha256": "3e943a5c9b645ecb44e6be9a9ce41e690bce55e5a33ab4efc3350868dcd676e2"
   },
   "docs/门A_逐页目检记录_en_v1.1_JAS_2026-12-31.md": {
    "bytes": 6157,
@@ -629,7 +641,7 @@
   },
   "gates/Quality_gate_report.md": {
    "bytes": 308,
-   "sha256": "88207f432fc25cdc307370118da3b2dde3cb090fb285133856f0c6b41e4a6341"
+   "sha256": "009fdd522d0b00d636e0e339b7189a520dac58b34663b8980588aac19e861adf"
   },
   "gates/build_en_v1_1_JAS_meta.json": {
    "bytes": 12285,
@@ -646,6 +658,10 @@
   "gates/build_oem_v05_proof_kr_meta.json": {
    "bytes": 4783,
    "sha256": "ae06fa0989d41768f904a81678bbbc761cf7717d5690238c374847d6124c4317"
+  },
+  "gates/build_submission_package_JAS_v1_3_meta.json": {
+   "bytes": 7921,
+   "sha256": "6d145fb464993ca8a80ce9a1a7ce344fc3fc97208a15abbb0ff59c2d655e327d"
   },
   "gates/build_u12_strobe_supp_v1_1_result.json": {
    "bytes": 15797,
@@ -787,6 +803,10 @@
    "bytes": 4919,
    "sha256": "cfae312e8ecd0cc5dd61b81955385f1cda4543befc3405375e58f2b38e6ebaa2"
   },
+  "gates/titlepage_coverletter_JAS_v1.3_meta.json": {
+   "bytes": 11872,
+   "sha256": "11cbeb4deda57b2b598a27c02a3b4a640f15574c10c4e3eef319a15cc738f232"
+  },
   "gates/upgrade_U1_framework_JAS.json": {
    "bytes": 10811,
    "sha256": "c472845a4ea954ac6f199da15a1a1a8720c9481aa6086b915e0fe023f12e091d"
@@ -854,6 +874,18 @@
   "gates/verify_r07_step3_u18_20261231_result.json": {
    "bytes": 4935,
    "sha256": "824479a50be5108d6fd208581d84b2cb68936d5435e47e38fa1784d99ad0e433"
+  },
+  "gates/verify_r07_step3_u19_20261231_result.json": {
+   "bytes": 5429,
+   "sha256": "25fc29ad1cf2d58be3d03c7c52bd18b5867d6a78a740de9e6f148461d4349bc9"
+  },
+  "gates/verify_r07_step3_u20_20261231_result.json": {
+   "bytes": 6405,
+   "sha256": "0eaeff75137271c309947206abe64abb5ff35b893ae82bd86572d216c0a19901"
+  },
+  "gates/verify_r07_step3_u21_20261231_result.json": {
+   "bytes": 5547,
+   "sha256": "09f36b28104ecf7e69a05dc48cce332d1ee32be989d9b7c6f82a911283b51924"
   },
   "gates/verify_r07_step3_u2_20261231_result.json": {
    "bytes": 11766,
@@ -1239,6 +1271,18 @@
    "bytes": 4924,
    "sha256": "20b2363ecdefd9a725e2fdb91c93c233f13e41a4d0b40f1ab3f3df0deae74505"
   },
+  "scripts/stage3/retreat_r07/_patch_record_u19.py": {
+   "bytes": 2701,
+   "sha256": "faf00526f94a85525a2c1432926cf0d4ae0ee5a00d92c4f4df2723e63e2bf31b"
+  },
+  "scripts/stage3/retreat_r07/_patch_record_u19b.py": {
+   "bytes": 3457,
+   "sha256": "9a3e04ee6162fe03e8559ab2934e58a45420a1563858ffd047e088727963d7ea"
+  },
+  "scripts/stage3/retreat_r07/_patch_u22_count.py": {
+   "bytes": 565,
+   "sha256": "89c412833b2516efbf41d18d41eb7a28da2f5e7ecc83c77153cfeff06689c843"
+  },
   "scripts/stage3/retreat_r07/_pg20tail.py": {
    "bytes": 211,
    "sha256": "03e0b301b6d1b475837e69811399279babb5b9c10c1276c0bac1ea38721e1815"
@@ -1254,6 +1298,10 @@
   "scripts/stage3/retreat_r07/_pool_probe.py": {
    "bytes": 721,
    "sha256": "a8349bfa1a535eac66cf2615b12a606477417a32c46c7f22c33c80942a5d52c4"
+  },
+  "scripts/stage3/retreat_r07/_probe_u22.py": {
+   "bytes": 1496,
+   "sha256": "c0f649b151d2e326e0dccfa214702c6a644034b25af7552229913a0bc43a8c70"
   },
   "scripts/stage3/retreat_r07/_r07_gb12_stats.py": {
    "bytes": 648,
@@ -1370,6 +1418,14 @@
   "scripts/stage3/retreat_r07/build_gate_a_proof_korea_v1_JAS.py": {
    "bytes": 22088,
    "sha256": "5f9f80928b62db9f586323403b378169e5cb534cfdb6d9a4f5209f3545b6db0f"
+  },
+  "scripts/stage3/retreat_r07/build_submission_package_JAS_v1_3.py": {
+   "bytes": 20430,
+   "sha256": "31bc6adb72630d036600a082f4e378369eabb1ce11023990317ecc149b32ce04"
+  },
+  "scripts/stage3/retreat_r07/build_titlepage_coverletter_JAS_v1_3.py": {
+   "bytes": 20673,
+   "sha256": "1770a0b4770bce6ab135ec4cf885716d355882909575cfded8b00f0023e58966"
   },
   "scripts/stage3/retreat_r07/build_u12_strobe_supp_v1_1_JAS.py": {
    "bytes": 58568,
@@ -1499,6 +1555,26 @@
    "bytes": 1343,
    "sha256": "b847fce419f0abc7024bcec90541050b20f8195688a83db7ef895df5b0712099"
   },
+  "scripts/stage3/retreat_r07/render_pkg_pages_JAS_v1_3.py": {
+   "bytes": 1525,
+   "sha256": "a693bd57384caa4faace12d466472b7796335f5a615871f2e97b18cef4b8f558"
+  },
+  "scripts/stage3/retreat_r07/render_titlecover_JAS_v1_3.py": {
+   "bytes": 1340,
+   "sha256": "b0edb98f0ab7af7818a5bbbc62cda5703e4b66ca79d6de2d9ab4418a28fe79d3"
+  },
+  "scripts/stage3/retreat_r07/run_U20_gates.py": {
+   "bytes": 2728,
+   "sha256": "12123ee10b2e5f4dfb15ed0856434332fcd2f42ed8b393d60df01fbd0956a75d"
+  },
+  "scripts/stage3/retreat_r07/run_U20_gates_extra.py": {
+   "bytes": 2522,
+   "sha256": "cb3a0bf26723419d2853b083a62a01d8986a73c5a9c85cba5f92804c1bc84cc1"
+  },
+  "scripts/stage3/retreat_r07/run_U21_gates.py": {
+   "bytes": 3560,
+   "sha256": "31f92806a020835b537748759497f8b079b4b56171d2e5f70a8e25d2d5b07e46"
+  },
   "scripts/stage3/retreat_r07/run_gateB_kr_v1_1_JAS_all.py": {
    "bytes": 2571,
    "sha256": "de1bbdc6be2bdf012e5f7de9968a7dc325d6b5b30085026501d3492de03f5c64"
@@ -1550,6 +1626,10 @@
   "scripts/stage3/retreat_r07/run_u17_gates.py": {
    "bytes": 2425,
    "sha256": "ee9023360d6adff532d6424b3f1964e9a341b4c1510434a44032e1c049b9c2c6"
+  },
+  "scripts/stage3/retreat_r07/run_u19_gates.py": {
+   "bytes": 2587,
+   "sha256": "0aea388f79d4b42aad914bf4fe6576b1dc74d3145149cec451b576ab6190f160"
   },
   "scripts/stage3/retreat_r07/section_words.py": {
    "bytes": 657,
@@ -1727,9 +1807,25 @@
    "bytes": 9596,
    "sha256": "71b27987037cd2395787fe416c57c289b67b420802ea009b16ee5cd638cfdca7"
   },
+  "scripts/stage3/retreat_r07/verify_r07_step3_u19_20261231.py": {
+   "bytes": 11473,
+   "sha256": "0421708e7a5367d13e3fe87890885b31c1370883f2b3f6cf363fabc4a1cad0de"
+  },
   "scripts/stage3/retreat_r07/verify_r07_step3_u1_20261231.py": {
    "bytes": 9930,
    "sha256": "078fdfffa183f0f9a486484c620037e19471917949fb7e3abd112d9b9d4f2a73"
+  },
+  "scripts/stage3/retreat_r07/verify_r07_step3_u20_20261231.py": {
+   "bytes": 14304,
+   "sha256": "67e1198050e571c0125674c494f625122ccce2d9fb88c95f45492921a1b841c1"
+  },
+  "scripts/stage3/retreat_r07/verify_r07_step3_u21_20261231.py": {
+   "bytes": 12530,
+   "sha256": "0717c781711da541977fae77e75b547ee35236e44752f653ad7b5e82cc00aeae"
+  },
+  "scripts/stage3/retreat_r07/verify_r07_step3_u22_20261231.py": {
+   "bytes": 23383,
+   "sha256": "69beca39f1e65ab67901c7a9ad80d041cf83ef2feff315916d10d051c93a3529"
   },
   "scripts/stage3/retreat_r07/verify_r07_step3_u2_20261231.py": {
    "bytes": 11321,
@@ -1774,6 +1870,10 @@
   "scripts/stage3/retreat_r07/verify_repo_r07_jas_v1_3.py": {
    "bytes": 12251,
    "sha256": "12d4df37bffe1e990bf8d1e85bcf0339759f6ba068005376b9c01c2049e41a20"
+  },
+  "scripts/stage3/retreat_r07/verify_submission_package_JAS_v1_3.py": {
+   "bytes": 14721,
+   "sha256": "a6dfecaa986b50af1f09268f31b6b8aa449933e169b338450979b29de5f18863"
   },
   "scripts/stage3/retreat_r07/write_r07_u9_report.py": {
    "bytes": 14741,

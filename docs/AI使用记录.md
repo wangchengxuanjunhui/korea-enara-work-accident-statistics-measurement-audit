@@ -77,3 +77,11 @@
 - 2026-12-31 U18：由 DeepSeek Harness 重读新版手册并运行 gate_text、writing-gate、writing_check 与 paper_quality_gate 四项检查，起草 门C_机械检查记录_en_v1.3_JAS_2026-12-31.md 与校验脚本 check_gateC_en_v1_3_JAS.py。12 件全部 gate_text FAIL 0 与 WARN 0，writing-gate 12 件无阻断项（9 件 PASS 与 3 件 PASS_WITH_WARN），writing_check 11 件 Markdown 通过，paper_quality_gate PASS 100/100。核对确认主稿 SHA-256 6640bd32… 未变，结构计数与三套关联校验一致，未对稿件、数据或结论作改动。作者手工核验与门 B 最终确认待阶段 6 完成。
 
 - 2026-12-31 U19 公开仓库同步：由 DeepSeek Harness 重读新版手册，起草 repo_redact_r07.py、prepare_repo_sync_r07_jas_v1_3.py、sync_repo_r07_jas_v1_3.py 与 verify_repo_r07_jas_v1_3.py，将 JAS v1.3 的数据、门禁结果、文档与隐私洁净脚本同步至公开仓库并做匿名 codeload 回读一致核验，作者标识仅以占位符出现在脱敏副本中，原始记录保留本机，作者手工通读仍留待阶段 6 完成。
+
+- 2026-12-31 U20 阶段 6 投稿材料第一步：由 DeepSeek Harness 重读新版手册并起草 Title_Page_JAS_v1.3_2026-12-31.md、Cover_Letter_JAS_v1.3_2026-12-31.md 与 build_titlepage_coverletter_JAS_v1_3.py，按 Manuscript_en_v1_3_JAS.md 的题名、摘要 182 词、6 关键词、分节词数 553 与 1,685 与 2,074 与 1,065 与 185、20 条文献与 3 条 JAS 本刊自引、4 表 3 图与声明区写入，未新增任何结果数字，Cover Letter 数字 token 全部可回溯 v1.3 稿或投稿自身计数。102 项断言 0 失败，writing_check 与 gate_text 与 writing-gate 全过，paper_quality_gate PASS 100/100，通讯邮箱门槛 PASS，110 dpi 5 页逐页读图版式 PASS。作者手工核验与门 B 最终确认与投稿系统实际填报仍待阶段 6 完成。
+
+- 2026-12-31 U21 投稿包组装与核验：由 DeepSeek Harness 重读新版手册并起草 build_submission_package_JAS_v1_3.py、verify_submission_package_JAS_v1_3.py 与 render_pkg_pages_JAS_v1_3.py，从冻结 v1.3 主稿、STROBE v1.3、补充表 S1 至 S6 v1.3 与门 A v1.3 校样同源构建器组装 投稿包_JAS_v1.3 共 12 文件（8 项上传件加 3 件 PNG 备份与 UPLOAD_MANIFEST.json），未新增或改动任何数字、结论与稿件文字，主稿 DOCX 文本与门 A 校样逐字一致，三件匿名文档身份词 0 命中，183 项断言 0 失败，110 dpi 逐页读图版式 PASS。作者手工核验与门 B 最终确认与投稿系统实际填报仍待阶段 6 完成。
+
+- 2026-12-31 U22 阶段 6 投稿就绪检查与填报信息表：由 DeepSeek Harness 重读新版手册并起草阶段 6 投稿就绪检查记录、投稿系统填报信息表_JAS_v1.3_2026-12-31.md、r07_lock_ledger_scan_final_20261231.py 与 verify_r07_step3_u22_20261231.py，按 Manuscript_en_v1_3_JAS.md 与投稿包_JAS_v1.3 与退稿返修意见库第四节 10 项与 2026-12-30 用户令（四）与（五）写入 Aims & Scope 对应表与作者指南 15 项与退稿风险 11 项与摘要 182 词与 8 项上传清单，未新增或改动任何结果数字，锁与台账快照为只读重算，上游四脚本与通讯邮箱与质量门禁全部重跑 0 失败。作者手工核验与系统实际填报仍待投稿完成，AI 仅作记录整理与校验，不改变稿件与结论。
+
+- 2026-12-31 U23 阶段 6 公开仓库同步与匿名回读：由 DeepSeek Harness 编写阶段 6 同步暂存与上传与匿名回读脚本，生成 3 件阶段 6 记录脱敏副本并刷新论证链自检与 AI使用记录脱敏副本，新增 gates 5 件与 scripts 17 件（含 4 件隐私洁净副本），更新 README.md 并上传 29 件变更与刷新 repo_manifest.json，以匿名 codeload 归档逐件回读核对；全部内容为已有冻结记录的整理与校验，未改稿件、未改原始数据、未改任何数字与结论。

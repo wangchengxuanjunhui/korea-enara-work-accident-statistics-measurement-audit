@@ -1,0 +1,225 @@
+{
+  "unit": "R-07 step 3 U20 JAS v1.3 Title Page and Cover Letter verification (2026-12-31)",
+  "generated_at": "2026-12-31",
+  "artifacts": {
+    "manuscript": {
+      "file": "Manuscript_en_v1_3_JAS.md",
+      "bytes": 54934,
+      "sha256": "6640bd3210ce6e3b12eec51114144cc0bbfae488edaa38e2ecced0748eded55c"
+    },
+    "title_page_md": {
+      "file": "Title_Page_JAS_v1.3_2026-12-31.md",
+      "bytes": 3519,
+      "sha256": "ea54de53c89d6a612c3c4aa7c788409f935d8a3a9a5ceeb01f7c569b3893e46e"
+    },
+    "title_page_docx": {
+      "file": "Title_Page_JAS_v1.3_2026-12-31.docx",
+      "bytes": 37983,
+      "sha256": "605ba74872aaf7bbed2ef53362996b8cff3f6865bc941e62823df3d1872fcc48"
+    },
+    "cover_letter_md": {
+      "file": "Cover_Letter_JAS_v1.3_2026-12-31.md",
+      "bytes": 8654,
+      "sha256": "1889d535e74e1e6edd599fddf2b45cf126dd193555c9220a80df31d3f53335ad"
+    },
+    "cover_letter_docx": {
+      "file": "Cover_Letter_JAS_v1.3_2026-12-31.docx",
+      "bytes": 40017,
+      "sha256": "3db722381698cf1c306d09d1e74284351fd265be1382d6362d5f03b09afc4b51"
+    },
+    "record": {
+      "file": "TitlePage与CoverLetter制作核验记录_JAS_v1.3_2026-12-31.md",
+      "bytes": 11509,
+      "sha256": "6b877840f6dc25107c39a8f1be27ffcada7cd400a6e4892839bda47086846c70"
+    },
+    "argument_chain": {
+      "file": "论证链自检.md",
+      "bytes": 91948,
+      "sha256": "09953bc7dbeb30d02ff45a402bd8c56db06273bf5608a8e6356f2ff9e0caec7e"
+    },
+    "ai_record": {
+      "file": "AI使用记录.md",
+      "bytes": 42231,
+      "sha256": "9adc224a17c71f5ff3fce6c3c3a8c598abcbb0f1a9d9405de721182e1df329e0"
+    },
+    "quality_gate_report": {
+      "file": "Quality_gate_report.md",
+      "bytes": 308,
+      "sha256": "6906a977499ab396edfd303a2313586550c2dd50ed840a99eed251b82babbce9"
+    },
+    "lane_progress": {
+      "file": "退稿处理车道进度.md",
+      "bytes": 523647,
+      "sha256": "139d868cf152e04b91d722e67c80c6768af4fbb992d79bdf882a2a9228287a9a"
+    },
+    "task_pool": {
+      "file": "退稿处理任务池.md",
+      "bytes": 294714,
+      "sha256": "1e746d53df42316b0246df2444d8248006143e3696c50e1e0037737d12ea8de1"
+    }
+  },
+  "assertions": {
+    "total": 26,
+    "passed": 26,
+    "failed": 0
+  },
+  "checks": [
+    {
+      "id": "M-01",
+      "desc": "v1.3 manuscript unchanged 319 lines 54,934 bytes sha 6640bd32",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "M-02",
+      "desc": "earlier manuscripts and v0.6 unchanged",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "T-01",
+      "desc": "Title Page md 42 lines 3,519 bytes sha ea54de53",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "T-02",
+      "desc": "Title Page docx 37,983 bytes sha 605ba748",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "C-01",
+      "desc": "Cover Letter md 40 lines 8,654 bytes sha 1889d535",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "C-02",
+      "desc": "Cover Letter docx 40,017 bytes sha 3db72238",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "P-01",
+      "desc": "check PDFs exist with expected hashes and 2 and 3 pages",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "T-03",
+      "desc": "Title Page carries single author, ORCID, email, counts, declarations and no old identity",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "C-03",
+      "desc": "Cover Letter carries scope quotes, operators, prior disclosure, self-cites and counts",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "META-01",
+      "desc": "meta records 102 assertions 0 failed and matching hashes",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "R-01",
+      "desc": "U20 record exists 11,509 bytes sha 6b877840 with key facts",
+      "ok": true,
+      "detail": "(11509, '6b877840f6dc')"
+    },
+    {
+      "id": "R-02",
+      "desc": "record carries product hashes, gate results, word counts and next step",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A-01",
+      "desc": "论证链自检 carries U20 note, kept U19 and U18 and exact hash",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A-02",
+      "desc": "AI使用记录 carries U20 note, kept U19, and exact hash",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "E-01",
+      "desc": "lane progress has U20 entry starting with manual re-read marker and record hashes",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "E-02",
+      "desc": "task pool has U20 sub-bullet under R-07 with hashes",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "E-03",
+      "desc": "U20 sub-bullet follows U19 sub-bullet and R-07 stays open",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "E-04",
+      "desc": "R-01 stays first open item and references T-0163 block",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "G-01",
+      "desc": "U20 gate logs exist for four upload documents and three records",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "G-02",
+      "desc": "gate_text FAIL 0 and WARN 0 on four upload documents and record",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "G-03",
+      "desc": "writing_check pass on two upload Markdown files and three records",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "G-04",
+      "desc": "writing-gate PASS on four upload documents and record, argument chain PASS_WITH_WARN, AI record PASS",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "G-05",
+      "desc": "paper_quality_gate PASS 100/100 and correspondence email PASS",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "G-06",
+      "desc": "writing-gate AI rates recorded as expected and defensive 0 on upload documents",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "U-01",
+      "desc": "v1.3 deliverables STROBE, supplementary and Gate A proof unchanged",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "U-02",
+      "desc": "quality gate report is a live PASS report",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "status": "PASS"
+}

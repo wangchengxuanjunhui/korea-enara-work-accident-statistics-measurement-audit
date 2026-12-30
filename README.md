@@ -14,11 +14,11 @@ the ILOSTAT labour force survey employment series.
 This repository was updated on 2026-12-31 for the Journal of Applied Statistics
 submission version v1.3 (single-anonymised main manuscript, title "Six
 measurement operators for auditing official statistics: application to South
-Korea's work accident series, 1998-2025"). It contains no manuscript copy and
-no author-identifying text. Working records that name the author in the local
-archive are deposited here as redacted copies, with author identifiers replaced
-by neutral placeholders. The earlier v0.5 archive remains available in git
-history. Total files: 455 (excluding repo_manifest.json).
+Korea's work accident series, 1998-2025") and its stage-6 submission-readiness
+records. It contains no manuscript copy and no author-identifying text. Working
+records that name the author in the local archive are deposited here as
+redacted copies, with author identifiers replaced by neutral placeholders. The
+earlier v0.5 archive remains available in git history. Total files: 480 (excluding repo_manifest.json).
 
 ## What the study does
 
@@ -90,18 +90,20 @@ history. Total files: 455 (excluding repo_manifest.json).
   their fetch manifest, retrieved 31 December 2026.
 - `figures/`: three 600 dpi figures in PNG and TIFF, source CSVs, captions,
   the figure source manifest and the figure verification result.
-- `docs/`: 63 records: STROBE checklists for the OEM series (v1 to v5)
+- `docs/`: 66 records: STROBE checklists for the OEM series (v1 to v5)
   and the JAS series (v1 to v1.3), supplementary tables S1 to S6 (OEM and JAS
   v1 to v1.3), number reconciliation reports (OEM and JAS v1 to v1.3), Gate A
   page-inspection records, Gate B adversarial review records and Gate C check
   record, upgrade notes U1 to U17, revision records, the JAS target-journal
-  recommendation and innovation assessment, the argument-chain self-check and
-  the AI-use record.
-- `gates/`: 67 gate outputs: number reconciliation and doc gate records,
+  recommendation and innovation assessment, stage-6 submission-readiness
+  records (title page and cover letter verification, submission package
+  assembly verification, pre-submission readiness check), the argument-chain
+  self-check and the AI-use record.
+- `gates/`: 72 gate outputs: number reconciliation and doc gate records,
   Gate A page-inspection inventory and proof metadata, Gate B metadata, JAS
-  check and reconcile results, Gate C summary, selection snapshot and the
-  quality gate report.
-- `scripts/`: 232 extraction, verification, figure, reconciliation,
+  check and reconcile results, Gate C summary, selection snapshot, stage-6
+  verification results and metadata, and the quality gate report.
+- `scripts/`: 249 extraction, verification, figure, reconciliation,
   operator, uncertainty and gate scripts for stages 1-3, including the JAS
   round in `scripts/stage3/retreat_r07/`. Core verifiers that carried author
   tokens in negative assertions are deposited as privacy-clean copies whose
@@ -126,6 +128,8 @@ history. Total files: 455 (excluding repo_manifest.json).
   round used five independent vendors.
 - Gate C JAS v1.3: 12 files checked, 0 failures; quality gate report PASS
   100/100.
+- Stage-6 submission readiness: 8 upload items verified, 183 package checks
+  passed, redacted readiness record deposited.
 - Privacy scan: 0 author-identifying tokens across all repository files.
 
 ## Reproduction notes
@@ -149,9 +153,10 @@ python-docx is required for the full pipeline.
   replaced by placeholders; the frozen source data and result files are
   unchanged.
 - Local-only files not deposited here: manuscript files, title page, cover
-  letter, proof DOCX and PDF files, Gate B prompt and raw reply files,
-  lock-ledger scans, the internal rejection record and helper scripts that hold
-  redaction literals.
+  letter, proof DOCX and PDF files, submission package DOCX files, the internal
+  submission-system filing form, Gate B prompt and raw reply files, lock-ledger
+  scans, the internal rejection record and helper scripts that hold redaction
+  literals.
 - The indicator 1514 series is an administrative count based on workers'
   compensation approvals, not a true incidence measure; reporting, recognition
   and compensation rules shape the numerator and insurance coverage shapes the
