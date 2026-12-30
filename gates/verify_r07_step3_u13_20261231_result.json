@@ -1,0 +1,170 @@
+{
+ "unit": "R-07 step 3 U13 v1.2 numbers reconciliation independent verification (2026-12-31)",
+ "generated_at": "2026-12-31",
+ "artifacts": {
+  "manuscript": {
+   "file": "Manuscript_en_v1_2_JAS.md",
+   "bytes": 54620,
+   "sha256": "1daebc3226123a0328345063e50258715ffa76cf6f8f36acec59c4d00b7ab3b6"
+  },
+  "numbers_result": {
+   "file": "check_numbers_en_v1_2_JAS_result.json",
+   "status": "PASS",
+   "assertions": {
+    "total": 478,
+    "passed": 478,
+    "failed": 0
+   },
+   "bytes": 70636,
+   "sha256": "742dbf15919133225ab14d072ff65c3d14b299714f1376d7b55003b920ae56a7"
+  },
+  "numbers_report": {
+   "file": "数字对账_en_v1.2_JAS_2026-12-31.md",
+   "bytes": 6578,
+   "sha256": "d8c4cfe12b054a67cf2044429b2c789d15f8fbc9c8fe715eb27950565f41e881"
+  },
+  "u13_summary": {
+   "file": "upgrade_U13_numbers_v1_2_JAS.md",
+   "bytes": 3454,
+   "sha256": "a5b50f3eec0491d26bdad966a21b9ae2272a838d0d66eeba7b5fd5504d27b1b5"
+  },
+  "argument_chain": {
+   "bytes": 75307,
+   "sha256": "592136eead668446e6fe16b19353c8a98448161eab69cc6f3f81fa7d2403268c"
+  },
+  "ai_record": {
+   "bytes": 36567,
+   "sha256": "2edc4540538b0f25143ad07c9ecfaa6b3627ee8c9d986c6d4f1b630a9ce24da2"
+  },
+  "progress": {
+   "bytes": 497526,
+   "sha256": "f11a8e987761b006c71f363eb454b239eb0ff944ef6cb129ff1734c04b3f1ecf"
+  },
+  "task_pool": {
+   "bytes": 273531,
+   "sha256": "c7526c7ed74b9d860d1631ab6ea482bd6cfed2689ef3959fbf940cab0c3f02f1"
+  }
+ },
+ "assertions": {
+  "total": 19,
+  "passed": 19,
+  "failed": 0
+ },
+ "checks": [
+  {
+   "id": "N-01",
+   "desc": "numbers result PASS 478/478 failed 0",
+   "ok": true,
+   "detail": "{'total': 478, 'passed': 478, 'failed': 0}"
+  },
+  {
+   "id": "N-02",
+   "desc": "result manuscript entry 319 lines 54,620 bytes sha 1daebc32",
+   "ok": true,
+   "detail": "{'file': 'Manuscript_en_v1_2_JAS.md', 'bytes': 54620, 'lines': 319, 'sha256': '1daebc3226123a0328345063e50258715ffa76cf6f8f36acec59c4d00b7ab3b6'}"
+  },
+  {
+   "id": "N-03",
+   "desc": "manuscript on disk unchanged 54,620 bytes sha 1daebc32",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-04",
+   "desc": "v1.2 script exists and result has extra v1.2 assertions",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "D-01",
+   "desc": "numbers report exists 6,578 bytes sha d8c4cfe1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "D-02",
+   "desc": "U13 summary exists 3,454 bytes sha a5b50f3e",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "D-03",
+   "desc": "both docs carry 新版手册已读 and v1.2 numbers facts",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-01",
+   "desc": "论证链自检 U13 note appended with 新版手册已读 and no full-width semicolon",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-02",
+   "desc": "AI使用记录 U13 note appended",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "P-01",
+   "desc": "lane progress has U13 entry starting with 新版手册已读（2026-12-30）",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "P-02",
+   "desc": "task pool has U13 sub-bullet under R-07",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "P-03",
+   "desc": "U13 sub-bullet follows v1.2 sub-bullet and R-07 stays open",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "U-01",
+   "desc": "v1.1 manuscript unchanged 54,407 bytes sha aea4b9f6",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "U-02",
+   "desc": "v1 and v0.6 manuscripts unchanged",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "U-03",
+   "desc": "STROBE v1.1, Supplementary v1.1 and Gate A v1.1 unchanged",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "G-01",
+   "desc": "all U13 writing gate runs exit 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "G-02",
+   "desc": "gate_text reports FAIL 0 WARN 0 on numbers report",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "G-03",
+   "desc": "quality gates exit 0 (correspondence PASS, paper_quality_gate PASS)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "G-04",
+   "desc": "paper_quality_gate report PASS 100/100",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "status": "PASS"
+}

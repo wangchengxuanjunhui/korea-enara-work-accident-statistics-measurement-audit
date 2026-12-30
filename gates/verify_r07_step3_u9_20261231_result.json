@@ -1,0 +1,204 @@
+{
+ "unit": "R-07 step 3 U9 verification (numbers reconciliation and records)",
+ "generated_at": "2026-12-31",
+ "assertions": {
+  "total": 32,
+  "passed": 32,
+  "failed": 0
+ },
+ "checks": [
+  {
+   "id": "O-00",
+   "desc": "check script 74286 bytes a8da3274bce7...",
+   "ok": true,
+   "detail": "(74286, 'a8da3274bce7111a')"
+  },
+  {
+   "id": "O-01",
+   "desc": "result json 70278 bytes e669d27b7134...",
+   "ok": true,
+   "detail": "(70278, 'e669d27b71341ad3')"
+  },
+  {
+   "id": "O-02",
+   "desc": "report writer 14741 bytes 768ff16e7cc5...",
+   "ok": true,
+   "detail": "(14741, '768ff16e7cc5765b')"
+  },
+  {
+   "id": "O-03",
+   "desc": "reconciliation report 58209 bytes 2bf52e53c859...",
+   "ok": true,
+   "detail": "(58209, '2bf52e53c859850f')"
+  },
+  {
+   "id": "O-04",
+   "desc": "U9 summary 7164 bytes 90d41c1cfb3e...",
+   "ok": true,
+   "detail": "(7164, '90d41c1cfb3e1c61')"
+  },
+  {
+   "id": "O-05",
+   "desc": "argument chain 57559 bytes 444ea7b54637...",
+   "ok": true,
+   "detail": "(57559, '444ea7b54637a5a2')"
+  },
+  {
+   "id": "O-06",
+   "desc": "AI record 28697 bytes 378e8620a74e...",
+   "ok": true,
+   "detail": "(28697, '378e8620a74e0ece')"
+  },
+  {
+   "id": "F-00",
+   "desc": "Manuscript_en_v1_JAS.md unchanged 65108 bytes 87c6925be3c6...",
+   "ok": true,
+   "detail": "(65108, '87c6925be3c6f062')"
+  },
+  {
+   "id": "F-01",
+   "desc": "Manuscript_draft_v0.6.md unchanged 36528 bytes 97e8f5f1187a...",
+   "ok": true,
+   "detail": "(36528, '97e8f5f1187ae7c5')"
+  },
+  {
+   "id": "F-02",
+   "desc": "U1 json unchanged 10811 bytes c472845a4ea9...",
+   "ok": true,
+   "detail": "(10811, 'c472845a4ea954ac')"
+  },
+  {
+   "id": "F-03",
+   "desc": "U2 json unchanged 27000 bytes aad029d89673...",
+   "ok": true,
+   "detail": "(27000, 'aad029d8967320bd')"
+  },
+  {
+   "id": "F-04",
+   "desc": "U3 json unchanged 24421 bytes f474dd922840...",
+   "ok": true,
+   "detail": "(24421, 'f474dd922840b304')"
+  },
+  {
+   "id": "F-05",
+   "desc": "U4 json unchanged 53826 bytes 1a408bc3ed94...",
+   "ok": true,
+   "detail": "(53826, '1a408bc3ed9433c0')"
+  },
+  {
+   "id": "F-06",
+   "desc": "U5 json unchanged 32736 bytes 8036385c6409...",
+   "ok": true,
+   "detail": "(32736, '8036385c6409c735')"
+  },
+  {
+   "id": "F-07",
+   "desc": "U6 json unchanged 11287 bytes 7bc6f8f85ba6...",
+   "ok": true,
+   "detail": "(11287, '7bc6f8f85ba659ad')"
+  },
+  {
+   "id": "F-08",
+   "desc": "STROBE v1 unchanged 15524 bytes 447a64a219d4...",
+   "ok": true,
+   "detail": "(15524, '447a64a219d4a926')"
+  },
+  {
+   "id": "F-09",
+   "desc": "Supp S1-S6 unchanged 28000 bytes 6e6bc37d402a...",
+   "ok": true,
+   "detail": "(28000, '6e6bc37d402ab042')"
+  },
+  {
+   "id": "F-10",
+   "desc": "stage2 results unchanged 14426 bytes 1516cc86d57a...",
+   "ok": true,
+   "detail": "(14426, '1516cc86d57a6868')"
+  },
+  {
+   "id": "F-11",
+   "desc": "ILOSTAT manifest unchanged 2962 bytes 48fc443e7453...",
+   "ok": true,
+   "detail": "(2962, '48fc443e7453360c')"
+  },
+  {
+   "id": "R-01",
+   "desc": "result assertions 474/458/16 and status FAIL",
+   "ok": true,
+   "detail": "{'total': 474, 'passed': 458, 'failed': 16}"
+  },
+  {
+   "id": "R-02",
+   "desc": "exactly 16 expected failures, all HAC-related",
+   "ok": true,
+   "detail": "['U-02', 'U-03', 'U-06', 'U-07', 'U-08', 'U-09', 'U-HAC-CORRECT-DEATHS', 'U-HAC-CORRECT-DISEASE', 'U-HAC-CORRECT-FATAL_RATE_10K', 'U-HAC-CORRECT-LT300_RATE', 'U-HAC-CORRECT-RATE', 'U-T4C-Accident fatality rate', 'U-T4C-Deaths', 'U-T4C-Disease cases', 'U-T4C-Overall injury rate', 'U-T4C-Rate, <300 workers']"
+  },
+  {
+   "id": "R-03",
+   "desc": "HAC diagnostic: inflation 8.0777, correct excl-zero count 5, U4 stored 1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-04",
+   "desc": "correct HAC intervals stored for five series",
+   "ok": true,
+   "detail": "{'RATE': [-2.1203, -0.2964], 'LT300_RATE': [-2.6184, -1.0769], 'FATAL_RATE_10K': [-6.569, -5.1821], 'DEATHS': [-1.5014, -0.097], 'DISEASE': [4.503, 9.5383]}"
+  },
+  {
+   "id": "D-01",
+   "desc": "report states FAIL, 474 checks, root cause and correct intervals",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "D-02",
+   "desc": "report writing_check log 通过, gate_text FAIL 0 / WARN 0, writing-gate PASS_WITH_WARN AI 52.9",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "D-03",
+   "desc": "summary writing_check 通过, gate_text FAIL 0 / WARN 0, writing-gate PASS AI 47.0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "D-04",
+   "desc": "argument chain gates: writing_check 通过, gate_text FAIL 0 / WARN 0, writing-gate PASS_WITH_WARN 50.6",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "D-05",
+   "desc": "AI record gates: writing_check 通过, gate_text FAIL 0 / WARN 0, writing-gate PASS 53.7",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "U-01",
+   "desc": "argument chain records U9 row, blocking note and change entry",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "U-02",
+   "desc": "AI record has U9 row, gate sentence and responsibility line",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "P-01",
+   "desc": "task pool U9 bullet starts with timestamp and new-manual marker",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "P-02",
+   "desc": "progress line appended with marker and FAIL status",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "status": "PASS"
+}

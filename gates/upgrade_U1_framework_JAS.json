@@ -1,0 +1,313 @@
+{
+  "unit": "R-07 step 3 U1 JAS measurement audit framework",
+  "generated_at": "2026-12-31",
+  "status": "PASS",
+  "assertions": {
+    "total": 76,
+    "passed": 76,
+    "failed": 0,
+    "failures": []
+  },
+  "inputs": {
+    "manuscript_v0.6": {
+      "file": "Manuscript_draft_v0.6.md",
+      "lines": 249,
+      "bytes": 36528,
+      "sha256": "97e8f5f1187ae7c56d97ad527cd2eebabd1c7402fc6d32edc08e14a658ed4696"
+    },
+    "stage2_results": {
+      "file": "stage2_kr_results.json",
+      "bytes": 14426,
+      "sha256": "1516cc86d57a6868d9c28d80311830867d6ec78d8d6cba27d431ceff14d998b2"
+    },
+    "panels": {
+      "kr_annual_1998_2025_panel.csv": {
+        "bytes": 27305,
+        "sha256": "5411b82266dba353d7f594bfa0fd22e5788955230930ca4b5d6402255e640aea"
+      },
+      "kr_industry_2025_2024_panel.csv": {
+        "bytes": 1505,
+        "sha256": "d92781f5862475e1ecdb5280f59cd0fcb4c6ea0561187a438cde9e070b12930f"
+      },
+      "kr_size_2025_2024_panel.csv": {
+        "bytes": 1016,
+        "sha256": "ce25a2354bf2a8fd7da3fcc6ee8c5540613a85abaf9f57263541cf41df4557bb"
+      },
+      "kr_quarterly_2026_panel.csv": {
+        "bytes": 2286,
+        "sha256": "8b5edc76db907c2ce03181994c4e09c7e98d02350dd53e6b3664c3f435f3654a"
+      },
+      "kr_attachments_62.csv": {
+        "bytes": 3688,
+        "sha256": "1d5dbb2fec6343aa1e3244af4a496254413a20daf7832f5d5366d557d515f11b"
+      },
+      "kr_break_register.csv": {
+        "bytes": 2196,
+        "sha256": "2e75d3b83273a92c132198b88b09b96e8978bc37c3b00abfef4bd4b83256fece"
+      },
+      "kr_external_8102_panel.csv": {
+        "bytes": 377,
+        "sha256": "4023bb762f9c706187eabcfaec726cd925e5191518ee536c0e542eaf03403d78"
+      }
+    }
+  },
+  "framework": {
+    "name": "six-operator measurement audit framework",
+    "operators": [
+      {
+        "id": "R",
+        "name": "rounding consistency",
+        "statistic": "d_t = p_t - c_t_hat, interval separation S_t",
+        "decision": "S_t = 0 consistent, S_t > 0 arithmetic anomaly"
+      },
+      {
+        "id": "D",
+        "name": "rate decomposition",
+        "statistic": "rho_V, rho_N, rho_r, L_V, L_N, shares",
+        "decision": "exact identity (1+a_V)(1+a_N)=rho_r and L_V+L_N=L_r"
+      },
+      {
+        "id": "C",
+        "name": "closure coherence",
+        "statistic": "G_t^k = N_t - S_t^k, g_t^k = G_t^k/N_t",
+        "decision": "G_t^k = 0 closed, otherwise report denominator bias 1/(1-g_t^k)"
+      },
+      {
+        "id": "B",
+        "name": "break-direction concordance",
+        "statistic": "step s_t0 = 100(y_t0/y_t0-1 - 1), kappa = sign(s_t0) * epsilon",
+        "decision": "kappa = +1 concordant, kappa = -1 mechanism-direction anomaly"
+      },
+      {
+        "id": "M",
+        "name": "metric divergence",
+        "statistic": "R_a/R_b = D_a/D_b = 1 + D_c/D_b",
+        "decision": "report exact ratio, rounding interval and numerator source"
+      },
+      {
+        "id": "L",
+        "name": "release lag",
+        "statistic": "narrative vintage vs latest attachment release",
+        "decision": "report lag in days and quarters, match values to latest dated vintage"
+      }
+    ],
+    "applicability": [
+      "Published levels with known rounding precision and printed changes",
+      "A rate defined from an explicit numerator and denominator",
+      "At least one component classification with published total and components",
+      "Documented definitional breaks with an expected direction",
+      "Two or more published metrics sharing a denominator",
+      "Dated narrative pages and dated attachments"
+    ]
+  },
+  "operator_R": {
+    "recomputable_cells": 133,
+    "consistent_cells": 132,
+    "flagged_cells": 1,
+    "count_cells": 53,
+    "rate_cells": 80,
+    "flag": {
+      "series": "DEATHS",
+      "year": 2003,
+      "printed": 10.9,
+      "recomputed": 3.69,
+      "discrepancy_pp": 7.21,
+      "interval_lo": 3.646133179811928,
+      "interval_hi": 3.7243232866193132,
+      "separation_pp": 7.125676713380686,
+      "admissible_bound_pp": 0.09386682018807209,
+      "interval_width_pp": 0.07819010680738536,
+      "consistent": false
+    },
+    "max_discrepancy_consistent_pct": 0.05,
+    "count_max_bound_pct": 0.11779439760673967,
+    "rate_bound_median_pct": 1.4706535947712454,
+    "rate_bound_max_pct": 2.647402597402598,
+    "printed_rate_ratio_2024_2025_pct": -2.985074626865669,
+    "printed_rate_interval_pct": [
+      -4.444444444444451,
+      -1.5037593984962405
+    ],
+    "printed_rate_interval_width_pp": 2.9406850459482103,
+    "exact_rate_change_pct": -2.9878837285825743,
+    "two_printed_blanks": 2,
+    "no_base_year_cells": 5
+  },
+  "operator_D": {
+    "y2024_2025": {
+      "v0": 142771.0,
+      "v1": 147130.0,
+      "n0": 21420560.0,
+      "n1": 22754436.0,
+      "rate0_pct": 0.6665138539795411,
+      "rate1_pct": 0.6465991949877378,
+      "ratio_v": 1.0305314104404957,
+      "ratio_n": 1.062270827653432,
+      "ratio_r": 0.9701211627141743,
+      "victim_effect_pct": 3.0531410440495677,
+      "denominator_effect_pct": -5.862048173815426,
+      "net_change_pct": -2.9878837285825743,
+      "log_victim_pct": 3.0074601660650413,
+      "log_denominator_pct": -6.040890693135267,
+      "log_net_pct": -3.033430527070221,
+      "share_victim": -0.9914386168486732,
+      "share_denominator": 1.9914386168486746,
+      "counterfactual_rate_pct": 0.6868634620196671,
+      "counterfactual_rel_to_2024_pct": 3.0531410440495677,
+      "multiplicative_identity_residual": 0.0,
+      "log_identity_residual_pct": 4.440892098500626e-15,
+      "share_sum_residual": 1.3322676295501878e-15,
+      "counterfactual_identity_residual_pct": 0.0
+    },
+    "y2017_2018": {
+      "v0": 89848.0,
+      "v1": 102305.0,
+      "n0": 18560142.0,
+      "n1": 19073438.0,
+      "rate0_pct": 0.4840911238717893,
+      "rate1_pct": 0.5363741974572177,
+      "ratio_v": 1.1386452675629952,
+      "ratio_n": 1.0276558228918722,
+      "ratio_r": 1.1080025454035705,
+      "victim_effect_pct": 13.864526756299522,
+      "denominator_effect_pct": -2.691156151292695,
+      "net_change_pct": 10.800254540357045,
+      "log_victim_pct": 12.983919395778754,
+      "log_denominator_pct": -2.7280308339693,
+      "log_net_pct": 10.25588856180945,
+      "share_victim": 1.2659965362852965,
+      "share_denominator": -0.265996536285296,
+      "counterfactual_rate_pct": 0.5512080672658647,
+      "counterfactual_rel_to_2024_pct": 13.864526756299544,
+      "multiplicative_identity_residual": 0.0,
+      "log_identity_residual_pct": 5.329070518200751e-15,
+      "share_sum_residual": 4.440892098500626e-16,
+      "counterfactual_identity_residual_pct": 2.1316282072803006e-14
+    }
+  },
+  "operator_C": {
+    "industry_workers_2025_sum": 22597776,
+    "industry_workers_2024_sum": 21420560,
+    "size_workers_2025_sum": 22597776,
+    "size_workers_2024_sum": 21420560,
+    "industry_victims_2025_sum": 147130,
+    "industry_victims_2024_sum": 142771,
+    "industry_deaths_2025_sum": 2248,
+    "industry_deaths_2024_sum": 2098,
+    "size_victims_2025_sum": 147130,
+    "size_deaths_2025_sum": 2248,
+    "published_total_2025": 22754436,
+    "published_total_2024": 21420560,
+    "gap_2025_industry": 156660,
+    "gap_2025_size": 156660,
+    "gap_2024_industry": 0,
+    "g_2025": 0.0068848113835913135,
+    "g_2025_pct": 0.6884811383591314,
+    "rate_component_2025_pct": 0.6510817701706575,
+    "rate_ratio_component_to_total": 1.0069325406181564,
+    "one_over_one_minus_g": 1.0069325406181564,
+    "change_component_pct": -2.315343292077665,
+    "change_ratio_factor": 1.0069325406181564,
+    "bias_factor_pct": 0.6932540618156402,
+    "shift_in_change_pp": 0.6725404365049092
+  },
+  "operator_B": {
+    "2014": {
+      "rule": "injury ascertainment change from 1 July 2014",
+      "expected_sign": 1,
+      "expected_direction": "upward step if ascertainment expanded",
+      "rate_from": 0.59,
+      "rate_to": 0.53,
+      "victims_from": 91824,
+      "victims_to": 90909,
+      "deaths_from": 1929,
+      "deaths_to": 1850,
+      "rate_change_pct": -10.169491525423723,
+      "victims_change_pct": -0.996471510716157,
+      "deaths_change_pct": -4.0953862104717516,
+      "sign_concordance_rate": -1,
+      "sign_concordance_victims": -1,
+      "sign_concordance_deaths": -1
+    },
+    "2015": {
+      "rule": "fatality definition clarification from 1 January 2015",
+      "expected_sign": -1,
+      "expected_direction": "downward step if excluded deaths removed",
+      "rate_from": 0.53,
+      "rate_to": 0.5,
+      "victims_from": 90909,
+      "victims_to": 90129,
+      "deaths_from": 1850,
+      "deaths_to": 1810,
+      "rate_change_pct": -5.660377358490576,
+      "victims_change_pct": -0.8580008580008625,
+      "deaths_change_pct": -2.1621621621621623,
+      "sign_concordance_rate": 1,
+      "sign_concordance_victims": 1,
+      "sign_concordance_deaths": 1
+    },
+    "2018": {
+      "rule": "ordinary commuting accidents excluded from victim count from 1 January 2018",
+      "expected_sign": -1,
+      "expected_direction": "downward step if covered commuting cases were excluded from counts",
+      "rate_from": 0.48,
+      "rate_to": 0.54,
+      "victims_from": 89848,
+      "victims_to": 102305,
+      "deaths_from": 1957,
+      "deaths_to": 2142,
+      "insured_from": 18560142,
+      "insured_to": 19073438,
+      "rate_change_pct": 12.500000000000021,
+      "victims_change_pct": 13.864526756299522,
+      "deaths_change_pct": 9.45324476239142,
+      "sign_concordance_rate": -1,
+      "sign_concordance_victims": -1,
+      "sign_concordance_deaths": -1
+    }
+  },
+  "operator_M": {
+    "all_cause_rate_10k": 0.9879392308383297,
+    "accident_rate_10k": 0.38322197922198553,
+    "difference_10k": 0.6047172516163442,
+    "ratio_exact": 2.5779816513761467,
+    "ratio_printed": 2.6052631578947367,
+    "ratio_rounding_lo": 2.5584415584415585,
+    "ratio_rounding_hi": 2.6533333333333333,
+    "disease_deaths": 1376.0,
+    "disease_to_accident_ratio": 1.5779816513761469
+  },
+  "operator_L": {
+    "page_updated": "2026-12-08",
+    "q2_release": "2026-09-16",
+    "q3_release": "2026-12-09",
+    "page_minus_q3_days": 1,
+    "narrative_period": "2026 Q2 cumulative",
+    "latest_attachment_period": "2026 Q3 cumulative",
+    "lag_quarters": 1,
+    "q2": {
+      "rate": 0.32,
+      "victims": 75872.0,
+      "deaths": 1049.0,
+      "disease_victims": 20419.0,
+      "accident_deaths": 409.0
+    },
+    "q3": {
+      "rate": 0.5,
+      "victims": 118028.0,
+      "deaths": 1564.0,
+      "disease_victims": 31496.0,
+      "accident_deaths": 584.0
+    },
+    "q3_minus_q2": {
+      "rate_pp": 0.18,
+      "victims": 42156.0,
+      "deaths": 515.0
+    }
+  },
+  "doc": {
+    "file": "upgrade_U1_framework_JAS.md",
+    "bytes": 18139,
+    "sha256": "f50a8a4c79f5c59f0dd618a03a97d9b6f7a6b3a36b5dc11bd1bbda336a7a7c5e"
+  }
+}

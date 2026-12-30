@@ -1,0 +1,349 @@
+{
+ "unit": "R-07 step 3 U8 independent verification",
+ "generated_at": "2026-12-31",
+ "manuscript_sha256": "87c6925be3c6f06219415c7354febf52d00d14ff13cfb870aeaa88874747b5b7",
+ "assertions": {
+  "total": 56,
+  "passed": 56,
+  "failed": 0
+ },
+ "checks": [
+  {
+   "id": "V-01",
+   "desc": "v0.6 unchanged 97e8f5f1... 36,528 bytes",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-02",
+   "desc": "stage2 results unchanged 1516cc86... 14,426 bytes",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-U0",
+   "desc": "upgrade_U1_framework_JAS.json unchanged c472845a 10811 bytes",
+   "ok": true,
+   "detail": "(10811, 'c472845a4ea954ac')"
+  },
+  {
+   "id": "V-U1",
+   "desc": "upgrade_U2_external_benchmark_JAS.json unchanged aad029d8 27000 bytes",
+   "ok": true,
+   "detail": "(27000, 'aad029d8967320bd')"
+  },
+  {
+   "id": "V-U2",
+   "desc": "upgrade_U3_uncertainty_robustness_JAS.json unchanged f474dd92 24421 bytes",
+   "ok": true,
+   "detail": "(24421, 'f474dd922840b304')"
+  },
+  {
+   "id": "V-U3",
+   "desc": "upgrade_U4_claim_calibration_JAS.json unchanged 1a408bc3 53826 bytes",
+   "ok": true,
+   "detail": "(53826, '1a408bc3ed9433c0')"
+  },
+  {
+   "id": "V-U4",
+   "desc": "upgrade_U5_selfcitations_JAS.json unchanged 8036385c 32736 bytes",
+   "ok": true,
+   "detail": "(32736, '8036385c6409c735')"
+  },
+  {
+   "id": "V-U5",
+   "desc": "upgrade_U6_innovation_JAS.json unchanged 7bc6f8f8 11287 bytes",
+   "ok": true,
+   "detail": "(11287, '7bc6f8f85ba659ad')"
+  },
+  {
+   "id": "V-U6",
+   "desc": "upgrade_U7_assembly_v1_JAS.md unchanged 4f45f99f 8104 bytes",
+   "ok": true,
+   "detail": "(8104, '4f45f99f1eef3378')"
+  },
+  {
+   "id": "V-U7",
+   "desc": "创新性评估.md unchanged 909f5bba 22677 bytes",
+   "ok": true,
+   "detail": "(22677, '909f5bba9be2c173')"
+  },
+  {
+   "id": "V-U8",
+   "desc": "目标刊推荐_改投_JAS_20261231.md unchanged f5e0e00a 41806 bytes",
+   "ok": true,
+   "detail": "(41806, 'f5e0e00a6abfdde5')"
+  },
+  {
+   "id": "M-01",
+   "desc": "Manuscript_en_v1_JAS.md 65,108 bytes sha 87c6925b 319 lines",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "D-01",
+   "desc": "STROBE_checklist_en_v1_JAS.md 15524 bytes sha 447a64a219d4a926",
+   "ok": true,
+   "detail": "(15524, '447a64a219d4a926')"
+  },
+  {
+   "id": "D-02",
+   "desc": "Supplementary_Tables_S1_S6_Korea_JAS.md 28000 bytes sha 6e6bc37d402ab042",
+   "ok": true,
+   "detail": "(28000, '6e6bc37d402ab042')"
+  },
+  {
+   "id": "D-03",
+   "desc": "upgrade_U8_strobe_supp_v1_JAS.md 7460 bytes sha a8c05ade55470a14",
+   "ok": true,
+   "detail": "(7460, 'a8c05ade55470a14')"
+  },
+  {
+   "id": "D-04",
+   "desc": "论证链自检.md 53484 bytes sha 8b0138c042cdba5a",
+   "ok": true,
+   "detail": "(53484, '8b0138c042cdba5a')"
+  },
+  {
+   "id": "D-05",
+   "desc": "AI使用记录.md 26708 bytes sha 08e83eeb3a6eb420",
+   "ok": true,
+   "detail": "(26708, '08e83eeb3a6eb420')"
+  },
+  {
+   "id": "S-01",
+   "desc": "STROBE has 34 item rows and 33 Reported / 1 N/A",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "S-02",
+   "desc": "STROBE coverage 33/33 (100%) and 33/34 (97.1%) and manuscript hash",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "S-03",
+   "desc": "STROBE item ids run from 1a to 22 without gaps",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "S-04",
+   "desc": "STROBE anchors all within 1..319 and spot lines match",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "S-05",
+   "desc": "STROBE has no workflow residue or identity tokens",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "S-06",
+   "desc": "Supplementary Tables S1-S6 each appear once",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "S-07",
+   "desc": "S1 has 28 year rows and 2002 blanks preserved",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "S-08",
+   "desc": "S4 Panel A has 10 windows and Panel B has 27 start years",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "S-09",
+   "desc": "S5 has 27 comparison years and 24 recomputation years",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "S-10",
+   "desc": "S6 panels A-G present and no residue or Chinese punctuation",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "S-11",
+   "desc": "key S5/S6 values present and consistent with U2/U3",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B-01",
+   "desc": "build_u8 result PASS 108/108",
+   "ok": true,
+   "detail": "{'total': 108, 'passed': 108, 'failed': 0}"
+  },
+  {
+   "id": "B-02",
+   "desc": "build result hashes match files",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "G-STROBE v1 writing_ch",
+   "desc": "STROBE v1 writing_check log passed",
+   "ok": true,
+   "detail": "writing_check_STROBE_v1.txt"
+  },
+  {
+   "id": "G-STROBE v1 gate_text",
+   "desc": "STROBE v1 gate_text log passed",
+   "ok": true,
+   "detail": "gate_text_STROBE_v1.txt"
+  },
+  {
+   "id": "G-STROBE v1 writing-ga",
+   "desc": "STROBE v1 writing-gate log passed",
+   "ok": true,
+   "detail": "writing_gate_STROBE_v1.txt"
+  },
+  {
+   "id": "G-S1-S6 writing_check",
+   "desc": "S1-S6 writing_check log passed",
+   "ok": true,
+   "detail": "writing_check_S1_S6.txt"
+  },
+  {
+   "id": "G-S1-S6 gate_text",
+   "desc": "S1-S6 gate_text log passed",
+   "ok": true,
+   "detail": "gate_text_S1_S6.txt"
+  },
+  {
+   "id": "G-S1-S6 writing-gate",
+   "desc": "S1-S6 writing-gate log passed",
+   "ok": true,
+   "detail": "writing_gate_S1_S6.txt"
+  },
+  {
+   "id": "G-U8 summary writing_c",
+   "desc": "U8 summary writing_check log passed",
+   "ok": true,
+   "detail": "writing_check_U8_summary.txt"
+  },
+  {
+   "id": "G-U8 summary gate_text",
+   "desc": "U8 summary gate_text log passed",
+   "ok": true,
+   "detail": "gate_text_U8_summary.txt"
+  },
+  {
+   "id": "G-U8 summary writing-g",
+   "desc": "U8 summary writing-gate log passed",
+   "ok": true,
+   "detail": "writing_gate_U8_summary.txt"
+  },
+  {
+   "id": "G-argument chain writi",
+   "desc": "argument chain writing_check log passed",
+   "ok": true,
+   "detail": "writing_check_R07_u8_argument_chain.txt"
+  },
+  {
+   "id": "G-argument chain gate_",
+   "desc": "argument chain gate_text log passed",
+   "ok": true,
+   "detail": "gate_text_R07_u8_argument_chain.txt"
+  },
+  {
+   "id": "G-argument chain writi",
+   "desc": "argument chain writing-gate log passed",
+   "ok": true,
+   "detail": "writing_gate_R07_u8_argument_chain.txt"
+  },
+  {
+   "id": "G-AI record writing_ch",
+   "desc": "AI record writing_check log passed",
+   "ok": true,
+   "detail": "writing_check_R07_u8_ai_record.txt"
+  },
+  {
+   "id": "G-AI record gate_text",
+   "desc": "AI record gate_text log passed",
+   "ok": true,
+   "detail": "gate_text_R07_u8_ai_record.txt"
+  },
+  {
+   "id": "G-AI record writing-ga",
+   "desc": "AI record writing-gate log passed",
+   "ok": true,
+   "detail": "writing_gate_R07_u8_ai_record.txt"
+  },
+  {
+   "id": "R-01",
+   "desc": "argument chain has U8 row, assumption, limitation, method and change log",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-02",
+   "desc": "AI record has U8 scope, row, gate note and responsibility",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-03",
+   "desc": "U8 summary contains handbook marker and key numbers",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-04",
+   "desc": "records writing_check passed (no Chinese semicolon / dash)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "P-01",
+   "desc": "task pool has U8 entry starting with handbook-read marker",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "P-02",
+   "desc": "lane progress has U8 line starting with handbook-read marker",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "P-03",
+   "desc": "both progress files state R-07 remains unfinished and R-01 blocked",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "P-04",
+   "desc": "previous U7 entries preserved",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "A-PROGRESS.md",
+   "desc": "PROGRESS.md not modified this round (mtime before 03:15)",
+   "ok": true,
+   "detail": "2026-12-31 03:07"
+  },
+  {
+   "id": "A-PENDING.md",
+   "desc": "PENDING.md not modified this round (mtime before 03:15)",
+   "ok": true,
+   "detail": "2026-12-31 02:53"
+  },
+  {
+   "id": "A-lock",
+   "desc": "submission-locks.json not modified this round",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "status": "PASS"
+}

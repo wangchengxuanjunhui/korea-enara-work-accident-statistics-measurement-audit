@@ -1,0 +1,182 @@
+{
+  "unit": "R-07 step 3 U18 v1.3 Gate C mechanical check, writing-gate and paper_quality_gate independent verification (2026-12-31)",
+  "generated_at": "2026-12-31",
+  "artifacts": {
+    "manuscript": {
+      "file": "Manuscript_en_v1_3_JAS.md",
+      "bytes": 54934,
+      "sha256": "6640bd3210ce6e3b12eec51114144cc0bbfae488edaa38e2ecced0748eded55c"
+    },
+    "gate_c_record": {
+      "file": "门C_机械检查记录_en_v1.3_JAS_2026-12-31.md",
+      "bytes": 8655,
+      "sha256": "bf56704a6f8e867c15cdfbe183e9a06b946ac2638c39982fedb8afa4c6a0e53f"
+    },
+    "argument_chain": {
+      "file": "论证链自检.md",
+      "bytes": 89055,
+      "sha256": "c31166ac53a30da27144cd6cd2800c8aabfec893504ae540e56e5e5de48ed2e5"
+    },
+    "ai_record": {
+      "file": "AI使用记录.md",
+      "bytes": 40974,
+      "sha256": "ffe1beb79b51291c6cb04133b81fef0b8de397041ae074e9ae827b2384137864"
+    },
+    "check_gateC_result": {
+      "file": "check_gateC_en_v1_3_JAS_result.json",
+      "bytes": 26763,
+      "sha256": "eb525be76459960e110beee9fd274e5456f4a408792780980d9068d0b60a3889"
+    },
+    "summary": {
+      "file": "gateC_v1_3_JAS_summary.json",
+      "bytes": 8158,
+      "sha256": "822319b7fafaf167f4cbb28af61187108e9f7bd14db68c86625e04d74da19998"
+    }
+  },
+  "assertions": {
+    "total": 23,
+    "passed": 23,
+    "failed": 0
+  },
+  "checks": [
+    {
+      "id": "M-01",
+      "desc": "v1.3 manuscript unchanged 319 lines 54,934 bytes sha 6640bd32",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "M-02",
+      "desc": "v1.2 manuscript unchanged 54,620 bytes sha 1daebc32",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "R-01",
+      "desc": "Gate C record exists 8,655 bytes sha bf56704a",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "R-02",
+      "desc": "record carries four checks: gate_text 12 FAIL 0/WARN 0, writing-gate 12 no blocking, writing_check 11 pass, PQG 100/100",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "R-03",
+      "desc": "record carries structure counts and gate summary and next step",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-01",
+      "desc": "check_gateC_en_v1_3_JAS.py 118 checks 0 failed",
+      "ok": true,
+      "detail": "(118, 0)"
+    },
+    {
+      "id": "V-02",
+      "desc": "summary has 12 files and PQG rc 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-03",
+      "desc": "summary gate_text all FAIL 0 / WARN 0 and writing-gate all no blocking",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-04",
+      "desc": "summary writing_check passes for all 11 markdown files",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A-01",
+      "desc": "论证链自检 U18 note appended with Gate C facts and hashes",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A-02",
+      "desc": "AI使用记录 U18 note appended",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A-03",
+      "desc": "updated records frozen hashes match EXPECT in check script",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "E-01",
+      "desc": "lane progress has U18 entry starting with 新版手册已读（2026-12-30） and U18 hashes",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "E-02",
+      "desc": "task pool has U18 sub-bullet under R-07 with hashes",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "E-03",
+      "desc": "U18 sub-bullet follows U17 sub-bullet and R-07 stays open",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "E-04",
+      "desc": "R-01 stays first open item and references T-0163 block",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "G-01",
+      "desc": "U18 gate logs exist for record, argument chain, AI record and Gate C set",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "G-02",
+      "desc": "gate_text FAIL 0 / WARN 0 on record and updated records",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "G-03",
+      "desc": "writing_check pass on record and updated records",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "G-04",
+      "desc": "writing-gate no blocking on record and updated records",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "G-05",
+      "desc": "paper_quality_gate PASS 100/100 dated 2026-12-31 04:52",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "U-01",
+      "desc": "v1.1, v1 and v0.6 manuscripts unchanged",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "U-02",
+      "desc": "v1.3 deliverables STROBE, supplementary, Gate A proof and record unchanged",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "status": "PASS"
+}

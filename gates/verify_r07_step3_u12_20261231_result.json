@@ -1,0 +1,275 @@
+{
+ "unit": "R-07 step 3 U12 JAS v1.1 compression and Gate A v1.1 verification",
+ "generated_at": "2026-12-31",
+ "manuscript": {
+  "file": "Manuscript_en_v1_1_JAS.md",
+  "bytes": 54407,
+  "lines": 319,
+  "sha256": "aea4b9f6dc2a56d564a9e88664d9cb1a848156c8d451d9262032f4b98b5f0a82",
+  "body_words": 5520,
+  "abstract_words": 185
+ },
+ "proof": {
+  "docx": {
+   "bytes": 1693064,
+   "sha256": "39d08faa15c08ec6dd1adf43cbba47cb6bc54f74810860b06cfb306ff2e9becb"
+  },
+  "pdf": {
+   "bytes": 818368,
+   "sha256": "31c1fa73764620374a0e35a67327308f82ab32962be1420dc2267e29e047ebd0"
+  },
+  "pages": 31,
+  "line_numbers": {
+   "min": 2,
+   "max": 614,
+   "count": 613
+  },
+  "tables": 4,
+  "nonempty_cells": 216,
+  "figure_pages": [
+   29,
+   30,
+   31
+  ],
+  "page_breakdown": {
+   "total_pages": 31,
+   "main_text_pages_incl_abstract_and_conclusions": 20,
+   "conclusions_page": 20,
+   "declarations_start_page": 20,
+   "references_start_page": 21,
+   "tables_start_page": 25,
+   "figure_legends_start_page": 29,
+   "meets_20_page_guidance_double_spaced": true
+  }
+ },
+ "companions": {
+  "STROBE_v1.1": {
+   "bytes": 15530,
+   "sha256": "a522d2ea8ec992ed0c0d5d552fd048607516cf635f707a93809a6496e7210a3a"
+  },
+  "Supp_S1_S6_v1.1": {
+   "bytes": 27989,
+   "sha256": "fda8434efbb5af6c32e9fddbf9051e9a8e787a75f9aec43bed4ebd5f3a8d4dee"
+  },
+  "numbers_result": "check_numbers_en_v1_1_JAS_result.json"
+ },
+ "hashes": {
+  "GateA_record": "dbdaed753f41acd9e8b0d04f26a1c694ae8a17f6f4a06a44a4b16c8dc23415ec",
+  "Numbers_record": "625d6d12ece230418adc45ac1bb63532fabdc1f054c83e4b5c2cd8b81110c902",
+  "U12_summary": "0fe55ccba2ee2aec3da35de34187f8cfc61b439679113089c49c6c9518c9533c",
+  "argument_chain": "1d726e3269263f7f4efbd3e27124b3a755c9cb0d589c0e8a2de55c82c9a4f47b",
+  "AI_record": "cf6add05dcab13bc6a150e523232124d2006931c81b7650a33b67574fef720c3"
+ },
+ "assertions": {
+  "total": 34,
+  "passed": 34,
+  "failed": 0
+ },
+ "checks": [
+  {
+   "id": "V-01",
+   "desc": "v1 manuscript unchanged 40fafacb 65,033 bytes 319 lines",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-02",
+   "desc": "v0.6 unchanged 97e8f5f1 36,528 bytes",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-03",
+   "desc": "stage2 results unchanged 1516cc86 14,426 bytes",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-04",
+   "desc": "v1.1 manuscript 319 lines 54,407 bytes aea4b9f6, body 5,520 words, abstract 185",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-05",
+   "desc": "build_en meta: PASS 61 checks, output matches manuscript, cut 1,741 words",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-06",
+   "desc": "check_en v1.1 PASS 244 checks 0 failed, body 5520 abstract 185",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-07",
+   "desc": "numbers reconciliation v1.1 PASS 474 checks 0 failed",
+   "ok": true,
+   "detail": "('PASS', {'total': 474, 'passed': 474, 'failed': 0})"
+  },
+  {
+   "id": "V-08",
+   "desc": "L75 internal pipeline code removed and 203 verification assertions present",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-09",
+   "desc": "all five causal boundary phrases retained; causal count 5",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-10",
+   "desc": "all U4 prewritten blocks and U5 inserted sentences verbatim in v1.1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-11",
+   "desc": "STROBE v1.1 15,528 bytes ec799bb8...; Supp v1.1 27,989 bytes fda8434e...",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-12",
+   "desc": "STROBE/Supp builder PASS 108 checks 0 failed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-13",
+   "desc": "v1 STROBE and Supp unchanged (2825c345 / d41db9fe)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-14",
+   "desc": "Gate A v1.1 DOCX 1,693,064 bytes 39d08faa...; PDF 818,368 bytes 31c1fa73...",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-15",
+   "desc": "Gate A v1.1 meta 31 pages, lines 2..614 count 613, 4 tables 3 figures",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-16",
+   "desc": "meta output hashes match DOCX/PDF and source hash matches v1.1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-17",
+   "desc": "Gate A verify 81 checks 0 failed all_pass, overflow 0, 216 cells, figures p29-31",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-18",
+   "desc": "Gate A page breakdown: body p1-20, refs 21, tables 25, figs 29, 20-page guidance met",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-19",
+   "desc": "Gate A advisories empty (internal residue zero) and L75 clean check present",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-20",
+   "desc": "Gate A record contains 新版手册已读, 20-page met, 31 pages, 81 checks, L75 clean",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-21",
+   "desc": "numbers record contains 新版手册已读, 474 checks PASS, v1.1 hash, no numeric mismatch",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-22",
+   "desc": "U12 summary contains compression figures, steps, 20-page met and next step",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-23",
+   "desc": "argument chain updated with v1.1 status, U12 row and change block; gate A line superseded",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-24",
+   "desc": "AI record updated with v1.1 manuscript, U12 row, U12 note and scope",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-25",
+   "desc": "writing_check logs all pass for five docs",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-26",
+   "desc": "gate_text logs FAIL 0 / WARN 0 for five docs",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-27",
+   "desc": "writing-gate: three new docs PASS, AI record PASS, argument chain PASS_WITH_WARN (5 non-blocking)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-28",
+   "desc": "pool and progress carry U12 entry with 新版手册已读（2026-12-30） prefix",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-29",
+   "desc": "pool/progress U12 lines mention v1.1 hash, 20 pages, 61/244/474/108/81 checks",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-30",
+   "desc": "U11 verification result remains PASS",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-31",
+   "desc": "R-07 still marked unfinished in task pool",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-32",
+   "desc": "v1.1 manuscript and companions writing_check pass, gate_text FAIL 0/WARN 0, writing-gate manuscript PASS and companions PASS_WITH_WARN",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-33",
+   "desc": "check_correspondence_email PASS and paper_quality_gate PASS 100/100 logged",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-34",
+   "desc": "U12 summary includes paper_quality_gate PASS 100/100 and correspondence PASS",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "status": "PASS"
+}

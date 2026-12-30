@@ -1,0 +1,722 @@
+{
+ "unit": "R-07 step 3 U16 STROBE v1.3 and supplementary tables S1-S6 rebuild",
+ "generated_at": "2026-12-31",
+ "manuscript": {
+  "file": "Manuscript_en_v1_3_JAS.md",
+  "lines": 319,
+  "bytes": 54934,
+  "sha256": "6640bd3210ce6e3b12eec51114144cc0bbfae488edaa38e2ecced0748eded55c"
+ },
+ "outputs": {
+  "strobe": {
+   "file": "STROBE_checklist_en_v1_3_JAS.md",
+   "bytes": 15530,
+   "lines": 44,
+   "sha256": "89669989aab31d5552a74664aee46675d6f4ace39b59aeadce7f9bc6a6d436cc"
+  },
+  "supplementary": {
+   "file": "Supplementary_Tables_S1_S6_Korea_JAS_v1_3.md",
+   "bytes": 27989,
+   "lines": 330,
+   "sha256": "ffc33f37ea135e9c75e1fed7fb6f87161f0dd3346925322a5a715ff1677ab95b"
+  }
+ },
+ "assertions": {
+  "total": 115,
+  "passed": 115,
+  "failed": 0
+ },
+ "checks": [
+  {
+   "id": "I-01",
+   "desc": "Manuscript_en_v1_3_JAS.md 319 lines, 54,934 bytes, sha 6640bd32",
+   "ok": true,
+   "detail": "(319, 54934, '6640bd3210ce6e3b')"
+  },
+  {
+   "id": "I-02",
+   "desc": "U1/U2/U3 frozen inputs all assertions pass",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "I-03",
+   "desc": "S1 csv has 28 years 1998-2025 and 11 columns",
+   "ok": true,
+   "detail": "28"
+  },
+  {
+   "id": "I-04",
+   "desc": "annual panel 280 rows with 10 series",
+   "ok": true,
+   "detail": "280"
+  },
+  {
+   "id": "I-05",
+   "desc": "ILOSTAT manifest has 6 frozen files",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "H-### 2.1",
+   "desc": "heading present once: ### 2.1",
+   "ok": true,
+   "detail": "[25]"
+  },
+  {
+   "id": "H-### 2.2",
+   "desc": "heading present once: ### 2.2",
+   "ok": true,
+   "detail": "[29]"
+  },
+  {
+   "id": "H-### 2.3",
+   "desc": "heading present once: ### 2.3",
+   "ok": true,
+   "detail": "[33]"
+  },
+  {
+   "id": "H-### 2.4",
+   "desc": "heading present once: ### 2.4",
+   "ok": true,
+   "detail": "[39]"
+  },
+  {
+   "id": "H-### 2.5",
+   "desc": "heading present once: ### 2.5",
+   "ok": true,
+   "detail": "[59]"
+  },
+  {
+   "id": "H-### 2.6",
+   "desc": "heading present once: ### 2.6",
+   "ok": true,
+   "detail": "[63]"
+  },
+  {
+   "id": "H-### 2.7",
+   "desc": "heading present once: ### 2.7",
+   "ok": true,
+   "detail": "[67]"
+  },
+  {
+   "id": "H-### 2.8",
+   "desc": "heading present once: ### 2.8",
+   "ok": true,
+   "detail": "[71]"
+  },
+  {
+   "id": "H-### 3.1",
+   "desc": "heading present once: ### 3.1",
+   "ok": true,
+   "detail": "[79]"
+  },
+  {
+   "id": "H-### 3.2",
+   "desc": "heading present once: ### 3.2",
+   "ok": true,
+   "detail": "[87]"
+  },
+  {
+   "id": "H-### 3.3",
+   "desc": "heading present once: ### 3.3",
+   "ok": true,
+   "detail": "[95]"
+  },
+  {
+   "id": "H-### 3.4",
+   "desc": "heading present once: ### 3.4",
+   "ok": true,
+   "detail": "[105]"
+  },
+  {
+   "id": "H-### 3.5",
+   "desc": "heading present once: ### 3.5",
+   "ok": true,
+   "detail": "[113]"
+  },
+  {
+   "id": "H-### 3.6",
+   "desc": "heading present once: ### 3.6",
+   "ok": true,
+   "detail": "[121]"
+  },
+  {
+   "id": "H-### 3.7",
+   "desc": "heading present once: ### 3.7",
+   "ok": true,
+   "detail": "[127]"
+  },
+  {
+   "id": "H-### 3.8",
+   "desc": "heading present once: ### 3.8",
+   "ok": true,
+   "detail": "[131]"
+  },
+  {
+   "id": "H-### 4.1",
+   "desc": "heading present once: ### 4.1",
+   "ok": true,
+   "detail": "[139]"
+  },
+  {
+   "id": "H-### 4.2",
+   "desc": "heading present once: ### 4.2",
+   "ok": true,
+   "detail": "[143]"
+  },
+  {
+   "id": "H-### 4.3",
+   "desc": "heading present once: ### 4.3",
+   "ok": true,
+   "detail": "[151]"
+  },
+  {
+   "id": "H-### 4.4",
+   "desc": "heading present once: ### 4.4",
+   "ok": true,
+   "detail": "[159]"
+  },
+  {
+   "id": "H-### 4.5",
+   "desc": "heading present once: ### 4.5",
+   "ok": true,
+   "detail": "[167]"
+  },
+  {
+   "id": "H-## 5. Conclusions",
+   "desc": "heading present once: ## 5. Conclusions",
+   "ok": true,
+   "detail": "[171]"
+  },
+  {
+   "id": "H-## Declarations",
+   "desc": "heading present once: ## Declarations",
+   "ok": true,
+   "detail": "[175]"
+  },
+  {
+   "id": "H-### Table 1.",
+   "desc": "heading present once: ### Table 1.",
+   "ok": true,
+   "detail": "[239]"
+  },
+  {
+   "id": "H-### Table 2.",
+   "desc": "heading present once: ### Table 2.",
+   "ok": true,
+   "detail": "[250]"
+  },
+  {
+   "id": "H-### Table 3.",
+   "desc": "heading present once: ### Table 3.",
+   "ok": true,
+   "detail": "[266]"
+  },
+  {
+   "id": "H-### Table 4.",
+   "desc": "heading present once: ### Table 4.",
+   "ok": true,
+   "detail": "[295]"
+  },
+  {
+   "id": "H-## Figure legends",
+   "desc": "heading present once: ## Figure legends",
+   "ok": true,
+   "detail": "[307]"
+  },
+  {
+   "id": "A-# Six measurement operat",
+   "desc": "anchor phrase present once: # Six measurement operators",
+   "ok": true,
+   "detail": "[1]"
+  },
+  {
+   "id": "A-## Abstract",
+   "desc": "anchor phrase present once: ## Abstract",
+   "ok": true,
+   "detail": "[3]"
+  },
+  {
+   "id": "A-Keywords: measurement au",
+   "desc": "anchor phrase present once: Keywords: measurement audit",
+   "ok": true,
+   "detail": "[7]"
+  },
+  {
+   "id": "A-Official work accident s",
+   "desc": "anchor phrase present once: Official work accident statistics pair administrative counts",
+   "ok": true,
+   "detail": "[11]"
+  },
+  {
+   "id": "A-In South Korea, indicato",
+   "desc": "anchor phrase present once: In South Korea, indicator 1514 publishes",
+   "ok": true,
+   "detail": "[13]"
+  },
+  {
+   "id": "A-That use assumes a stabl",
+   "desc": "anchor phrase present once: That use assumes a stable construct",
+   "ok": true,
+   "detail": "[15]"
+  },
+  {
+   "id": "A-Indicator 1514 sits alon",
+   "desc": "anchor phrase present once: Indicator 1514 sits alongside",
+   "ok": true,
+   "detail": "[17]"
+  },
+  {
+   "id": "A-Three statistical litera",
+   "desc": "anchor phrase present once: Three statistical literatures inform",
+   "ok": true,
+   "detail": "[19]"
+  },
+  {
+   "id": "A-The article asks four qu",
+   "desc": "anchor phrase present once: The article asks four questions",
+   "ok": true,
+   "detail": "[21]"
+  },
+  {
+   "id": "A-**Funding**",
+   "desc": "anchor phrase present once: **Funding**",
+   "ok": true,
+   "detail": "[179]"
+  },
+  {
+   "id": "A-**Data availability**",
+   "desc": "anchor phrase present once: **Data availability**",
+   "ok": true,
+   "detail": "[183]"
+  },
+  {
+   "id": "A-We report following STRO",
+   "desc": "anchor phrase present once: We report following STROBE",
+   "ok": true,
+   "detail": "[27]"
+  },
+  {
+   "id": "A-The analysis plan was fi",
+   "desc": "anchor phrase present once: The analysis plan was fixed",
+   "ok": true,
+   "detail": "[27]"
+  },
+  {
+   "id": "A-01",
+   "desc": "abstract line is v1 line 5",
+   "ok": true,
+   "detail": "5"
+  },
+  {
+   "id": "A-02",
+   "desc": "Introduction paragraphs at lines 11,13,15,17,19,21",
+   "ok": true,
+   "detail": "[11, 13, 15, 17, 19, 21]"
+  },
+  {
+   "id": "ST-01",
+   "desc": "34 STROBE sub-items with 33 Reported and 1 N/A (6b)",
+   "ok": true,
+   "detail": "(34, 33, 1)"
+  },
+  {
+   "id": "ST-02",
+   "desc": "item ids match the 34 STROBE sub-items in order",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "S4-1998-2025-RATE",
+   "desc": "S4 1998-2025 RATE -4.41% matches panel -4.41",
+   "ok": true,
+   "detail": "(-4.41, -4.41)"
+  },
+  {
+   "id": "S4-1998-2025-LT300_RATE",
+   "desc": "S4 1998-2025 LT300_RATE -19.54% matches panel -19.54",
+   "ok": true,
+   "detail": "(-19.54, -19.54)"
+  },
+  {
+   "id": "S4-1998-2025-FATAL_RATE_10K",
+   "desc": "S4 1998-2025 FATAL_RATE_10K -82.65% matches panel -82.65",
+   "ok": true,
+   "detail": "(-82.65, -82.65)"
+  },
+  {
+   "id": "S4-1998-2025-DEATHS",
+   "desc": "S4 1998-2025 DEATHS +1.63% matches panel 1.63",
+   "ok": true,
+   "detail": "(1.63, 1.63)"
+  },
+  {
+   "id": "S4-1998-2025-DISEASE",
+   "desc": "S4 1998-2025 DISEASE +1,740.32% matches panel 1740.32",
+   "ok": true,
+   "detail": "(1740.32, 1740.32)"
+  },
+  {
+   "id": "S4-1998-2003-RATE",
+   "desc": "S4 1998-2003 RATE +32.35% matches panel 32.35",
+   "ok": true,
+   "detail": "(32.35, 32.35)"
+  },
+  {
+   "id": "S4-2003-2017-RATE",
+   "desc": "S4 2003-2017 RATE -46.67% matches panel -46.67",
+   "ok": true,
+   "detail": "(-46.67, -46.67)"
+  },
+  {
+   "id": "S4-2017-2025-RATE",
+   "desc": "S4 2017-2025 RATE +35.42% matches panel 35.42",
+   "ok": true,
+   "detail": "(35.42, 35.42)"
+  },
+  {
+   "id": "S4-2002-2025-RATE",
+   "desc": "S4 2002-2025 RATE -15.58% matches panel -15.58",
+   "ok": true,
+   "detail": "(-15.58, -15.58)"
+  },
+  {
+   "id": "S4-2002-2025-LT300_RATE",
+   "desc": "S4 2002-2025 LT300_RATE -23.91% matches panel -23.91",
+   "ok": true,
+   "detail": "(-23.91, -23.91)"
+  },
+  {
+   "id": "S4-2002-2025-FATAL_RATE_10K",
+   "desc": "S4 2002-2025 FATAL_RATE_10K -66.67% matches panel -66.67",
+   "ok": true,
+   "detail": "(-66.67, -66.67)"
+  },
+  {
+   "id": "S4-2002-2025-DEATHS",
+   "desc": "S4 2002-2025 DEATHS -13.70% matches panel -13.7",
+   "ok": true,
+   "detail": "(-13.7, -13.7)"
+  },
+  {
+   "id": "S4-2002-2025-DISEASE",
+   "desc": "S4 2002-2025 DISEASE +524.42% matches panel 524.42",
+   "ok": true,
+   "detail": "(524.42, 524.42)"
+  },
+  {
+   "id": "S4-2010-2025-FATAL_RATE_10K",
+   "desc": "S4 2010-2025 FATAL_RATE_10K -51.28% matches panel -51.28",
+   "ok": true,
+   "detail": "(-51.28, -51.28)"
+  },
+  {
+   "id": "S4-2011-2025-RATE",
+   "desc": "S4 2011-2025 RATE 0.00% matches panel 0.0",
+   "ok": true,
+   "detail": "(0.0, 0.0)"
+  },
+  {
+   "id": "S4-2011-2025-LT300_RATE",
+   "desc": "S4 2011-2025 LT300_RATE -10.26% matches panel -10.26",
+   "ok": true,
+   "detail": "(-10.26, -10.26)"
+  },
+  {
+   "id": "S4-2011-2025-FATAL_RATE_10K",
+   "desc": "S4 2011-2025 FATAL_RATE_10K -51.90% matches panel -51.9",
+   "ok": true,
+   "detail": "(-51.9, -51.9)"
+  },
+  {
+   "id": "S4-2011-2025-DEATHS",
+   "desc": "S4 2011-2025 DEATHS +20.86% matches panel 20.86",
+   "ok": true,
+   "detail": "(20.86, 20.86)"
+  },
+  {
+   "id": "S4-2011-2025-DISEASE",
+   "desc": "S4 2011-2025 DISEASE +366.74% matches panel 366.74",
+   "ok": true,
+   "detail": "(366.74, 366.74)"
+  },
+  {
+   "id": "S4-2015-2025-FATAL_RATE_10K",
+   "desc": "S4 2015-2025 FATAL_RATE_10K -28.30% matches panel -28.3",
+   "ok": true,
+   "detail": "(-28.3, -28.3)"
+  },
+  {
+   "id": "S4-2017-2024-RATE",
+   "desc": "S4 2017-2024 RATE +39.58% matches panel 39.58",
+   "ok": true,
+   "detail": "(39.58, 39.58)"
+  },
+  {
+   "id": "S4-2019-2022-RATE",
+   "desc": "S4 2019-2022 RATE +12.07% matches panel 12.07",
+   "ok": true,
+   "detail": "(12.07, 12.07)"
+  },
+  {
+   "id": "S4-1998",
+   "desc": "R6 RATE window 1998-2025 matches panel -4.41",
+   "ok": true,
+   "detail": "(-4.41, -4.41)"
+  },
+  {
+   "id": "S4-1999",
+   "desc": "R6 RATE window 1999-2025 matches panel -12.16",
+   "ok": true,
+   "detail": "(-12.16, -12.16)"
+  },
+  {
+   "id": "S4-2000",
+   "desc": "R6 RATE window 2000-2025 matches panel -10.96",
+   "ok": true,
+   "detail": "(-10.96, -10.96)"
+  },
+  {
+   "id": "S4-2001",
+   "desc": "R6 RATE window 2001-2025 matches panel -15.58",
+   "ok": true,
+   "detail": "(-15.58, -15.58)"
+  },
+  {
+   "id": "S4-2002",
+   "desc": "R6 RATE window 2002-2025 matches panel -15.58",
+   "ok": true,
+   "detail": "(-15.58, -15.58)"
+  },
+  {
+   "id": "S4-2003",
+   "desc": "R6 RATE window 2003-2025 matches panel -27.78",
+   "ok": true,
+   "detail": "(-27.78, -27.78)"
+  },
+  {
+   "id": "S4-2004",
+   "desc": "R6 RATE window 2004-2025 matches panel -23.53",
+   "ok": true,
+   "detail": "(-23.53, -23.53)"
+  },
+  {
+   "id": "S4-2005",
+   "desc": "R6 RATE window 2005-2025 matches panel -15.58",
+   "ok": true,
+   "detail": "(-15.58, -15.58)"
+  },
+  {
+   "id": "S4-2006",
+   "desc": "R6 RATE window 2006-2025 matches panel -15.58",
+   "ok": true,
+   "detail": "(-15.58, -15.58)"
+  },
+  {
+   "id": "S4-2007",
+   "desc": "R6 RATE window 2007-2025 matches panel -9.72",
+   "ok": true,
+   "detail": "(-9.72, -9.72)"
+  },
+  {
+   "id": "S4-2008",
+   "desc": "R6 RATE window 2008-2025 matches panel -8.45",
+   "ok": true,
+   "detail": "(-8.45, -8.45)"
+  },
+  {
+   "id": "S4-2009",
+   "desc": "R6 RATE window 2009-2025 matches panel -7.14",
+   "ok": true,
+   "detail": "(-7.14, -7.14)"
+  },
+  {
+   "id": "S4-2010",
+   "desc": "R6 RATE window 2010-2025 matches panel -5.8",
+   "ok": true,
+   "detail": "(-5.8, -5.8)"
+  },
+  {
+   "id": "S4-2011",
+   "desc": "R6 RATE window 2011-2025 matches panel 0.0",
+   "ok": true,
+   "detail": "(0.0, 0.0)"
+  },
+  {
+   "id": "S4-2012",
+   "desc": "R6 RATE window 2012-2025 matches panel 10.17",
+   "ok": true,
+   "detail": "(10.17, 10.17)"
+  },
+  {
+   "id": "S4-2013",
+   "desc": "R6 RATE window 2013-2025 matches panel 10.17",
+   "ok": true,
+   "detail": "(10.17, 10.17)"
+  },
+  {
+   "id": "S4-2014",
+   "desc": "R6 RATE window 2014-2025 matches panel 22.64",
+   "ok": true,
+   "detail": "(22.64, 22.64)"
+  },
+  {
+   "id": "S4-2015",
+   "desc": "R6 RATE window 2015-2025 matches panel 30.0",
+   "ok": true,
+   "detail": "(30.0, 30.0)"
+  },
+  {
+   "id": "S4-2016",
+   "desc": "R6 RATE window 2016-2025 matches panel 32.65",
+   "ok": true,
+   "detail": "(32.65, 32.65)"
+  },
+  {
+   "id": "S4-2017",
+   "desc": "R6 RATE window 2017-2025 matches panel 35.42",
+   "ok": true,
+   "detail": "(35.42, 35.42)"
+  },
+  {
+   "id": "S4-2018",
+   "desc": "R6 RATE window 2018-2025 matches panel 20.37",
+   "ok": true,
+   "detail": "(20.37, 20.37)"
+  },
+  {
+   "id": "S4-2019",
+   "desc": "R6 RATE window 2019-2025 matches panel 12.07",
+   "ok": true,
+   "detail": "(12.07, 12.07)"
+  },
+  {
+   "id": "S4-2020",
+   "desc": "R6 RATE window 2020-2025 matches panel 14.04",
+   "ok": true,
+   "detail": "(14.04, 14.04)"
+  },
+  {
+   "id": "S4-2021",
+   "desc": "R6 RATE window 2021-2025 matches panel 3.17",
+   "ok": true,
+   "detail": "(3.17, 3.17)"
+  },
+  {
+   "id": "S4-2022",
+   "desc": "R6 RATE window 2022-2025 matches panel 0.0",
+   "ok": true,
+   "detail": "(0.0, 0.0)"
+  },
+  {
+   "id": "S4-2023",
+   "desc": "R6 RATE window 2023-2025 matches panel -1.52",
+   "ok": true,
+   "detail": "(-1.52, -1.52)"
+  },
+  {
+   "id": "S4-2024",
+   "desc": "R6 RATE window 2024-2025 matches panel -2.99",
+   "ok": true,
+   "detail": "(-2.99, -2.99)"
+  },
+  {
+   "id": "O-01",
+   "desc": "STROBE file written and contains 34 item rows",
+   "ok": true,
+   "detail": "15530"
+  },
+  {
+   "id": "O-02",
+   "desc": "STROBE has 33 Reported and 1 Not applicable rows",
+   "ok": true,
+   "detail": "(33, 1)"
+  },
+  {
+   "id": "O-03",
+   "desc": "STROBE coverage statement 33/33 = 100% and 33/34 = 97.1%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "O-04",
+   "desc": "Supplementary Tables S1 to S6 headings all present once",
+   "ok": true,
+   "detail": "[1, 1, 1, 1, 1, 1]"
+  },
+  {
+   "id": "O-05",
+   "desc": "S1 has 28 year rows 1998 to 2025",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "O-06",
+   "desc": "S5 panel A has 27 years and panel B has 24 years",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "O-07",
+   "desc": "No internal workflow residue or Chinese punctuation in new files",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "O-08",
+   "desc": "Key S5/S6 values present",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "O-09",
+   "desc": "S4/S6 key R6 values present",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V13-01",
+   "desc": "v1.3 manuscript carries the revised framework wording and admissible bound",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V13-02",
+   "desc": "STROBE v1.3 carries 182 abstract words and no stale 199-word claim",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V13-03",
+   "desc": "v1.3 removal of overstrong transfer claims kept out of STROBE",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V13-04",
+   "desc": "supplementary header points to Manuscript_en_v1_3_JAS.md with current SHA-256",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V13-05",
+   "desc": "v1.3 revised wording present in manuscript (R5 grid tail, annual report footnote, unrounded components, 2003 death cell)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V13-06",
+   "desc": "v1.2 superseded wording absent from manuscript",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V13-07",
+   "desc": "STROBE v1.3 anchors resolve on the revised lines",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "status": "PASS"
+}

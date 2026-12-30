@@ -1,0 +1,448 @@
+{
+  "unit": "verify R-07 step 3 U4",
+  "generated_at": "2026-12-31",
+  "status": "PASS",
+  "total": 73,
+  "passed": 73,
+  "failed": 0,
+  "checks": [
+    {
+      "id": "V-01",
+      "desc": "v0.6 unchanged 97e8f5f1...",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-02",
+      "desc": "stage2 results unchanged 1516cc86...",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-P-kr_ann",
+      "desc": "kr_annual_1998_2025_panel.csv hash unchanged",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-P-kr_ind",
+      "desc": "kr_industry_2025_2024_panel.csv hash unchanged",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-P-kr_siz",
+      "desc": "kr_size_2025_2024_panel.csv hash unchanged",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-U1",
+      "desc": "U1 json unchanged c472845a 10811",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-U2",
+      "desc": "U2 json unchanged aad029d8 27000",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-U3",
+      "desc": "U3 json unchanged f474dd92 24421",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-10",
+      "desc": "U4 JSON PASS with 55 assertions 0 failed",
+      "ok": true,
+      "detail": "{'total': 55, 'passed': 55, 'failed': 0, 'log': [{'id': 'IN-01', 'desc': 'v0.6 unchanged (97e8f5f1..., 36,528 bytes)', 'ok': True, 'detail': \"(36528, '97e8f5f1187a')\"}, {'id': 'IN-02', 'desc': 'stage2 results unchanged (1516cc86..., 14,426 bytes)', 'ok': True, 'detail': \"(14426, '1516cc86d57a')\"}, {'id': 'IN-03', 'desc': 'stage2 annual panel unchanged (5411b822...)', 'ok': True, 'detail': '5411b82266db'}, {'id': 'IN-04', 'desc': 'stage2 industry panel unchanged (d92781f5...)', 'ok': True, 'detail': 'd92781f58624'}, {'id': 'IN-05', 'desc': 'stage2 size panel unchanged (ce25a235...)', 'ok': True, 'detail': 'ce25a2354bf2'}, {'id': 'IN-06', 'desc': 'U1 json unchanged (c472845a..., 10,811 bytes)', 'ok': True, 'detail': \"(10811, 'c472845a4ea9')\"}, {'id': 'IN-07', 'desc': 'U2 json unchanged (aad029d8..., 27,000 bytes)', 'ok': True, 'detail': \"(27000, 'aad029d89673')\"}, {'id': 'IN-08', 'desc': 'U3 json unchanged (f474dd92..., 24,421 bytes)', 'ok': True, 'detail': \"(24421, 'f474dd922840')\"}, {'id': 'IN-09', 'desc': 'U1/U2/U3 status PASS and assertion totals 76/66/61', 'ok': True, 'detail': ''}, {'id': 'A-01', 'desc': 'v0.6 has 249 lines and References starts at line 176', 'ok': True, 'detail': \"(249, '## References')\"}, {'id': 'A-02', 'desc': 'body has 175 lines before References', 'ok': True, 'detail': ''}, {'id': 'A-03', 'desc': 'cause family 7 hits: 5 all-cause official term, 2 causal negated', 'ok': True, 'detail': \"{'official_or_technical_term': 5, 'negated_or_boundary': 2}\"}, {'id': 'A-04', 'desc': 'effect family 10 hits: 7 accounting terms, 3 negated or caveated', 'ok': True, 'detail': \"{'accounting_term': 7, 'negated_or_caveated': 3}\"}, {'id': 'A-05', 'desc': 'driven by 3 hits at L21, L126, L154 (calibration points)', 'ok': True, 'detail': \"[{'line': 21, 'match': 'driven by', 'category': 'oem_key_messages'}, {'line': 126, 'match': 'driven by', 'category': 'principal_findings'}, {'line': 154, 'match': 'driven by', 'category': 'conclusions'}]\"}, {'id': 'A-06', 'desc': 'reflect 2 hits: L11 accounting reading, L106 composition description', 'ok': True, 'detail': \"{'accounting_reading': 1, 'composition_description': 1}\"}, {'id': 'A-07', 'desc': 'because 7 hits, all definitional or data explanation', 'ok': True, 'detail': \"{'definitional_or_data_explanation': 7}\"}, {'id': 'A-08', 'desc': 'explain 2 hits: 1 candidate explanation, 1 negated', 'ok': True, 'detail': \"{'candidate_explanation': 1, 'negated': 1}\"}, {'id': 'A-09', 'desc': 'risk 1 hit is negated; prevent 2 hits background or caution; affect 1 hit in OEM heading', 'ok': True, 'detail': \"({'negated_or_boundary': 1}, {'caution': 1, 'background': 1}, {'oem_heading': 1})\"}, {'id': 'A-10', 'desc': '11 overclaim families have 0 hits (impact, due to, led to, determinant, prove, confirm, demonstrate, significant, attributable, driver, result in/responsible)', 'ok': True, 'detail': \"{'impact 族': 0, 'due to': 0, 'led/leads/leading to': 0, 'determinant 族': 0, 'prove 族': 0, 'confirm 族': 0, 'demonstrate 族': 0, 'significant 族': 0, 'attributable/attribution/attribute': 0, 'driver 族': 0, 'result in / responsible for': 0}\"}, {'id': 'A-11', 'desc': 'no unclassified hits in any family', 'ok': True, 'detail': '[]'}, {'id': 'A-12', 'desc': '15 boundary/non-detection phrases present with expected counts (cannot be reproduced = 2, others = 1)', 'ok': True, 'detail': '[]'}, {'id': 'A-13', 'desc': 'five calibration points recorded, driven by and reflects included', 'ok': True, 'detail': ''}, {'id': 'B-01', 'desc': 'eight claims each carry evidence, key statistics, allowed and forbidden wording', 'ok': True, 'detail': ''}, {'id': 'B-02', 'desc': 'CLAIM-1 key stats match U1/U3: 133, 132, 7.126, 0.094', 'ok': True, 'detail': ''}, {'id': 'B-03', 'desc': 'CLAIM-2 key stats match U1/U3: -2.99, +3.05, -5.86, 0.6869, 22,074,560, -2.32', 'ok': True, 'detail': ''}, {'id': 'B-04', 'desc': 'CLAIM-3 key stats match U1: 156,660, 0.6885, 1.0069325, 0.6511, -2.32', 'ok': True, 'detail': ''}, {'id': 'B-05', 'desc': 'CLAIM-4 key stats match U1: 2014 kappa -1, 2015 +1, 2018 +12.50/+10.80/+13.86/-2.69', 'ok': True, 'detail': ''}, {'id': 'B-06', 'desc': 'CLAIM-5 key stats match U1: 0.9879, 0.3832, 2.577982, 2.605, [2.5584, 2.6533]', 'ok': True, 'detail': ''}, {'id': 'B-07', 'desc': 'CLAIM-6 key stats match U1: page 2026-12-08, Q3 2026-12-09, lag 1, Q3 118,028 / 1,564 / 31,496', 'ok': True, 'detail': ''}, {'id': 'B-08', 'desc': 'CLAIM-7 key stats match U3/U2: 15/2/10, 27.78/35.42, HAC 1/5, LFS +2.39/+4.76', 'ok': True, 'detail': ''}, {'id': 'B-09', 'desc': 'CLAIM-8 key stats match U2: 19/27, 2.43, 827/872, coverage 36.67->78.79, +42.11 pp', 'ok': True, 'detail': ''}, {'id': 'C-01', 'desc': 'I1 overall rate change: total -2.99, component -2.32, LFS +2.39, spread 5.38 pp, 1 positive of 3', 'ok': True, 'detail': \"({'total': -2.9878837285825743, 'component_sum': -2.315343292077665, 'lfs_employment': 2.3902480784311564}, 5.3781)\"}, {'id': 'C-02', 'desc': 'I1 fatal rate change: official -0.74, ILOSTAT printed -0.78, LFS +4.76, spread 5.54 pp, 1 positive of 3', 'ok': True, 'detail': \"({'official_count_total': -0.7396686911330663, 'ilostat_printed': -0.7772020725388518, 'lfs_employment': 4.763099061024723}, 5.5403)\"}, {'id': 'C-03', 'desc': 'I1 long-run fatal decline both negative with gap 23.21 pp', 'ok': True, 'detail': ''}, {'id': 'C-04', 'desc': 'I2 27 windows: 15/2/10, shares 55.56/7.41/37.04, range 63.20 pp', 'ok': True, 'detail': \"{'n_windows': 27, 'negative': 15, 'zero': 2, 'positive': 10, 'neg_share_pct': 55.55555555555556, 'zero_share_pct': 7.4074074074074066, 'pos_share_pct': 37.03703703703704, 'min': {'start': 2003, 'pct': -27.78}, 'median_pct': -2.99, 'max': {'start': 2017, 'pct': 35.42}, 'range_pp': 63.2, 'post2018_n': 7, 'post2018_negative': 2, 'post2018_zero': 1, 'post2018_positive': 4}\"}, {'id': 'C-05', 'desc': 'I2 post-2018 7 windows: 4 positive, 1 zero, 2 negative', 'ok': True, 'detail': \"{'n_windows': 27, 'negative': 15, 'zero': 2, 'positive': 10, 'neg_share_pct': 55.55555555555556, 'zero_share_pct': 7.4074074074074066, 'pos_share_pct': 37.03703703703704, 'min': {'start': 2003, 'pct': -27.78}, 'median_pct': -2.99, 'max': {'start': 2017, 'pct': 35.42}, 'range_pp': 63.2, 'post2018_n': 7, 'post2018_negative': 2, 'post2018_zero': 1, 'post2018_positive': 4}\"}, {'id': 'C-06', 'desc': 'I3 OLS 5/5 and bootstrap 5/5 exclude zero, HAC lag3 1/5 (FATAL only)', 'ok': True, 'detail': '(5, 1, 5)'}, {'id': 'C-07', 'desc': 'I3 HAC widths 11.26 to 12.94 times OLS widths; RATE 11.85', 'ok': True, 'detail': '(11.264786222082666, 12.944363020258018)'}, {'id': 'C-08', 'desc': 'I3 jackknife max deviation from full-period trend 0.65 pp', 'ok': True, 'detail': '0.6519620358401701'}, {'id': 'C-09', 'desc': 'I4 shared: 132/133 = 99.25%, flagged 0.75%, separation/bound 75.9', 'ok': True, 'detail': \"{'recomputable': 133, 'consistent': 132, 'consistent_share_pct': 99.24812030075188, 'flagged_share_pct': 0.7518796992481203, 'separation_pp': 7.125676713380686, 'admissible_bound_pp': 0.09386682018807209, 'separation_over_bound': 75.91262492011171, 'rate_interval_width_pp': 2.9406850459482103, 'rate_exact_change_pct': -2.9878837285825743, 'rate_interval_to_point_ratio_pct': 98.42033067810324, 'rate_interval_upper_pct': -1.5037593984962405, 'fatal_printed_interval': [-5.0633, 0.0], 'fatal_count_change_pct': -0.7396686911330663, 'ratio_interval': [2.5584, 2.6533], 'ratio_exact': 2.5779816513761467, 'ratio_printed': 2.6052631578947367, 'ratio_width': 0.09490000000000043}\"}, {'id': 'C-10', 'desc': 'I4 rate interval width 2.9407 pp (98.42% of |point|), upper margin 1.5038 pp; fatal printed interval includes 0 while count-based -0.74%', 'ok': True, 'detail': \"{'recomputable': 133, 'consistent': 132, 'consistent_share_pct': 99.24812030075188, 'flagged_share_pct': 0.7518796992481203, 'separation_pp': 7.125676713380686, 'admissible_bound_pp': 0.09386682018807209, 'separation_over_bound': 75.91262492011171, 'rate_interval_width_pp': 2.9406850459482103, 'rate_exact_change_pct': -2.9878837285825743, 'rate_interval_to_point_ratio_pct': 98.42033067810324, 'rate_interval_upper_pct': -1.5037593984962405, 'fatal_printed_interval': [-5.0633, 0.0], 'fatal_count_change_pct': -0.7396686911330663, 'ratio_interval': [2.5584, 2.6533], 'ratio_exact': 2.5779816513761467, 'ratio_printed': 2.6052631578947367, 'ratio_width': 0.09490000000000043}\"}, {'id': 'C-11', 'desc': 'I4 ratio interval [2.5584, 2.6533] contains exact 2.577982 and printed 2.605; width 0.0949', 'ok': True, 'detail': ''}, {'id': 'C-12', 'desc': 'I5 ILOSTAT 19/27 = 70.37% consistent, 8 = 29.63% mismatch, max 2.43 at 2001', 'ok': True, 'detail': \"{'ilostat_years': 27, 'ilostat_consistent': 19, 'ilostat_mismatch': 8, 'ilostat_consistent_share_pct': 70.37037037037037, 'ilostat_mismatch_share_pct': 29.629629629629626, 'ilostat_max_abs_mismatch': 2.43, 'ilostat_max_year': 2001, 'ilostat_anchors': [827.0, 872.0], 'ilostat_workers_thousands': [21420.56, 22754.436], 'nonfatal_korea_years_count': 17, 'lfs_coverage_1999_pct': 36.6722, 'lfs_coverage_2025_pct': 78.7869, 'lfs_coverage_rise_pp': 42.114700000000006, 'insured_growth_pct': 6.227082765343206, 'employment_growth_pct': 0.6474180676958818, 'growth_gap_pp': 5.579664697647324, 'coverage_ratio_growth_pct': 5.54377330762168, 'excess_insured_thousands': 1195.195424358364, 'excess_pct': 5.54377330762168, 'identity_max_resid': 4.440892098500626e-16}\"}, {'id': 'C-13', 'desc': 'I5 LFS coverage 36.67->78.79 (rise 42.11 pp), insured +6.23 vs employment +0.65, excess 1,195.2k (5.54%), identity 4.44e-16', 'ok': True, 'detail': \"{'ilostat_years': 27, 'ilostat_consistent': 19, 'ilostat_mismatch': 8, 'ilostat_consistent_share_pct': 70.37037037037037, 'ilostat_mismatch_share_pct': 29.629629629629626, 'ilostat_max_abs_mismatch': 2.43, 'ilostat_max_year': 2001, 'ilostat_anchors': [827.0, 872.0], 'ilostat_workers_thousands': [21420.56, 22754.436], 'nonfatal_korea_years_count': 17, 'lfs_coverage_1999_pct': 36.6722, 'lfs_coverage_2025_pct': 78.7869, 'lfs_coverage_rise_pp': 42.114700000000006, 'insured_growth_pct': 6.227082765343206, 'employment_growth_pct': 0.6474180676958818, 'growth_gap_pp': 5.579664697647324, 'coverage_ratio_growth_pct': 5.54377330762168, 'excess_insured_thousands': 1195.195424358364, 'excess_pct': 5.54377330762168, 'identity_max_resid': 4.440892098500626e-16}\"}, {'id': 'C-14', 'desc': 'five implication rules I1 to I5 recorded with quantified evidence', 'ok': True, 'detail': ''}, {'id': 'D-01', 'desc': 'seven wording rules C1 to C7 recorded', 'ok': True, 'detail': ''}, {'id': 'D-02', 'desc': 'C1 bans driven by and caused by; C7 bans bare significant', 'ok': True, 'detail': ''}, {'id': 'E-01', 'desc': 'Conclusions clean: numbers on whitelist, no forbidden wording, required phrases present', 'ok': True, 'detail': \"{'outside': [], 'forbidden': [], 'missing': []}\"}, {'id': 'E-02', 'desc': 'Implications for statistical practice and official statistics clean: numbers on whitelist, no forbidden wording, required phrases present', 'ok': True, 'detail': \"{'outside': [], 'forbidden': [], 'missing': []}\"}, {'id': 'E-03', 'desc': 'Abstract concluding sentences clean: numbers on whitelist, no forbidden wording, required phrases present', 'ok': True, 'detail': \"{'outside': [], 'forbidden': [], 'missing': []}\"}, {'id': 'E-04', 'desc': 'paragraph word counts: Conclusions 150-230, Implications 120-200, abstract sentences 30-60', 'ok': True, 'detail': '(176, 146, 45)'}, {'id': 'E-05', 'desc': 'Conclusions numbers include 132, 133, 10.9, -5.86, -2.99, [-4.44%, -1.50%], 156,660, -2.32, +2.39, -27.78, +35.42', 'ok': True, 'detail': ''}, {'id': 'E-06', 'desc': 'Implications contains only 156,660 as numeric token and no approved-cause or prevention claim', 'ok': True, 'detail': \"{'156,660'}\"}, {'id': 'E-07', 'desc': 'abstract conclusion sentence has 2 numeric tokens (2025, 156,660)', 'ok': True, 'detail': \"['156,660', '2025']\"}, {'id': 'F-01', 'desc': 'three OEM editor statements mapped to U1 to U4 increments', 'ok': True, 'detail': ''}]}"
+    },
+    {
+      "id": "V-11",
+      "desc": "claim audit 20 families; driven by 3 at L21/L126/L154; cause 7; effect 10; 11 families zero",
+      "ok": true,
+      "detail": "{'cause 族（all-cause 与 causal）': 7, 'effect 族': 10, 'driven by': 3, 'reflect 族': 2, 'because': 7, 'explain 族': 2, 'risk': 1, 'prevent 族': 2, 'affect 族': 1, 'impact 族': 0, 'due to': 0, 'led/leads/leading to': 0, 'determinant 族': 0, 'prove 族': 0, 'confirm 族': 0, 'demonstrate 族': 0, 'significant 族': 0, 'attributable/attribution/attribute': 0, 'driver 族': 0, 'result in / responsible for': 0}"
+    },
+    {
+      "id": "V-12",
+      "desc": "15 boundary phrases in place; cannot be reproduced 2",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-13",
+      "desc": "8 claims, 5 implication rules I1 to I5, 7 wording rules C1 to C7",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-14",
+      "desc": "I1 overall -2.99/-2.32/+2.39 spread 5.38; fatal -0.74/-0.78/+4.76 spread 5.54",
+      "ok": true,
+      "detail": "({'total': -2.9878837285825743, 'component_sum': -2.315343292077665, 'lfs_employment': 2.3902480784311564}, {'official_count_total': -0.7396686911330663, 'ilostat_printed': -0.7772020725388518, 'lfs_employment': 4.763099061024723})"
+    },
+    {
+      "id": "V-15",
+      "desc": "I2 27 windows 15/2/10, range 63.20, post-2018 4/1/2",
+      "ok": true,
+      "detail": "{'n_windows': 27, 'negative': 15, 'zero': 2, 'positive': 10, 'neg_share_pct': 55.55555555555556, 'zero_share_pct': 7.4074074074074066, 'pos_share_pct': 37.03703703703704, 'min': {'start': 2003, 'pct': -27.78}, 'median_pct': -2.99, 'max': {'start': 2017, 'pct': 35.42}, 'range_pp': 63.2, 'post2018_n': 7, 'post2018_negative': 2, 'post2018_zero': 1, 'post2018_positive': 4}"
+    },
+    {
+      "id": "V-16",
+      "desc": "I3 OLS 5/5, HAC3 1/5, bootstrap 5/5; HAC/OLS width 11.26 to 12.94; jackknife 0.65",
+      "ok": true,
+      "detail": "(11.264786222082666, 12.944363020258018, 0.6519620358401701)"
+    },
+    {
+      "id": "V-17",
+      "desc": "I4 132/133=99.25%, separation 7.126 vs bound 0.094 (75.9x), rate interval width 2.9407 pp, fatal printed includes 0",
+      "ok": true,
+      "detail": "{'recomputable': 133, 'consistent': 132, 'consistent_share_pct': 99.24812030075188, 'flagged_share_pct': 0.7518796992481203, 'separation_pp': 7.125676713380686, 'admissible_bound_pp': 0.09386682018807209, 'separation_over_bound': 75.91262492011171, 'rate_interval_width_pp': 2.9406850459482103, 'rate_exact_change_pct': -2.9878837285825743, 'rate_interval_to_point_ratio_pct': 98.42033067810324, 'rate_interval_upper_pct': -1.5037593984962405, 'fatal_printed_interval': [-5.0633, 0.0], 'fatal_count_change_pct': -0.7396686911330663, 'ratio_interval': [2.5584, 2.6533], 'ratio_exact': 2.5779816513761467, 'ratio_printed': 2.6052631578947367, 'ratio_width': 0.09490000000000043}"
+    },
+    {
+      "id": "V-18",
+      "desc": "I5 ILOSTAT 19/27=70.37%, max 2.43; LFS coverage 36.67->78.79 (+42.11 pp); growth gap 5.58 pp; excess 1195.2k",
+      "ok": true,
+      "detail": "{'ilostat_years': 27, 'ilostat_consistent': 19, 'ilostat_mismatch': 8, 'ilostat_consistent_share_pct': 70.37037037037037, 'ilostat_mismatch_share_pct': 29.629629629629626, 'ilostat_max_abs_mismatch': 2.43, 'ilostat_max_year': 2001, 'ilostat_anchors': [827.0, 872.0], 'ilostat_workers_thousands': [21420.56, 22754.436], 'nonfatal_korea_years_count': 17, 'lfs_coverage_1999_pct': 36.6722, 'lfs_coverage_2025_pct': 78.7869, 'lfs_coverage_rise_pp': 42.114700000000006, 'insured_growth_pct': 6.227082765343206, 'employment_growth_pct': 0.6474180676958818, 'growth_gap_pp': 5.579664697647324, 'coverage_ratio_growth_pct': 5.54377330762168, 'excess_insured_thousands': 1195.195424358364, 'excess_pct': 5.54377330762168, 'identity_max_resid': 4.440892098500626e-16}"
+    },
+    {
+      "id": "V-19",
+      "desc": "prewritten paragraphs clean: whitelist ok, no forbidden hits, required phrases present; words 176/146/45",
+      "ok": true,
+      "detail": "(176, 146, 45)"
+    },
+    {
+      "id": "V-20",
+      "desc": "OEM map 3 statements; cumulative assertions 258 (76+66+61+55)",
+      "ok": true,
+      "detail": "{'U1': 76, 'U2': 66, 'U3': 61, 'U4': 55, 'total': 258}"
+    },
+    {
+      "id": "V-21",
+      "desc": "U4 md 25,343 bytes 8d713c48; json 53,826 bytes 1a408bc3; script 65,005 bytes 88d43990",
+      "ok": true,
+      "detail": "(25343, '8d713c48fc1a', 53826, '1a408bc3ed94', 65005, '88d439906603')"
+    },
+    {
+      "id": "V-22",
+      "desc": "论证链自检.md 33,975 bytes hash 72b48678",
+      "ok": true,
+      "detail": "(33975, '72b48678c369aa7abf17d22c0f0c078c799ace5e7d44d5a5eeeece656695e22e')"
+    },
+    {
+      "id": "V-23",
+      "desc": "AI使用记录.md 17,605 bytes hash 25e3d96f",
+      "ok": true,
+      "detail": "(17605, '25e3d96f7d518e62285fbe2c0e14510d4e3421ed00acdf3e7a8d9b119d10164e')"
+    },
+    {
+      "id": "V-24-新版手册已读",
+      "desc": "论证链自检 contains 新版手册已读（2026-12-30）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-24-一句话贡献",
+      "desc": "论证链自检 contains 一句话贡献",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-24-核心结论—证",
+      "desc": "论证链自检 contains 核心结论—证据表",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-24-假设是否预先",
+      "desc": "论证链自检 contains 假设是否预先锁定",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-24-不利与阴性结",
+      "desc": "论证链自检 contains 不利与阴性结果",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-24-方法复现清单",
+      "desc": "论证链自检 contains 方法复现清单",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-24-反防御性写作",
+      "desc": "论证链自检 contains 反防御性写作五问",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-24-新版手册接入",
+      "desc": "论证链自检 contains 新版手册接入核对",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-24-变更记录",
+      "desc": "论证链自检 contains 变更记录",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-24-8d713c",
+      "desc": "论证链自检 contains 8d713c48",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-24-1a408b",
+      "desc": "论证链自检 contains 1a408bc3",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-24-88d439",
+      "desc": "论证链自检 contains 88d43990",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-24-55 项断言",
+      "desc": "论证链自检 contains 55 项断言",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-24-第③步 U4",
+      "desc": "论证链自检 contains 第③步 U4",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-24-75.9",
+      "desc": "论证链自检 contains 75.9",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-24-5.38",
+      "desc": "论证链自检 contains 5.38",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-24-42.11",
+      "desc": "论证链自检 contains 42.11",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-25-用途",
+      "desc": "AI使用记录 contains 用途",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-25-工具/模型/",
+      "desc": "AI使用记录 contains 工具/模型/版本",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-25-人工核验方式",
+      "desc": "AI使用记录 contains 人工核验方式与结果",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-25-披露声明",
+      "desc": "AI使用记录 contains 披露声明",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-25-责任",
+      "desc": "AI使用记录 contains 责任",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-25-Taylor",
+      "desc": "AI使用记录 contains Taylor & Francis",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-25-DeepSe",
+      "desc": "AI使用记录 contains DeepSeek Harness",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-25-U4 结论强",
+      "desc": "AI使用记录 contains U4 结论强度校准与读者含义",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-25-8d713c",
+      "desc": "AI使用记录 contains 8d713c48",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-25-1a408b",
+      "desc": "AI使用记录 contains 1a408bc3",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-25-55 项断言",
+      "desc": "AI使用记录 contains 55 项断言",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-26-upgr",
+      "desc": "upgrade_U4_claim_calibration_JAS.md has no Chinese double em dash or full-width semicolon",
+      "ok": true,
+      "detail": "(0, 0)"
+    },
+    {
+      "id": "V-27-upgr159",
+      "desc": "upgrade_U4_claim_calibration_JAS.md avoids personal contact token 159",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-27-upgr314",
+      "desc": "upgrade_U4_claim_calibration_JAS.md avoids personal contact token 314",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-26-论证链自",
+      "desc": "论证链自检.md has no Chinese double em dash or full-width semicolon",
+      "ok": true,
+      "detail": "(0, 0)"
+    },
+    {
+      "id": "V-27-论证链自159",
+      "desc": "论证链自检.md avoids personal contact token 159",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-27-论证链自314",
+      "desc": "论证链自检.md avoids personal contact token 314",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-26-AI使用",
+      "desc": "AI使用记录.md has no Chinese double em dash or full-width semicolon",
+      "ok": true,
+      "detail": "(0, 0)"
+    },
+    {
+      "id": "V-27-AI使用159",
+      "desc": "AI使用记录.md avoids personal contact token 159",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-27-AI使用314",
+      "desc": "AI使用记录.md avoids personal contact token 314",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-30-U4_claim",
+      "desc": "U4_claim writing_check passed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-31-U4_claim",
+      "desc": "U4_claim gate_text FAIL 0 WARN 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-32-U4_claim",
+      "desc": "U4_claim writing-gate PASS with AI rate 54.0 and 防御性命中: 0",
+      "ok": true,
+      "detail": "['- AI 率: 54.0（low）', '- 防御性命中: 0    AI 腔命中: 0', '- 判定: **PASS** —— 无阻断项、无警告项', '## 段落 AI 率']"
+    },
+    {
+      "id": "V-30-R07_u4_argument_chain",
+      "desc": "R07_u4_argument_chain writing_check passed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-31-R07_u4_argument_chain",
+      "desc": "R07_u4_argument_chain gate_text FAIL 0 WARN 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-32-R07_u4_argument_chain",
+      "desc": "R07_u4_argument_chain writing-gate PASS with AI rate 49.4 and 防御性命中: 3",
+      "ok": true,
+      "detail": "['- AI 率: 49.4（low）', '- 防御性命中: 3    AI 腔命中: 0', '- 判定: **PASS** —— 无阻断项、无警告项', '## 段落 AI 率']"
+    },
+    {
+      "id": "V-30-R07_u4_ai_record",
+      "desc": "R07_u4_ai_record writing_check passed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-31-R07_u4_ai_record",
+      "desc": "R07_u4_ai_record gate_text FAIL 0 WARN 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-32-R07_u4_ai_record",
+      "desc": "R07_u4_ai_record writing-gate PASS with AI rate 53.1 and 防御性命中: 0",
+      "ok": true,
+      "detail": "['- AI 率: 53.1（low）', '- 防御性命中: 0    AI 腔命中: 0', '- 判定: **PASS** —— 无阻断项、无警告项', '## 段落 AI 率']"
+    },
+    {
+      "id": "V-40",
+      "desc": "task pool has exactly one 02:55 R-07 U4 bullet starting with new-manual-read note",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "id": "V-41",
+      "desc": "lane progress has exactly one 02:55 line starting with new-manual-read note",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "id": "V-42",
+      "desc": "progress and task pool both mention U4 hashes and gate results",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-50",
+      "desc": "no locked entry targets Journal of Applied Statistics",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "id": "V-51",
+      "desc": "oemed-2026-111700 is released",
+      "ok": true,
+      "detail": "['released']"
+    }
+  ]
+}

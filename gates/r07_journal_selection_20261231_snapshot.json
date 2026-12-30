@@ -1,0 +1,279 @@
+{
+  "record": "R-07 journal re-selection snapshot (退稿处理车道 R-07 第②步三问定刊)",
+  "date": "2026-12-31",
+  "time_local": "02:30-03:00",
+  "new_handbook_read": "新版手册已读（2026-12-30）：已完整重读 00_运行手册.md 第十节与第十二节及 论文逻辑与AI使用自检_20261230.md",
+  "manuscript": {
+    "path": "论文流水线/阶段3-B-韩国工作事故统计测量审计/Manuscript_draft_v0.6.md",
+    "lines": 249,
+    "bytes": 36528,
+    "sha256": "97e8f5f1187ae7c56d97ad527cd2eebabd1c7402fc6d32edc08e14a658ed4696",
+    "body_words": 3726,
+    "abstract_words": 279,
+    "keywords": 3,
+    "tables": 2,
+    "figures": 3,
+    "references": 16,
+    "title": "Denominators, definitional breaks and internal consistency of South Korea's national work accident statistics, 1998-2025: a measurement audit"
+  },
+  "original_submission": {
+    "journal": "Occupational and Environmental Medicine",
+    "ref": "oemed-2026-111700",
+    "rejected_at_local": "2026-12-30T21:37:05+08:00",
+    "decision": "sent out for review and discussed by the editors ... not to publish it ... reviewers' comments and ... scientific content and reader interest relative to other contributions ... decline over 85%",
+    "root_cause_class": "H（外审后拒，科学内容与读者兴趣优先度，无具体审稿意见原文）"
+  },
+  "lock_snapshot": {
+    "file": "_ops/submission-locks.json",
+    "updated": "2026-12-31T02:09:10",
+    "sha256": "0a33c87783ff88c6ba0f2d59c13776d8b46f64ee8d9191bc36f1777b81584559",
+    "total": 85,
+    "locked": 68,
+    "released": 17,
+    "oemed_2026_111700": {
+      "state": "released",
+      "released_at": "2026-12-30T21:37:05"
+    },
+    "jose_260298881": {
+      "state": "released",
+      "released_at": "2026-12-31T00:17:01",
+      "reason": "撤稿（作者 2026-12-31 指示，稿号 260298881）"
+    },
+    "annals_AEP_D_26_02449": {
+      "state": "released",
+      "released_at": "2026-12-31T00:17:01",
+      "reason": "撤稿（作者 2026-12-31 指示，稿号 AEP-D-26-02449）"
+    },
+    "jos_JOS_2026_0358": {
+      "state": "locked",
+      "locked_at": "2026-12-31T02:09:10"
+    },
+    "work_WOR_26_1516": {
+      "state": "locked",
+      "locked_at": "2026-12-30T21:42:00"
+    },
+    "medicine_MD_D_26_19904": {
+      "state": "locked",
+      "locked_at": "2026-12-31T01:51:00"
+    }
+  },
+  "ledger_snapshot": {
+    "file": "投稿台账.md",
+    "lines": 1639
+  },
+  "candidate_locks": {
+    "International Journal of Occupational Safety and Ergonomics": {
+      "locked": 0,
+      "released": 1,
+      "ledger_actual_submission_hits": 1
+    },
+    "Journal of Applied Statistics": {
+      "locked": 0,
+      "released": 0,
+      "ledger_actual_submission_hits": 0
+    },
+    "International Journal of Injury Control and Safety Promotion": {
+      "locked": 0,
+      "released": 0,
+      "ledger_actual_submission_hits": 0
+    }
+  },
+  "tiers": {
+    "first": {
+      "journal": "Journal of Applied Statistics",
+      "abbrev": "JAS",
+      "publisher": "Taylor & Francis (Routledge)",
+      "issn": "0266-4763",
+      "eissn": "1360-0532",
+      "indexing": "SCIE",
+      "jif_2025": 1.1,
+      "jif_5y": 1.7,
+      "jcr": "Q3 (STATISTICS & PROBABILITY 100/170, 二手)",
+      "cas_2025": "数学 4 区",
+      "cas_new_2026": "数学 4 区",
+      "acceptance_rate": "14% (T&F 官网 2026-12-30)",
+      "speed": "9 days avg submission to first decision, 101 days first post-review decision, 21 days acceptance to online (T&F 官网 2026-12-30)",
+      "apc": "subscription route 0 APC, Open Select optional",
+      "scope_quotes": [
+        "Journal of Applied Statistics is a world-leading journal which provides a forum for communication among statisticians and practitioners for judicious application of statistical principles and innovations of statistical methodology motivated by current and important real-world examples across a wide range of disciplines, including, but not limited to: biological and biomedical sciences, business, economics, management and finance, computer science and information technology, data science, ecology, education, engineering, genetics and genomics, medicine and related disciplines, operations research, social sciences.",
+        "The editorial policy is to publish rigorous, clear and accessible papers on methods developed for real-life statistical problems, and which are anticipated to have a broad scientific impact. Purely theoretical papers are avoided but those on theoretical developments which clearly exhibit concrete applied potential may be considered. Papers demonstrating creative development of statistical techniques based on a true challenge in a subject area are strongly encouraged."
+      ],
+      "sources": [
+        "https://www.tandfonline.com/journals/cjas20/about-this-journal",
+        "期刊登记表.md 第 287 行 2026-12-30 记录"
+      ],
+      "hard_rules": {
+        "abstract": "unstructured <=200 words",
+        "pages": "<=20 pages",
+        "keywords": "<=6",
+        "references": "T&F style; verify at submission",
+        "ai_policy": "T&F generative AI policy, disclose and author responsible",
+        "apc": "0 APC (subscription route)"
+      },
+      "coordination_note": "R-06 在 Journal of Official Statistics 在审（JOS-2026-0358，locked 02:09:10），JAS 为 R-06 备选但当前 0 locked 0 ledger；若 R-06 退稿后转投 JAS，则两稿按先投先锁协调，不并投。"
+    },
+    "backup": {
+      "journal": "International Journal of Occupational Safety and Ergonomics",
+      "abbrev": "JOSE",
+      "publisher": "Taylor & Francis (on behalf of CIOP-PIB)",
+      "issn": "1080-3548",
+      "eissn": "2376-9130",
+      "indexing": "SSCI 确认；SCIE 口径不一（LetPub、xueshu、Peeref 列 SCIE+SSCI，T&F 列 SSCI、Medline、Scopus，AI4Paper、cqvip 与 UEFISCDI JCR 2025 名单只列 SSCI），按待 Clarivate 复核处理",
+      "jif_2025": 1.8,
+      "jif_5y": 2.4,
+      "jcr": "Q3 (SSCI Ergonomics 18/24, PEOH 273/443)",
+      "cas_2025": "医学 4 区",
+      "cas_new_2026": "医学 3 区",
+      "acceptance_rate": "20% (T&F 官网 2026-12-30)",
+      "speed": "17 days first decision, 93 days first post-review decision, 24 days acceptance to online (T&F 官网 2026-12-30)",
+      "apc": "subscription route 0 APC, hybrid Open Select optional",
+      "scope_quotes": [
+        "The International Journal of Occupational Safety and Ergonomics (JOSE) is a refereed interdisciplinary quarterly journal. Published since 1995, its paramount aim has always been to create a platform for presenting results of research in ergonomics and workplace health promotion relevant for the diverse, yet increasingly globalizing world.",
+        "We are interested in showing how the same problems are studied and solved in different parts of the world and how the same methods can produce different results. Comparing those problems and views, in their diversity, helps perceive them in a wider context, in a global perspective.",
+        "Subjects covered by this journal include: Accidents, ... Health & Safety at Work and Work-Design – Ergonomics."
+      ],
+      "sources": [
+        "https://www.tandfonline.com/journals/tose20/about-this-journal",
+        "https://www.tandfonline.com/action/authorSubmission?show=instructions&journalCode=tose20",
+        "期刊登记表.md 第 241 行 2026-12-30 记录"
+      ],
+      "hard_rules": {
+        "article_types": [
+          "Research Article",
+          "Data Note"
+        ],
+        "word_limit": 8000,
+        "abstract": "unstructured <=150 words or structured <=200 words (purpose, materials and methods, results, conclusions)",
+        "keywords": "3-8",
+        "references": "T&F standard NLM",
+        "line_numbers": "continuous",
+        "review": "double anonymized, at least two reviewers",
+        "declarations": "CRediT, Funding, Disclosure statement, Declaration of generative AI use, Data sharing policy, image alt text",
+        "apc": "0 APC (subscription route)"
+      },
+      "coordination_note": "R-03 原投 JOSE 稿 260298881 于 2026-12-31 00:17:01 撤稿并 release 锁，期刊确认待回，按 00:10 注记将按新署名重新投稿。当前锁文件 0 locked，本稿按三问列首选；若 R-03 重投占用 JOSE，则 R-07 启用备选，同刊不并投。"
+    },
+    "fallback": {
+      "journal": "International Journal of Injury Control and Safety Promotion",
+      "abbrev": "ICSP",
+      "publisher": "Taylor & Francis (on behalf of CIOP-PIB)",
+      "issn": "1745-7300",
+      "eissn": "1745-7319",
+      "indexing": "SSCI (按 SSCI 记，SCIE 口径不一待 Clarivate 复核)",
+      "jif_2025": 2.7,
+      "jif_5y": 2.9,
+      "jcr": "Q2 (PEOH 160/445 per UEFISCDI JCR 2025)",
+      "cas_2025": "医学 4 区",
+      "cas_new_2026": "医学 3 区",
+      "acceptance_rate": "17% (T&F 官网 2026-12-30)",
+      "speed": "28 days median first decision, 50 days first post-review decision, 14 days acceptance to online (T&F 官网 2026-12-30)",
+      "apc": "subscription route 0 APC, Open Select optional",
+      "scope_quotes": [
+        "International Journal of Injury Control and Safety Promotion (ICSP) publishes high quality original articles, reviews and short communications. The Journal will be of interest to researchers and practitioners in all fields of injury control, including prevention, acute care and rehabilitation.",
+        "Specifically, this journal will publish articles that for each type of injury: describe the problem; analyse the causes and risk factors; discuss the design and evaluation of solutions; describe the implementation of effective programs and policies.",
+        "ICSP encompasses all causes of fatal and non-fatal injury, including injuries related to but not limited to: transport; school and work; home and leisure activities; sport; violence and assault."
+      ],
+      "sources": [
+        "https://www.tandfonline.com/journals/nics20/about-this-journal",
+        "期刊登记表.md 第 297 行 2026-12-30 记录"
+      ],
+      "hard_rules": {
+        "article_types": "original articles, reviews, short communications",
+        "word_limit": "no fixed word limit, state word count",
+        "abstract": "unstructured 150 words",
+        "keywords": "3-6",
+        "references": "APA",
+        "spelling": "British -ize, single quotes",
+        "review": "single anonymized, two independent reviewers after editorial screening",
+        "declarations": "Funding, Disclosure statement, Declaration of generative AI use, Data availability"
+      }
+    }
+  },
+  "self_citations": {
+    "JOSE": [
+      {
+        "doi": "10.1080/10803548.2021.1900503",
+        "cite": "Olcay ZF, Sakalli AE, Temur S, Yazici A. Int J Occup Saf Ergon. 2021;28(3):1522-1532."
+      },
+      {
+        "doi": "10.1080/10803548.2022.2157545",
+        "cite": "Izci FB, Gokyay O, Barlas B. Int J Occup Saf Ergon. 2023;30(1):33-40."
+      },
+      {
+        "doi": "10.1080/10803548.2025.2454152",
+        "cite": "Ronconi L, Anchorena J, Paz J. Int J Occup Saf Ergon. 2025;31(2):560-567."
+      },
+      {
+        "doi": "10.1080/10803548.2025.2480942",
+        "cite": "Goyal S, Singh SK, Bhunia H. Int J Occup Saf Ergon. 2025;31(4):1166-1177."
+      }
+    ],
+    "JAS": [
+      {
+        "doi": "10.1080/02664763.2021.1922615",
+        "cite": "Xu H, Li X, Grannis S. J Appl Stat. 2022;49(11):2789-2804."
+      },
+      {
+        "doi": "10.1080/02664763.2023.2179567",
+        "cite": "Diop ML, Kengne W. J Appl Stat. 2024;51(6):1131-1150."
+      },
+      {
+        "doi": "10.1080/02664763.2026.2646574",
+        "cite": "Yang Y, Vu C, Potgieter CJ, Wang X, Kamata A. J Appl Stat. 2026; Online first:1-22."
+      }
+    ],
+    "ICSP": [
+      {
+        "doi": "10.1080/17457300.2015.1088038",
+        "cite": "Ghahramani A, Summala H. Int J Inj Contr Saf Promot. 2017;24(1):78-83."
+      },
+      {
+        "doi": "10.1080/17457300.2025.2568563",
+        "cite": "Liu L, Qin S. Int J Inj Contr Saf Promot. 2026;33(1):18-33."
+      },
+      {
+        "doi": "10.1080/17457300.2014.992353",
+        "cite": "Mitchell RJ, Grzebieta R, Rechnitzer G. Int J Inj Contr Saf Promot. 2016;23(3):255-263."
+      },
+      {
+        "doi": "10.1080/17457300.2018.1431944",
+        "cite": "Duric P, Diaconu K, O'May F, Rybovic J, Stevenson M. Int J Inj Contr Saf Promot. 2018;25(4):378-386."
+      }
+    ],
+    "verification": {
+      "cite_batch": "11/11 ok",
+      "retraction_watch": "11 DOI 0 changed",
+      "retraction_check": "11/11 clear (clear only means no registered notice)"
+    }
+  },
+  "excluded": {
+    "Journal of Official Statistics": "1 locked (R-06 JOS-2026-0358, 2026-12-31T02:09:10)",
+    "WORK": "1 locked (round-028 Germany DGUV WOR-26-1516)",
+    "Medicine (Baltimore)": "1 locked (round-028 Belgium MD-D-26-19904, 2026-12-31T01:51)",
+    "Annals of Epidemiology": "0 locked 1 released (R-05 withdrawn 00:17, awaiting journal confirmation for resubmission; reserved)",
+    "Occupational and Environmental Medicine": "rejected R-07 2026-12-30 and THOR R-02 2026-12-28, same genre",
+    "Journal of Occupational and Environmental Medicine": "rejected R-05 2026-12-29 on reader priority",
+    "Journal of Public Health": "rejected R-06 2026-12-30 on originality/global impact/public health practice",
+    "Safety Science": "rejected R-03 2026-12-29 for lack of novelty and premature",
+    "Workplace Health & Safety": "author guidelines forbid generative AI (2026-12-30 direct read)",
+    "Journal of Occupational Medicine and Toxicology": "reserved round-025, Springer Nature portal 404",
+    "BMC Public Health": "reserved round-024, author rejected APC",
+    "Injury Epidemiology": "R-01 external portal block",
+    "Archives of Environmental & Occupational Health": "acceptance 9%, post-review first decision 204 days",
+    "Journal of Occupational and Environmental Hygiene": "Q4, exposure hygiene scope",
+    "Asia-Pacific Journal of Public Health": "SCIE+SSCI, JIF 0.9 Q4, acceptance ~16-18%, first decision ~77 days, USD 25 submission fee, scope regional public health; not listed in three tiers, re-evaluate only if all three tiers unavailable",
+    "Population Health Metrics": "SSCI, APC GBP 2,190 / USD 2,890, acceptance not published; not listed",
+    "Journal of Public Health Management and Practice": "SSCI, 0 APC, practice-based scope, acceptance/speed not published; not listed",
+    "BMC Medical Research Methodology": "SCIE, APC, methods-focused; not listed",
+    "Statistical Journal of the IAOS": "ESCI-only per LetPub / not in JCR, not eligible",
+    "Journal of Survey Statistics and Methodology": "OUP official indexing lists ESCI only; not eligible",
+    "Chinese journals": "paused until fund number (2026-12-28 user order)"
+  },
+  "documents_written": [
+    "论文流水线/阶段3-B-韩国工作事故统计测量审计/目标刊推荐_改投_JAS_20261231.md",
+    "期刊登记表.md (appended R-07 note)",
+    "论文流水线/退稿处理任务池.md (R-07 step ② note)",
+    "论文流水线/退稿处理车道进度.md (appended line)"
+  ],
+  "boundaries": "未改 Manuscript_draft_v0.6.md、其他稿件、原始数据与阶段 2 结果、STROBE、图件、公开仓库、投稿锁与投稿台账、A 车道文件与 PROGRESS.md；未投稿未上锁；R-07 保持未完成。"
+}

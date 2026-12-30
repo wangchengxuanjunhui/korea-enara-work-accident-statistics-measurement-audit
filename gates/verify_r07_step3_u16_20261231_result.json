@@ -1,0 +1,188 @@
+{
+  "unit": "R-07 step 3 U16 v1.3 STROBE and supplementary tables rebuild independent verification (2026-12-31)",
+  "generated_at": "2026-12-31",
+  "artifacts": {
+    "manuscript": {
+      "file": "Manuscript_en_v1_3_JAS.md",
+      "bytes": 54934,
+      "sha256": "6640bd3210ce6e3b12eec51114144cc0bbfae488edaa38e2ecced0748eded55c"
+    },
+    "strobe": {
+      "file": "STROBE_checklist_en_v1_3_JAS.md",
+      "bytes": 15530,
+      "sha256": "89669989aab31d5552a74664aee46675d6f4ace39b59aeadce7f9bc6a6d436cc"
+    },
+    "supplementary": {
+      "file": "Supplementary_Tables_S1_S6_Korea_JAS_v1_3.md",
+      "bytes": 27989,
+      "sha256": "ffc33f37ea135e9c75e1fed7fb6f87161f0dd3346925322a5a715ff1677ab95b"
+    },
+    "u16_summary": {
+      "file": "upgrade_U16_strobe_supp_v1_3_JAS.md",
+      "bytes": 3053,
+      "sha256": "32c67a700c4064cae1e30fecef7530fbb8f43aa987dda5684e38294bc9b065dd"
+    },
+    "argument_chain": {
+      "file": "论证链自检.md",
+      "bytes": 85423,
+      "sha256": "1722ca8f8c5e8e96da2a89eb21ea74833e0311118c45397941a8d5b5faea4a9c"
+    },
+    "ai_record": {
+      "file": "AI使用记录.md",
+      "bytes": 39725,
+      "sha256": "4efee5fb7decf69c61ddb20e809033074b676aa0c537db8bc11b0f757b91b18a"
+    }
+  },
+  "assertions": {
+    "total": 24,
+    "passed": 24,
+    "failed": 0
+  },
+  "checks": [
+    {
+      "id": "M-01",
+      "desc": "v1.3 manuscript unchanged 319 lines 54,934 bytes sha 6640bd32",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "M-02",
+      "desc": "v1.2 manuscript unchanged 54,620 bytes sha 1daebc32",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "B-01",
+      "desc": "build result PASS 115/115 failed 0",
+      "ok": true,
+      "detail": "{'total': 115, 'passed': 115, 'failed': 0}"
+    },
+    {
+      "id": "B-02",
+      "desc": "build result manuscript entry 319 lines 54,934 bytes sha 6640bd32",
+      "ok": true,
+      "detail": "{'file': 'Manuscript_en_v1_3_JAS.md', 'lines': 319, 'bytes': 54934, 'sha256': '6640bd3210ce6e3b12eec51114144cc0bbfae488edaa38e2ecced0748eded55c'}"
+    },
+    {
+      "id": "B-03",
+      "desc": "build script exists and V13 assertions present in result",
+      "ok": true,
+      "detail": "7"
+    },
+    {
+      "id": "S-01",
+      "desc": "STROBE v1.3 exists 15,530 bytes sha 89669989",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "S-02",
+      "desc": "STROBE v1.3 has 34 rows 33 Reported 1 N/A and v1.3 pointer",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "S-03",
+      "desc": "STROBE v1.3 keeps 182 abstract words and current SHA-256",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "S-04",
+      "desc": "STROBE v1.3 line anchors all within 1..319",
+      "ok": true,
+      "detail": "(79, 1, 307)"
+    },
+    {
+      "id": "P-01",
+      "desc": "Supplementary v1.3 exists 27,989 bytes sha ffc33f37",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "P-02",
+      "desc": "Supplementary v1.3 header points to v1.3 and no v1.2 pointer remains",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "P-03",
+      "desc": "Supplementary v1.3 keeps all six tables and key values",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "D-01",
+      "desc": "U16 summary exists 3,053 bytes sha 32c67a70",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "D-02",
+      "desc": "summary carries 新版手册已读 and U16 facts",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "R-01",
+      "desc": "论证链自检 U16 note appended with 新版手册已读 and no full-width semicolon",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "R-02",
+      "desc": "AI使用记录 U16 note appended",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "E-01",
+      "desc": "lane progress has U16 entry starting with 新版手册已读（2026-12-30）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "E-02",
+      "desc": "task pool has U16 sub-bullet under R-07",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "E-03",
+      "desc": "U16 sub-bullet follows U15 sub-bullet and R-07 stays open",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "G-01",
+      "desc": "U16 gate logs exist for STROBE, supplementary, summary, argument chain and AI record",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "G-02",
+      "desc": "gate_text reports FAIL 0 / WARN 0 on all three new docs",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "G-03",
+      "desc": "paper quality gate PASS 100/100 and correspondence gate PASS",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "U-01",
+      "desc": "v1.1, v1 and v0.6 manuscripts unchanged",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "U-02",
+      "desc": "STROBE v1.2, Supplementary v1.2 and Gate A v1.2 proof unchanged",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "status": "PASS"
+}

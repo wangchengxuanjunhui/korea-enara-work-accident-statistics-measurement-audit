@@ -1,0 +1,1019 @@
+{
+  "unit": "R-07 step 3 U2 external official benchmark (JAS)",
+  "generated_at": "2026-12-31",
+  "status": "PASS",
+  "assertions": {
+    "total": 66,
+    "passed": 66,
+    "failed": 0,
+    "log": [
+      {
+        "id": "IN-INJ_FATL_S",
+        "desc": "ilostat INJ_FATL_SEX_MIG_NB_A frozen hash matches manifest",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "id": "IN-INJ_FATL_S",
+        "desc": "ilostat INJ_FATL_SEX_MIG_RT_A frozen hash matches manifest",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "id": "IN-INJ_NFTL_S",
+        "desc": "ilostat INJ_NFTL_SEX_MIG_NB_A frozen hash matches manifest",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "id": "IN-INJ_NFTL_S",
+        "desc": "ilostat INJ_NFTL_SEX_MIG_RT_A frozen hash matches manifest",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "id": "IN-INJ_WORK_S",
+        "desc": "ilostat INJ_WORK_SEX_MIG_NB_A frozen hash matches manifest",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "id": "IN-EMP_TEMP_S",
+        "desc": "ilostat EMP_TEMP_SEX_AGE_NB_A frozen hash matches manifest",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "id": "IN-V06",
+        "desc": "v0.6 unchanged",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "id": "IN-S2",
+        "desc": "stage2 results unchanged",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "id": "IN-PANEL",
+        "desc": "annual panel unchanged",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "id": "SRC-1",
+        "desc": "ILOSTAT fatal series source is ADM-IR",
+        "ok": true,
+        "detail": "['ADM-IR - Occupational Accidents and Injuries Records']"
+      },
+      {
+        "id": "SRC-2",
+        "desc": "ILOSTAT employment source is LFS Economically Active Population Survey",
+        "ok": true,
+        "detail": "['LFS - Economically Active Population Survey']"
+      },
+      {
+        "id": "SRC-3",
+        "desc": "2025 ILOSTAT note states insured persons and end of year",
+        "ok": true,
+        "detail": "Data reference period: End of the year | Reference group coverage: Insured persons"
+      },
+      {
+        "id": "B1-1",
+        "desc": "1998 missing in ILOSTAT, comparison covers 1999-2025 27 years",
+        "ok": true,
+        "detail": "27"
+      },
+      {
+        "id": "B1-2",
+        "desc": "19 of 27 years within 0.05 per 100000 rounding tolerance",
+        "ok": true,
+        "detail": "[2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]"
+      },
+      {
+        "id": "B1-3",
+        "desc": "all consistent years are 2007-2025",
+        "ok": true,
+        "detail": "[2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]"
+      },
+      {
+        "id": "B1-4",
+        "desc": "all mismatching years are 1999-2006",
+        "ok": true,
+        "detail": "[1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006]"
+      },
+      {
+        "id": "B1-5",
+        "desc": "largest mismatch is 2001 -2.43 per 100000",
+        "ok": true,
+        "detail": "{'year': 2001, 'fatal_10k_1514': 1.47, 'x10': 14.7, 'ilostat_rate': 12.27, 'diff_per_100k': -2.43, 'within_rounding': False}"
+      },
+      {
+        "id": "B1-6",
+        "desc": "smallest mismatch exceeds 0.62 per 100000",
+        "ok": true,
+        "detail": "0.62"
+      },
+      {
+        "id": "B1-7",
+        "desc": "2024 ILOSTAT 3.86 vs printed 3.90 and recomputed 3.861",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "id": "B1-8",
+        "desc": "2025 ILOSTAT 3.83 vs printed 3.80 and recomputed 3.832",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "id": "B1-9",
+        "desc": "ILOSTAT fatal cases 2024=827 and 2025=872 match 2025 annual report",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "id": "B1-10",
+        "desc": "ILOSTAT worker 2025 22,754.436 thousand equals published total 22,754,436",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "id": "B1-11",
+        "desc": "ILOSTAT worker 2024 21,420.560 thousand equals published total 21,420,560",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "id": "B1-12",
+        "desc": "ILOSTAT worker 2017 18,560.142 matches annual report 18,560,142",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "id": "B1-13",
+        "desc": "ILOSTAT worker 2002 10,571.279 matches 2002 report 10,571,279",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "id": "B1-14",
+        "desc": "ILOSTAT rate equals cases/workers within 0.005 for all 24 worker years",
+        "ok": true,
+        "detail": "0.004729"
+      },
+      {
+        "id": "B1-15",
+        "desc": "ILOSTAT worker series missing 2018-2020 three years",
+        "ok": true,
+        "detail": "[2018, 2019, 2020]"
+      },
+      {
+        "id": "B1-16",
+        "desc": "non-fatal indicators have Korea data only 1977-1993",
+        "ok": true,
+        "detail": "[1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993]"
+      },
+      {
+        "id": "B1-17",
+        "desc": "no non-fatal Korea observations 1998-2025",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "id": "B2-1",
+        "desc": "coverage computed for 24 years",
+        "ok": true,
+        "detail": "24"
+      },
+      {
+        "id": "B2-2",
+        "desc": "coverage 1999 36.67",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "id": "B2-3",
+        "desc": "coverage 2017 69.08",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "id": "B2-4",
+        "desc": "coverage 2024 74.65",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "id": "B2-5",
+        "desc": "coverage 2025 78.79",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "id": "B2-6",
+        "desc": "coverage rises 42.11 pp 1999-2025",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "id": "B2-7",
+        "desc": "coverage rises 9.71 pp 2017-2025",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "id": "B2-8",
+        "desc": "coverage rises 4.14 pp 2024-2025",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "id": "B2-9",
+        "desc": "insured growth 2024-2025 6.23%",
+        "ok": true,
+        "detail": "6.227082765343206"
+      },
+      {
+        "id": "B2-10",
+        "desc": "LFS employment growth 2024-2025 0.65%",
+        "ok": true,
+        "detail": "0.6474180676958818"
+      },
+      {
+        "id": "B2-11",
+        "desc": "multiplicative identity (1+ins)=(1+emp)(1+cov) within 1e-12",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "id": "B2-12",
+        "desc": "coverage-ratio growth 5.54%",
+        "ok": true,
+        "detail": "5.54377330762168"
+      },
+      {
+        "id": "B2-13",
+        "desc": "log decomposition residual < 1e-12",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "id": "B2-14",
+        "desc": "log shares: employment 0.65 pp of 6.04 log growth, coverage 5.40 pp",
+        "ok": true,
+        "detail": "(0.645331318741306, 5.395559374393961)"
+      },
+      {
+        "id": "B2-15",
+        "desc": "implied 2025 insured at 2024 coverage 21,559.241 thousand",
+        "ok": true,
+        "detail": "21559.240575641637"
+      },
+      {
+        "id": "B2-16",
+        "desc": "excess insured 1,195.195 thousand (+5.54%)",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "id": "B2-17",
+        "desc": "1999-2025 insured +205.79% vs LFS employed +42.33%",
+        "ok": true,
+        "detail": "(205.79151637647897, 42.334000295697585)"
+      },
+      {
+        "id": "B2-18",
+        "desc": "2017-2025 insured +22.60% vs LFS employed +7.49%",
+        "ok": true,
+        "detail": "(22.598393913150016, 7.492726345833978)"
+      },
+      {
+        "id": "B3-1",
+        "desc": "official injury rate 2024 0.6665% and 2025 0.6466%",
+        "ok": true,
+        "detail": "(0.6665138539795412, 0.6465991949877378)"
+      },
+      {
+        "id": "B3-2",
+        "desc": "official change -2.99%",
+        "ok": true,
+        "detail": "-2.9878837285825965"
+      },
+      {
+        "id": "B3-3",
+        "desc": "LFS injury rate 2024 0.4975% and 2025 0.5094%",
+        "ok": true,
+        "detail": "(0.4975429003596209, 0.5094354099748374)"
+      },
+      {
+        "id": "B3-4",
+        "desc": "LFS injury rate change +2.39% and sign reversal vs official",
+        "ok": true,
+        "detail": "2.3902480784311564"
+      },
+      {
+        "id": "B3-5",
+        "desc": "gap between changes 5.38 pp",
+        "ok": true,
+        "detail": "5.378131807013753"
+      },
+      {
+        "id": "B3-6",
+        "desc": "victims +3.05% equals LFS rate growth 2.39% times employment growth 0.65%",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "id": "B3-7",
+        "desc": "printed ILOSTAT fatal rate change -0.78%",
+        "ok": true,
+        "detail": "-0.7772020725388518"
+      },
+      {
+        "id": "B3-8",
+        "desc": "exact fatal rate 2024 3.8608 and 2025 3.8322 per 100000",
+        "ok": true,
+        "detail": "(3.8607767490672513, 3.8322197922198558)"
+      },
+      {
+        "id": "B3-9",
+        "desc": "LFS fatal rate 2024 2.8820 and 2025 3.0193 per 100000",
+        "ok": true,
+        "detail": "(2.8820137044456264, 3.01928687214068)"
+      },
+      {
+        "id": "B3-10",
+        "desc": "LFS fatal rate change +4.76% and sign reversal vs official -0.78%",
+        "ok": true,
+        "detail": "4.763099061024723"
+      },
+      {
+        "id": "B4-1",
+        "desc": "1999-2025 official -79.82% vs LFS -56.61%",
+        "ok": true,
+        "detail": "(-79.82086406743942, -56.61165019645429)"
+      },
+      {
+        "id": "B4-2",
+        "desc": "1999-2025 gap 23.21 pp",
+        "ok": true,
+        "detail": "23.209213870985124"
+      },
+      {
+        "id": "B4-3",
+        "desc": "2017-2025 official -26.20% vs LFS -15.85%",
+        "ok": true,
+        "detail": "(-26.20423892100193, -15.848788461978147)"
+      },
+      {
+        "id": "B4-4",
+        "desc": "2017-2025 gap 10.36 pp",
+        "ok": true,
+        "detail": "10.355450459023784"
+      },
+      {
+        "id": "B4-5",
+        "desc": "2021-2025 official -10.30% vs LFS -0.09%",
+        "ok": true,
+        "detail": "(-10.304449648711934, -0.08427106257493655)"
+      },
+      {
+        "id": "B5-1",
+        "desc": "identity official/LFS rate = employed/insured exact within 1e-12 for 24 years",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "id": "B5-2",
+        "desc": "2025 rate ratio 1.269247 and 1/coverage 1.269247",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "id": "B5-3",
+        "desc": "2025 rate level ratio printed 3.83/3.0193=1.2685 vs exact 1.2692 within rounding",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "id": "B6-1",
+        "desc": "ILOSTAT 2025 worker uses total-table denominator 22,754,436 not component sum 22,597,776",
+        "ok": true,
+        "detail": ""
+      }
+    ]
+  },
+  "inputs": {
+    "manuscript_v0.6": {
+      "file": "Manuscript_draft_v0.6.md",
+      "bytes": 36528,
+      "sha256": "97e8f5f1187ae7c56d97ad527cd2eebabd1c7402fc6d32edc08e14a658ed4696"
+    },
+    "stage2_results": {
+      "file": "stage2_kr_results.json",
+      "bytes": 14426,
+      "sha256": "1516cc86d57a6868d9c28d80311830867d6ec78d8d6cba27d431ceff14d998b2"
+    },
+    "annual_panel": {
+      "file": "kr_annual_1998_2025_panel.csv",
+      "bytes": 27305,
+      "sha256": "5411b82266dba353d7f594bfa0fd22e5788955230930ca4b5d6402255e640aea"
+    },
+    "ilostat_manifest": {
+      "file": "ilostat_r07_manifest.json",
+      "bytes": 2962,
+      "sha256": "48fc443e7453360c4b05956fd235cd849d55cd66e9a30011c7b59cf2e3f53d02"
+    },
+    "ilostat_files": {
+      "INJ_FATL_SEX_MIG_NB_A": {
+        "file": "INJ_FATL_SEX_MIG_NB_A_KOR.csv",
+        "bytes": 70928,
+        "sha256": "cca1e5d17d4925f5ab23bfe4ab5fe52ad27e154240fed436ad8e4820de557c83",
+        "url": "https://rplumber.ilo.org/data/indicator/?id=INJ_FATL_SEX_MIG_NB_A&type=label&format=.csv&ref_area=KOR"
+      },
+      "INJ_FATL_SEX_MIG_RT_A": {
+        "file": "INJ_FATL_SEX_MIG_RT_A_KOR.csv",
+        "bytes": 14694,
+        "sha256": "2a594bf14debc3683bd80d9626aa810f39b2d61f9848e2187b295bde09217955",
+        "url": "https://rplumber.ilo.org/data/indicator/?id=INJ_FATL_SEX_MIG_RT_A&type=label&format=.csv&ref_area=KOR"
+      },
+      "INJ_NFTL_SEX_MIG_NB_A": {
+        "file": "INJ_NFTL_SEX_MIG_NB_A_KOR.csv",
+        "bytes": 4727,
+        "sha256": "5521aff3daae450301c2a4f035cea08dcc8fdf9c8e247fefcda5b696fef91f04",
+        "url": "https://rplumber.ilo.org/data/indicator/?id=INJ_NFTL_SEX_MIG_NB_A&type=label&format=.csv&ref_area=KOR"
+      },
+      "INJ_NFTL_SEX_MIG_RT_A": {
+        "file": "INJ_NFTL_SEX_MIG_RT_A_KOR.csv",
+        "bytes": 4929,
+        "sha256": "94751ce222371a441b8abd60273aef0abcf89e1eef7f581aecfa85bbc167ed09",
+        "url": "https://rplumber.ilo.org/data/indicator/?id=INJ_NFTL_SEX_MIG_RT_A&type=label&format=.csv&ref_area=KOR"
+      },
+      "INJ_WORK_SEX_MIG_NB_A": {
+        "file": "INJ_WORK_SEX_MIG_NB_A_KOR.csv",
+        "bytes": 13243,
+        "sha256": "4d2fbd633b6e38894c5c08e05b0e750fe1fd037d1305c58f1f2be783800a5056",
+        "url": "https://rplumber.ilo.org/data/indicator/?id=INJ_WORK_SEX_MIG_NB_A&type=label&format=.csv&ref_area=KOR"
+      },
+      "EMP_TEMP_SEX_AGE_NB_A": {
+        "file": "EMP_TEMP_SEX_AGE_NB_A_KOR.csv",
+        "bytes": 821290,
+        "sha256": "6b8bdb7d2bfea806964b4bfa2bf9e8c73c62f566ad078ebb12c02a7522c7b4bc",
+        "url": "https://rplumber.ilo.org/data/indicator/?id=EMP_TEMP_SEX_AGE_NB_A&type=label&format=.csv&ref_area=KOR"
+      }
+    }
+  },
+  "sources": {
+    "ilostat_fatal": [
+      "ADM-IR - Occupational Accidents and Injuries Records"
+    ],
+    "ilostat_employment": [
+      "LFS - Economically Active Population Survey"
+    ],
+    "ilostat_note_2025": "Data reference period: End of the year | Reference group coverage: Insured persons",
+    "ilostat_note_employment_2025": "Repository: ILO-STATISTICS - Micro data processing",
+    "retrieved_date": "2026-12-31"
+  },
+  "benchmark1_ilostat_vs_1514": {
+    "tolerance_per_100000": 0.05,
+    "comparison_years": 27,
+    "consistent_years": [
+      2007,
+      2008,
+      2009,
+      2010,
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "mismatch_years": [
+      1999,
+      2000,
+      2001,
+      2002,
+      2003,
+      2004,
+      2005,
+      2006
+    ],
+    "max_abs_mismatch": {
+      "year": 2001,
+      "fatal_10k_1514": 1.47,
+      "x10": 14.7,
+      "ilostat_rate": 12.27,
+      "diff_per_100k": -2.43,
+      "within_rounding": false
+    },
+    "rows": [
+      {
+        "year": 1999,
+        "fatal_10k_1514": 1.96,
+        "x10": 19.6,
+        "ilostat_rate": 18.98,
+        "diff_per_100k": -0.62,
+        "within_rounding": false
+      },
+      {
+        "year": 2000,
+        "fatal_10k_1514": 1.49,
+        "x10": 14.9,
+        "ilostat_rate": 14.26,
+        "diff_per_100k": -0.64,
+        "within_rounding": false
+      },
+      {
+        "year": 2001,
+        "fatal_10k_1514": 1.47,
+        "x10": 14.7,
+        "ilostat_rate": 12.27,
+        "diff_per_100k": -2.43,
+        "within_rounding": false
+      },
+      {
+        "year": 2002,
+        "fatal_10k_1514": 1.14,
+        "x10": 11.4,
+        "ilostat_rate": 12.02,
+        "diff_per_100k": 0.62,
+        "within_rounding": false
+      },
+      {
+        "year": 2003,
+        "fatal_10k_1514": 1.24,
+        "x10": 12.4,
+        "ilostat_rate": 13.28,
+        "diff_per_100k": 0.88,
+        "within_rounding": false
+      },
+      {
+        "year": 2004,
+        "fatal_10k_1514": 1.24,
+        "x10": 12.4,
+        "ilostat_rate": 13.53,
+        "diff_per_100k": 1.13,
+        "within_rounding": false
+      },
+      {
+        "year": 2005,
+        "fatal_10k_1514": 1.07,
+        "x10": 10.7,
+        "ilostat_rate": 11.65,
+        "diff_per_100k": 0.95,
+        "within_rounding": false
+      },
+      {
+        "year": 2006,
+        "fatal_10k_1514": 0.96,
+        "x10": 9.6,
+        "ilostat_rate": 10.59,
+        "diff_per_100k": 0.99,
+        "within_rounding": false
+      },
+      {
+        "year": 2007,
+        "fatal_10k_1514": 0.91,
+        "x10": 9.1,
+        "ilostat_rate": 9.07,
+        "diff_per_100k": -0.03,
+        "within_rounding": true
+      },
+      {
+        "year": 2008,
+        "fatal_10k_1514": 0.87,
+        "x10": 8.7,
+        "ilostat_rate": 8.69,
+        "diff_per_100k": -0.01,
+        "within_rounding": true
+      },
+      {
+        "year": 2009,
+        "fatal_10k_1514": 0.82,
+        "x10": 8.2,
+        "ilostat_rate": 8.18,
+        "diff_per_100k": -0.02,
+        "within_rounding": true
+      },
+      {
+        "year": 2010,
+        "fatal_10k_1514": 0.78,
+        "x10": 7.8,
+        "ilostat_rate": 7.85,
+        "diff_per_100k": 0.05,
+        "within_rounding": true
+      },
+      {
+        "year": 2011,
+        "fatal_10k_1514": 0.79,
+        "x10": 7.9,
+        "ilostat_rate": 7.86,
+        "diff_per_100k": -0.04,
+        "within_rounding": true
+      },
+      {
+        "year": 2012,
+        "fatal_10k_1514": 0.73,
+        "x10": 7.3,
+        "ilostat_rate": 7.29,
+        "diff_per_100k": -0.01,
+        "within_rounding": true
+      },
+      {
+        "year": 2013,
+        "fatal_10k_1514": 0.71,
+        "x10": 7.1,
+        "ilostat_rate": 7.06,
+        "diff_per_100k": -0.04,
+        "within_rounding": true
+      },
+      {
+        "year": 2014,
+        "fatal_10k_1514": 0.58,
+        "x10": 5.8,
+        "ilostat_rate": 5.81,
+        "diff_per_100k": 0.01,
+        "within_rounding": true
+      },
+      {
+        "year": 2015,
+        "fatal_10k_1514": 0.53,
+        "x10": 5.3,
+        "ilostat_rate": 5.31,
+        "diff_per_100k": 0.01,
+        "within_rounding": true
+      },
+      {
+        "year": 2016,
+        "fatal_10k_1514": 0.53,
+        "x10": 5.3,
+        "ilostat_rate": 5.26,
+        "diff_per_100k": -0.04,
+        "within_rounding": true
+      },
+      {
+        "year": 2017,
+        "fatal_10k_1514": 0.52,
+        "x10": 5.2,
+        "ilostat_rate": 5.19,
+        "diff_per_100k": -0.01,
+        "within_rounding": true
+      },
+      {
+        "year": 2018,
+        "fatal_10k_1514": 0.51,
+        "x10": 5.1,
+        "ilostat_rate": 5.09,
+        "diff_per_100k": -0.01,
+        "within_rounding": true
+      },
+      {
+        "year": 2019,
+        "fatal_10k_1514": 0.46,
+        "x10": 4.6,
+        "ilostat_rate": 4.57,
+        "diff_per_100k": -0.03,
+        "within_rounding": true
+      },
+      {
+        "year": 2020,
+        "fatal_10k_1514": 0.46,
+        "x10": 4.6,
+        "ilostat_rate": 4.65,
+        "diff_per_100k": 0.05,
+        "within_rounding": true
+      },
+      {
+        "year": 2021,
+        "fatal_10k_1514": 0.43,
+        "x10": 4.3,
+        "ilostat_rate": 4.27,
+        "diff_per_100k": -0.03,
+        "within_rounding": true
+      },
+      {
+        "year": 2022,
+        "fatal_10k_1514": 0.43,
+        "x10": 4.3,
+        "ilostat_rate": 4.33,
+        "diff_per_100k": 0.03,
+        "within_rounding": true
+      },
+      {
+        "year": 2023,
+        "fatal_10k_1514": 0.39,
+        "x10": 3.9,
+        "ilostat_rate": 3.93,
+        "diff_per_100k": 0.03,
+        "within_rounding": true
+      },
+      {
+        "year": 2024,
+        "fatal_10k_1514": 0.39,
+        "x10": 3.9,
+        "ilostat_rate": 3.86,
+        "diff_per_100k": -0.04,
+        "within_rounding": true
+      },
+      {
+        "year": 2025,
+        "fatal_10k_1514": 0.38,
+        "x10": 3.8,
+        "ilostat_rate": 3.83,
+        "diff_per_100k": 0.03,
+        "within_rounding": true
+      }
+    ],
+    "rate_vs_recomputed": {
+      "years": 24,
+      "max_abs_resid": 0.004729,
+      "rows": [
+        {
+          "year": 1999,
+          "printed": 18.98,
+          "recomputed": 18.975536,
+          "resid": 0.004464
+        },
+        {
+          "year": 2000,
+          "printed": 14.26,
+          "recomputed": 14.263791,
+          "resid": -0.003791
+        },
+        {
+          "year": 2001,
+          "printed": 12.27,
+          "recomputed": 12.267056,
+          "resid": 0.002944
+        },
+        {
+          "year": 2002,
+          "printed": 12.02,
+          "recomputed": 12.023143,
+          "resid": -0.003143
+        },
+        {
+          "year": 2003,
+          "printed": 13.28,
+          "recomputed": 13.28384,
+          "resid": -0.00384
+        },
+        {
+          "year": 2004,
+          "printed": 13.53,
+          "recomputed": 13.529913,
+          "resid": 8.7e-05
+        },
+        {
+          "year": 2005,
+          "printed": 11.65,
+          "recomputed": 11.646419,
+          "resid": 0.003581
+        },
+        {
+          "year": 2006,
+          "printed": 10.59,
+          "recomputed": 10.591338,
+          "resid": -0.001338
+        },
+        {
+          "year": 2007,
+          "printed": 9.07,
+          "recomputed": 9.067052,
+          "resid": 0.002948
+        },
+        {
+          "year": 2008,
+          "printed": 8.69,
+          "recomputed": 8.687926,
+          "resid": 0.002074
+        },
+        {
+          "year": 2009,
+          "printed": 8.18,
+          "recomputed": 8.181534,
+          "resid": -0.001534
+        },
+        {
+          "year": 2010,
+          "printed": 7.85,
+          "recomputed": 7.845762,
+          "resid": 0.004238
+        },
+        {
+          "year": 2011,
+          "printed": 7.86,
+          "recomputed": 7.860819,
+          "resid": -0.000819
+        },
+        {
+          "year": 2012,
+          "printed": 7.29,
+          "recomputed": 7.293344,
+          "resid": -0.003344
+        },
+        {
+          "year": 2013,
+          "printed": 7.06,
+          "recomputed": 7.055369,
+          "resid": 0.004631
+        },
+        {
+          "year": 2014,
+          "printed": 5.81,
+          "recomputed": 5.813985,
+          "resid": -0.003985
+        },
+        {
+          "year": 2015,
+          "printed": 5.31,
+          "recomputed": 5.314729,
+          "resid": -0.004729
+        },
+        {
+          "year": 2016,
+          "printed": 5.26,
+          "recomputed": 5.257242,
+          "resid": 0.002758
+        },
+        {
+          "year": 2017,
+          "printed": 5.19,
+          "recomputed": 5.193926,
+          "resid": -0.003926
+        },
+        {
+          "year": 2021,
+          "printed": 4.27,
+          "recomputed": 4.272762,
+          "resid": -0.002762
+        },
+        {
+          "year": 2022,
+          "printed": 4.33,
+          "recomputed": 4.332392,
+          "resid": -0.002392
+        },
+        {
+          "year": 2023,
+          "printed": 3.93,
+          "recomputed": 3.93466,
+          "resid": -0.00466
+        },
+        {
+          "year": 2024,
+          "printed": 3.86,
+          "recomputed": 3.860777,
+          "resid": -0.000777
+        },
+        {
+          "year": 2025,
+          "printed": 3.83,
+          "recomputed": 3.83222,
+          "resid": -0.00222
+        }
+      ]
+    },
+    "missing_worker_years": [
+      2018,
+      2019,
+      2020
+    ],
+    "nonfatal_korea_years": [
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993
+    ],
+    "anchors": {
+      "2024_2025_fatal_printed": [
+        0.39,
+        0.38
+      ],
+      "2024_2025_ilostat_rate": [
+        3.86,
+        3.83
+      ],
+      "2024_2025_ilostat_cases": [
+        827.0,
+        872.0
+      ],
+      "2024_2025_ilostat_workers_thousands": [
+        21420.56,
+        22754.436
+      ],
+      "2017_workers_thousands": 18560.142,
+      "2002_workers_thousands": 10571.279
+    }
+  },
+  "benchmark2_lfs_denominator": {
+    "coverage_pct": {
+      "1999": 36.6722,
+      "2000": 44.3715,
+      "2001": 48.5051,
+      "2002": 47.1717,
+      "2003": 47.3685,
+      "2004": 45.7945,
+      "2005": 48.052,
+      "2006": 50.0229,
+      "2007": 52.8008,
+      "2008": 56.3986,
+      "2009": 58.1749,
+      "2010": 58.6289,
+      "2011": 58.138,
+      "2012": 61.9337,
+      "2013": 60.6686,
+      "2014": 65.392,
+      "2015": 68.1994,
+      "2016": 69.4205,
+      "2017": 69.0794,
+      "2021": 70.7232,
+      "2022": 71.4633,
+      "2023": 72.2866,
+      "2024": 74.6485,
+      "2025": 78.7869
+    },
+    "growth": {
+      "insured_2024_2025_pct": 6.227082765343206,
+      "employment_2024_2025_pct": 0.6474180676958818,
+      "coverage_ratio_2024_2025_pct": 5.54377330762168,
+      "log_insured": 6.040890693135267,
+      "log_employment": 0.645331318741306,
+      "log_coverage": 5.395559374393961,
+      "insured_1999_2025_pct": 205.79151637647897,
+      "employment_1999_2025_pct": 42.334000295697585,
+      "insured_2017_2025_pct": 22.598393913150016,
+      "employment_2017_2025_pct": 7.492726345833978
+    },
+    "implied_2025_insured_thousands": 21559.240575641637,
+    "excess_insured_thousands": 1195.195424358364,
+    "excess_pct": 5.54377330762168
+  },
+  "alternative_rates": {
+    "injury_rate": {
+      "official_2024": 0.6665138539795412,
+      "official_2025": 0.6465991949877378,
+      "official_change_pct": -2.9878837285825965,
+      "lfs_2024": 0.4975429003596209,
+      "lfs_2025": 0.5094354099748374,
+      "lfs_change_pct": 2.3902480784311564,
+      "change_gap_pp": 5.378131807013753
+    },
+    "fatal_rate_per_100000": {
+      "ilostat_printed_2024": 3.86,
+      "ilostat_printed_2025": 3.83,
+      "ilostat_printed_change_pct": -0.7772020725388518,
+      "official_exact_2024": 3.8607767490672513,
+      "official_exact_2025": 3.8322197922198558,
+      "official_exact_change_pct": -0.7396686911330663,
+      "lfs_2024": 2.8820137044456264,
+      "lfs_2025": 3.01928687214068,
+      "lfs_change_pct": 4.763099061024723
+    },
+    "long_run": {
+      "ilostat_1999_2025_pct": -79.82086406743942,
+      "lfs_1999_2025_pct": -56.61165019645429,
+      "gap_pp": 23.209213870985124,
+      "ilostat_2017_2025_pct": -26.20423892100193,
+      "lfs_2017_2025_pct": -15.848788461978147,
+      "gap_pp_2017": 10.355450459023784,
+      "ilostat_2021_2025_pct": -10.304449648711934,
+      "lfs_2021_2025_pct": -0.08427106257493655
+    },
+    "identity": {
+      "ratio_2025": 1.269246664694304,
+      "coverage_2025_pct": 78.78689208459323,
+      "max_abs_resid_24y": 4.440892098500626e-16
+    }
+  },
+  "files": {
+    "json": "upgrade_U2_external_benchmark_JAS.json",
+    "md": "upgrade_U2_external_benchmark_JAS.md",
+    "script": "upgrade_U2_external_benchmark_JAS.py"
+  }
+}

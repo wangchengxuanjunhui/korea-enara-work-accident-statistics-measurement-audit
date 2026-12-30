@@ -1,0 +1,2944 @@
+{
+ "unit": "R-07 step 3 U13 JAS v1.2 numbers reconciliation (independent recomputation)",
+ "generated_at": "2026-12-31",
+ "manuscript": {
+  "file": "Manuscript_en_v1_2_JAS.md",
+  "bytes": 54620,
+  "lines": 319,
+  "sha256": "1daebc3226123a0328345063e50258715ffa76cf6f8f36acec59c4d00b7ab3b6"
+ },
+ "assertions": {
+  "total": 478,
+  "passed": 478,
+  "failed": 0
+ },
+ "hac_diagnostic": {
+  "u3_nw_formula": "sqrt(s/sxx) with s = (1/n) [sum h^2 + 2 sum w sum h_t h_{t-l}], h = resid*(x-xbar)",
+  "correct_nw_formula": "sqrt(S/sxx^2) with S = sum h^2 + 2 sum w sum h_t h_{t-l}",
+  "se_inflation_factor": 8.0777,
+  "correct_hac_lag3_pct": {
+   "RATE": [
+    -2.1203,
+    -0.2964
+   ],
+   "LT300_RATE": [
+    -2.6184,
+    -1.0769
+   ],
+   "FATAL_RATE_10K": [
+    -6.569,
+    -5.1821
+   ],
+   "DEATHS": [
+    -1.5014,
+    -0.097
+   ],
+   "DISEASE": [
+    4.503,
+    9.5383
+   ]
+  },
+  "u3_hac_lag3_pct": {
+   "RATE": [
+    -2.1203,
+    -0.2964
+   ],
+   "LT300_RATE": [
+    -2.6184,
+    -1.0769
+   ],
+   "FATAL_RATE_10K": [
+    -6.569,
+    -5.1821
+   ],
+   "DEATHS": [
+    -1.5014,
+    -0.097
+   ],
+   "DISEASE": [
+    4.503,
+    9.5383
+   ]
+  },
+  "correct_ratios": [
+   1.465,
+   1.438,
+   1.6015,
+   1.3938,
+   1.4236
+  ],
+  "correct_excl_zero_count": 5,
+  "u4_stored_excl_zero_count": 5
+ },
+ "checks": [
+  {
+   "id": "I-00",
+   "desc": "MS frozen 54620 bytes 1daebc322612...",
+   "ok": true,
+   "detail": "(54620, '1daebc3226123a03')"
+  },
+  {
+   "id": "I-01",
+   "desc": "v0.6 frozen 36528 bytes 97e8f5f1187a...",
+   "ok": true,
+   "detail": "(36528, '97e8f5f1187ae7c5')"
+  },
+  {
+   "id": "I-02",
+   "desc": "stage2 results frozen 14426 bytes 1516cc86d57a...",
+   "ok": true,
+   "detail": "(14426, '1516cc86d57a6868')"
+  },
+  {
+   "id": "I-03",
+   "desc": "annual panel frozen 27305 bytes 5411b82266db...",
+   "ok": true,
+   "detail": "(27305, '5411b82266dba353')"
+  },
+  {
+   "id": "I-04",
+   "desc": "industry panel frozen 1505 bytes d92781f58624...",
+   "ok": true,
+   "detail": "(1505, 'd92781f5862475e1')"
+  },
+  {
+   "id": "I-05",
+   "desc": "size panel frozen 1016 bytes ce25a2354bf2...",
+   "ok": true,
+   "detail": "(1016, 'ce25a2354bf2a8fd')"
+  },
+  {
+   "id": "I-06",
+   "desc": "quarterly panel frozen 2286 bytes 8b5edc76db90...",
+   "ok": true,
+   "detail": "(2286, '8b5edc76db907c2c')"
+  },
+  {
+   "id": "I-07",
+   "desc": "8102 panel frozen 377 bytes 4023bb762f9c...",
+   "ok": true,
+   "detail": "(377, '4023bb762f9c7061')"
+  },
+  {
+   "id": "I-08",
+   "desc": "hist break steps frozen 1078 bytes e74b88ced652...",
+   "ok": true,
+   "detail": "(1078, 'e74b88ced65282a1')"
+  },
+  {
+   "id": "I-09",
+   "desc": "hist annual summary frozen 620 bytes d5b7c4b2a4e1...",
+   "ok": true,
+   "detail": "(620, 'd5b7c4b2a4e1d5b6')"
+  },
+  {
+   "id": "I-10",
+   "desc": "break register frozen 2196 bytes 2e75d3b83273...",
+   "ok": true,
+   "detail": "(2196, '2e75d3b83273a92c')"
+  },
+  {
+   "id": "I-11",
+   "desc": "U1 json frozen 10811 bytes c472845a4ea9...",
+   "ok": true,
+   "detail": "(10811, 'c472845a4ea954ac')"
+  },
+  {
+   "id": "I-12",
+   "desc": "U2 json frozen 27000 bytes aad029d89673...",
+   "ok": true,
+   "detail": "(27000, 'aad029d8967320bd')"
+  },
+  {
+   "id": "I-13",
+   "desc": "U3 json frozen 24438 bytes c4f3ea4309c9...",
+   "ok": true,
+   "detail": "(24438, 'c4f3ea4309c940cb')"
+  },
+  {
+   "id": "I-14",
+   "desc": "U4 json frozen 53836 bytes d021ef1810f4...",
+   "ok": true,
+   "detail": "(53836, 'd021ef1810f4cc33')"
+  },
+  {
+   "id": "I-15",
+   "desc": "U5 json frozen 32736 bytes 683a5015e2a7...",
+   "ok": true,
+   "detail": "(32736, '683a5015e2a70d55')"
+  },
+  {
+   "id": "I-16",
+   "desc": "U6 json frozen 11280 bytes 5bfd59ddc1a4...",
+   "ok": true,
+   "detail": "(11280, '5bfd59ddc1a4dc18')"
+  },
+  {
+   "id": "I-17",
+   "desc": "STROBE v1.1 frozen 15530 bytes a522d2ea8ec9...",
+   "ok": true,
+   "detail": "(15530, 'a522d2ea8ec992ed')"
+  },
+  {
+   "id": "I-18",
+   "desc": "Supp S1-S6 v1.1 frozen 27989 bytes fda8434efbb5...",
+   "ok": true,
+   "detail": "(27989, 'fda8434efbb5af6c')"
+  },
+  {
+   "id": "I-19",
+   "desc": "U7 summary frozen 8416 bytes 3469adf4f685...",
+   "ok": true,
+   "detail": "(8416, '3469adf4f685478d')"
+  },
+  {
+   "id": "I-20",
+   "desc": "U8 summary frozen 7870 bytes e17cc8113aa9...",
+   "ok": true,
+   "detail": "(7870, 'e17cc8113aa9e462')"
+  },
+  {
+   "id": "I-21",
+   "desc": "ILOSTAT manifest frozen 2962 bytes 48fc443e7453...",
+   "ok": true,
+   "detail": "(2962, '48fc443e7453360c')"
+  },
+  {
+   "id": "I-ST1",
+   "desc": "stage2 main verify 533 checks 0 failed",
+   "ok": true,
+   "detail": "(533, 533, 0)"
+  },
+  {
+   "id": "I-ST2",
+   "desc": "stage2 historical verify 160 checks 0 failed",
+   "ok": true,
+   "detail": "(160, 0)"
+  },
+  {
+   "id": "I-ST3",
+   "desc": "U1/U2/U3 assertion counts 76/66/61 and U4 55 (U1-U4=258, U1-U3=203)",
+   "ok": true,
+   "detail": "(76, 66, 61, 55)"
+  },
+  {
+   "id": "S-01",
+   "desc": "manuscript 319 lines",
+   "ok": true,
+   "detail": "319"
+  },
+  {
+   "id": "S-02",
+   "desc": "manuscript 54,620 bytes",
+   "ok": true,
+   "detail": "54620"
+  },
+  {
+   "id": "S-03",
+   "desc": "title is the six-operator JAS title",
+   "ok": true,
+   "detail": "# Six measurement operators for auditing official statistics: application to South Korea's work accident series, 1998-2025"
+  },
+  {
+   "id": "S-04",
+   "desc": "abstract 182 words",
+   "ok": true,
+   "detail": "182"
+  },
+  {
+   "id": "S-05",
+   "desc": "4 tables and 3 figure legends",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "S-06",
+   "desc": "20 references",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "S-07",
+   "desc": "single-author declarations and no co-author/identity tokens",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "S-08",
+   "desc": "no workflow residue / Chinese punctuation",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "S-09",
+   "desc": "three figures embedded by relative link",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "S-10",
+   "desc": "six operators R D C B M L named and four research questions",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "S-11",
+   "desc": "no overclaim tokens driven by / reflects / significant",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "S-12",
+   "desc": "no due to / caused by / led to / resulted in",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "P-01",
+   "desc": "annual panel has 280 rows and 10 series",
+   "ok": true,
+   "detail": "280"
+  },
+  {
+   "id": "R-01",
+   "desc": "133 recomputable year-on-year cells, 132 consistent, 1 flagged",
+   "ok": true,
+   "detail": "(133, 132, 1)"
+  },
+  {
+   "id": "R-02",
+   "desc": "53 count cells, 52 consistent; 80 rate cells, 80 consistent",
+   "ok": true,
+   "detail": "(53, 52, 80, 80)"
+  },
+  {
+   "id": "R-03",
+   "desc": "max discrepancy among consistent cells 0.05 pp (stage2 max_abs_diff)",
+   "ok": true,
+   "detail": "0.05"
+  },
+  {
+   "id": "R-04",
+   "desc": "flagged cell is DEATHS 2003 printed 10.9 vs recomputed 3.69, diff 7.21 pp",
+   "ok": true,
+   "detail": "('DEATHS', 2003, 10.9, 3.69)"
+  },
+  {
+   "id": "R-05",
+   "desc": "2003 level interval [3.646%, 3.724%] and printed interval [10.85%, 10.95%]",
+   "ok": true,
+   "detail": "(3.6461, 3.7243)"
+  },
+  {
+   "id": "R-06",
+   "desc": "2003 separation 7.126 pp, admissible bound 0.0939 pp, ratio 75.9",
+   "ok": true,
+   "detail": "(7.1257, 0.0939, 75.91)"
+  },
+  {
+   "id": "R-07",
+   "desc": "max admissible bound among 52 consistent count cells 0.1178 pp",
+   "ok": true,
+   "detail": "0.117794"
+  },
+  {
+   "id": "R-08",
+   "desc": "rate cells admissible bound median 1.471 and max 2.647 pp (at 0.39 per 10,000)",
+   "ok": true,
+   "detail": "(1.4707, 2.6474)"
+  },
+  {
+   "id": "R-09",
+   "desc": "2002 blank cells recompute -5.20% (deaths) and -22.45% (fatal rate)",
+   "ok": true,
+   "detail": "('-5.2', '-22.45')"
+  },
+  {
+   "id": "R-10",
+   "desc": "R5 tolerance 0.04 gives 11 discordant, 0.05 to 0.50 give 1",
+   "ok": true,
+   "detail": "(11, 1, 1)"
+  },
+  {
+   "id": "R-11",
+   "desc": "R5 interval-overlap rule flags the same single cell DEATHS_YOY 2003",
+   "ok": true,
+   "detail": "[{'cell': 'DEATHS_YOY 2003', 'printed': 10.9, 'printed_interval': [10.85, 10.95], 'level_change_interval': [3.646, 3.724], 'separation_pp': 7.1257}]"
+  },
+  {
+   "id": "H-01",
+   "desc": "2002 report 2,605 = 1,378 accident + 1,227 disease",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "H-02",
+   "desc": "2003 report 2,923 = 1,533 accident + 1,390 disease",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "H-03",
+   "desc": "318 persons = 2,923 - 2,605 and 12.21% increase",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "H-04",
+   "desc": "10.9% implies base 2,435 to 2,436 deaths",
+   "ok": true,
+   "detail": "(2434.429923388914, 2436.6260712674784)"
+  },
+  {
+   "id": "H-05",
+   "desc": "1.14 per 10,000 on 10,571,279 insured gives about 1,205 accident deaths",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "H-06",
+   "desc": "+1,227 disease deaths gives 2,432 and 2,701/2,432 = 11.06%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "H-07",
+   "desc": "2003 under-300 rate 0.92% to 1.02% gives 10.87%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-T-00",
+   "desc": "3.1 token present: 280 cells",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-T-01",
+   "desc": "3.1 token present: 278 were numeric",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-T-02",
+   "desc": "3.1 token present: two were printed blanks",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-T-03",
+   "desc": "3.1 token present: 140 year-on-year cells, 138 were printed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-T-04",
+   "desc": "3.1 token present: 133 recomputable",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-T-05",
+   "desc": "3.1 token present: 132 agreed within 0.2 percentage points (R5 flags the same cell from 0.05 to 0.50)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-T-06",
+   "desc": "3.1 token present: 52 of 53 count cells",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-T-07",
+   "desc": "3.1 token present: admissible bound up to 0.1178",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-T-08",
+   "desc": "3.1 token present: all 80 rate cells",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-T-09",
+   "desc": "3.1 token present: median admissible bound 1.471",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-T-10",
+   "desc": "3.1 token present: maximum 2.647",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-T-11",
+   "desc": "3.1 token present: around 0.39 per 10,000",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-T-12",
+   "desc": "3.1 token present: printed as 10.9%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-T-13",
+   "desc": "3.1 token present: give 3.69%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-T-14",
+   "desc": "3.1 token present: 7.21 percentage points",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-T-15",
+   "desc": "3.1 token present: [3.646%, 3.724%]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-T-16",
+   "desc": "3.1 token present: [10.85%, 10.95%]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-T-17",
+   "desc": "3.1 token present: 7.126 percentage points",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-T-18",
+   "desc": "3.1 token present: admissible bound of 0.0939",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-T-19",
+   "desc": "3.1 token present: the interval-overlap rule flags the same cell (R5)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-T-20",
+   "desc": "3.1 token present: 75.9 times the admissible bound of 0.0939",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-T-21",
+   "desc": "3.1 token present: two blank 2002 cells recompute as -5.20% (deaths) and -22.45% (accident fatality rate), outside the 133",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-T-22",
+   "desc": "3.1 token present: 2,605 deaths (1,378 accident, 1,227 disease)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-T-23",
+   "desc": "3.1 token present: 2,923 (1,533 accident, 1,390 disease)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-T-24",
+   "desc": "3.1 token present: 318 persons or 12.21%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-T-25",
+   "desc": "3.1 token present: On 25 May 2011 the Ministry revised the death definition",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-T-26",
+   "desc": "3.1 token present: giving 2,701 deaths from 2003",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-T-27",
+   "desc": "3.1 token present: base of 2,435 to 2,436 deaths",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-T-28",
+   "desc": "3.1 token present: 1.14 per 10,000",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-T-29",
+   "desc": "3.1 token present: 10,571,279 insured workers",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-T-30",
+   "desc": "3.1 token present: about 1,205 accident deaths",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-T-31",
+   "desc": "3.1 token present: gives 2,432",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-T-32",
+   "desc": "3.1 token present: gives 11.06%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-T-33",
+   "desc": "3.1 token present: 0.92% to 1.02% as 10.87%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "L-01",
+   "desc": "1998 0.68%, 2003 peak 0.90%, 2017 low 0.48%, 2025 0.65%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "L-02",
+   "desc": "full-period rate -4.41%, under-300 -19.54%",
+   "ok": true,
+   "detail": "(-4.41, -19.54)"
+  },
+  {
+   "id": "L-03",
+   "desc": "accident fatality rate 2.19 to 0.38 per 10,000, -82.65%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "L-04",
+   "desc": "deaths 2,212 (1998), 2,748 peak (2001), 1,777 (2016), 2,248 (2025)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "L-05",
+   "desc": "deaths +1.63% full period and +7.15% 2024-2025",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "L-06",
+   "desc": "disease cases 1,838 to 33,825, +31,987, +1,740.32%, 18.4-fold",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "L-07",
+   "desc": "disease share 18.91% (2024) and 22.99% (2025); deaths/disease 1.203 to 0.0665",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "L-08",
+   "desc": "2002-2025 -15.58%, 2011-2025 0.00%, 2019-2022 +12.07%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "L-09",
+   "desc": "excl 2020-2021 annualised -1.24% vs full -1.21%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "L-R6-RATE",
+   "desc": "R6 RATE 27 windows recomputed 15/2/10 vs JSON",
+   "ok": true,
+   "detail": "(15, 2, 10, -27.78, 35.42)"
+  },
+  {
+   "id": "L-R6-LT300",
+   "desc": "R6 LT300 27 windows recomputed 14/3/10 vs JSON",
+   "ok": true,
+   "detail": "(14, 3, 10, -31.37, 27.27)"
+  },
+  {
+   "id": "L-R6-FATAL",
+   "desc": "R6 FATAL 27 windows recomputed 27/0/0 vs JSON",
+   "ok": true,
+   "detail": "(27, 0, 0, -82.65, -2.56)"
+  },
+  {
+   "id": "L-R6-DEATHS",
+   "desc": "R6 DEATHS 27 windows recomputed 7/0/20 vs JSON",
+   "ok": true,
+   "detail": "(7, 0, 20, -18.2, 26.51)"
+  },
+  {
+   "id": "L-R6-DISEASE",
+   "desc": "R6 DISEASE 27 windows recomputed 0/0/27 vs JSON",
+   "ok": true,
+   "detail": "(0, 0, 27, 25.29, 1740.32)"
+  },
+  {
+   "id": "L-10",
+   "desc": "R6 RATE min -27.78 (2003), max +35.42 (2017), median -2.99",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "L-11",
+   "desc": "R6 RATE 15 negative, 2 zero, 10 positive; positive starts 2012-2021",
+   "ok": true,
+   "detail": "[2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021]"
+  },
+  {
+   "id": "L-12",
+   "desc": "post-2018 seven start years: 4 positive, 1 zero, 2 negative",
+   "ok": true,
+   "detail": "{2018: 20.37, 2019: 12.07, 2020: 14.04, 2021: 3.17, 2022: 0.0, 2023: -1.52, 2024: -2.99}"
+  },
+  {
+   "id": "L-13",
+   "desc": "R6 FATAL all 27 negative (-82.65 to -2.56); DISEASE all 27 positive (+25.29 to +1740.32); DEATHS 7 negative, 20 positive",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "L-14",
+   "desc": "R7 RATE segmented -1.41, -4.33, +1.19, +3.17, +3.82 recomputed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "L-15",
+   "desc": "R7 FATAL negative in all ten windows (-6.75 to -3.51)",
+   "ok": true,
+   "detail": "(10, -6.75, -3.51)"
+  },
+  {
+   "id": "L-T-00",
+   "desc": "3.2 token present: 0.68% in 1998",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "L-T-01",
+   "desc": "3.2 token present: 0.90% in 2003",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "L-T-02",
+   "desc": "3.2 token present: 0.48% in 2017",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "L-T-03",
+   "desc": "3.2 token present: 0.65% in 2025",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "L-T-04",
+   "desc": "3.2 token present: -4.41%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "L-T-05",
+   "desc": "3.2 token present: fell 19.54%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "L-T-06",
+   "desc": "3.2 token present: 2.19 to 0.38 per 10,000",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "L-T-07",
+   "desc": "3.2 token present: (-82.65%)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "L-T-08",
+   "desc": "3.2 token present: 2,212 in 1998",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "L-T-09",
+   "desc": "3.2 token present: 2,748 in 2001",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "L-T-10",
+   "desc": "3.2 token present: 1,777 in 2016",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "L-T-11",
+   "desc": "3.2 token present: 2,248 in 2025",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "L-T-12",
+   "desc": "3.2 token present: +1.63% overall",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "L-T-13",
+   "desc": "3.2 token present: +7.15% from 2024",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "L-T-14",
+   "desc": "3.2 token present: 1,838 in 1998 to 33,825 in 2025",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "L-T-15",
+   "desc": "3.2 token present: 31,987",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "L-T-16",
+   "desc": "3.2 token present: +1,740.32%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "L-T-17",
+   "desc": "3.2 token present: 18.4-fold",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "L-T-18",
+   "desc": "3.2 token present: 18.91% of victims in 2024",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "L-T-19",
+   "desc": "3.2 token present: 22.99% in 2025",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "L-T-20",
+   "desc": "3.2 token present: 1.203 to 0.0665",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "L-T-21",
+   "desc": "3.2 token present: 2002-2025 fell 15.58%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "L-T-22",
+   "desc": "3.2 token present: 2011-2025 changed 0.00%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "L-T-23",
+   "desc": "3.2 token present: gave -1.24% annualised against -1.21%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "L-T-24",
+   "desc": "3.2 token present: 2019-2022 rose 12.07%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "L-T-25",
+   "desc": "3.2 token present: 27 start years ending 2025",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "L-T-26",
+   "desc": "3.2 token present: from -27.78% (2003) to +35.42% (2017)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "L-T-27",
+   "desc": "3.2 token present: median -2.99%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "L-T-28",
+   "desc": "3.2 token present: 15 windows were negative, two zero and 10 positive",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "L-T-29",
+   "desc": "3.2 token present: positive for 2012-2021",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "L-T-30",
+   "desc": "3.2 token present: among seven post-2018 starts, four positive, one zero, two negative",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "L-T-31",
+   "desc": "3.2 token present: (-82.65% to -2.56%)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "L-T-32",
+   "desc": "3.2 token present: (+25.29% to +1,740.32%)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "L-T-33",
+   "desc": "3.2 token present: deaths fell in 7 and rose in 20",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "L-T-34",
+   "desc": "3.2 token present: -1.41% (1998-2013)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "L-T-35",
+   "desc": "3.2 token present: -4.33% (2003-2017)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "L-T-36",
+   "desc": "3.2 token present: +1.19% (2011-2025)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "L-T-37",
+   "desc": "3.2 token present: +3.17% (2014-2025)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "L-T-38",
+   "desc": "3.2 token present: +3.82% (2017-2025)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "L-T-39",
+   "desc": "3.2 token present: (-6.75% to -3.51%)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "D-01",
+   "desc": "2025 victims 147,130 vs 142,771 (+4,359, +3.05%)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "D-02",
+   "desc": "insured 22,754,436 vs 21,420,560 (+1,333,876, +6.23%)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "D-03",
+   "desc": "recomputed rates 0.6665% (2024) and 0.6466% (2025)",
+   "ok": true,
+   "detail": "(0.666514, 0.646599)"
+  },
+  {
+   "id": "D-04",
+   "desc": "ratios 1.030531, 1.062271, 0.970121",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "D-05",
+   "desc": "victim effect +3.0531%, denominator effect -5.8620%, net -2.9879%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "D-06",
+   "desc": "multiplicative identity residual zero",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "D-07",
+   "desc": "logs +3.0075, -6.0409, -3.0334; shares -0.9914, 1.9914",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "D-08",
+   "desc": "counterfactual 2025 rate 0.6869%; +3.05% vs precise 2024 and +2.52% vs printed 0.67%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "D-09",
+   "desc": "printed rate change interval [-4.44%, -1.50%] contains exact -2.99%",
+   "ok": true,
+   "detail": "(-4.4444, -1.5038)"
+  },
+  {
+   "id": "D-10",
+   "desc": "fatal printed interval [-5.06%, 0.00%] includes zero; count-based change -0.74%",
+   "ok": true,
+   "detail": "(-5.0633, 0.0, -0.7397)"
+  },
+  {
+   "id": "D-11",
+   "desc": "break-even insured 22,074,560 (growth 3.05% vs observed 6.23%)",
+   "ok": true,
+   "detail": "22074559.91"
+  },
+  {
+   "id": "D-12",
+   "desc": "break-even victims 151,661, 3.08% above 147,130",
+   "ok": true,
+   "detail": "151661.47"
+  },
+  {
+   "id": "D-13",
+   "desc": "component-sum denominator 2025 rate 0.6511% and change -2.32%",
+   "ok": true,
+   "detail": "(0.6511, -2.32)"
+  },
+  {
+   "id": "D-14",
+   "desc": "accident victims 115,773 to 113,305 (-2,468, -2.1%)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "D-15",
+   "desc": "disease victims 26,998 to 33,825 (+6,827, +25.3%)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "D-16",
+   "desc": "deaths 2,098 to 2,248 (+150, +7.15%); accident deaths 827 to 872 (+45, +5.4%); disease deaths 1,271 to 1,376 (+105, +8.3%)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "D-17",
+   "desc": "fatal rate 0.38 (2025) and 0.39 (2024); recomputed 0.3832 and 0.3861",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "D-18",
+   "desc": "<300 workers 128,256/18,297,939 (0.7009%) vs 123,654/17,588,746 (0.7030%), -0.30%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "D-19",
+   "desc": ">=300 workers 18,874/4,299,837 (0.4389%) vs 19,117/3,831,814 (0.4989%), -12.02%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "D-T-00",
+   "desc": "3.3 token present: 147,130 victims",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "D-T-01",
+   "desc": "3.3 token present: 142,771 in 2024 (+4,359, +3.05%)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "D-T-02",
+   "desc": "3.3 token present: 22,754,436 insured workers",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "D-T-03",
+   "desc": "3.3 token present: 21,420,560 (+1,333,876, +6.23%)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "D-T-04",
+   "desc": "3.3 token present: from 0.67% to 0.65%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "D-T-05",
+   "desc": "3.3 token present: 0.6665% and 0.6466%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "D-T-06",
+   "desc": "3.3 token present: 1.030531",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "D-T-07",
+   "desc": "3.3 token present: 1.062271",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "D-T-08",
+   "desc": "3.3 token present: 0.970121",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "D-T-09",
+   "desc": "3.3 token present: +3.0531%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "D-T-10",
+   "desc": "3.3 token present: -5.8620%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "D-T-11",
+   "desc": "3.3 token present: -2.9879%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "D-T-12",
+   "desc": "3.3 token present: (1+0.030531)(1-0.058620) = 0.970121",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "D-T-13",
+   "desc": "3.3 token present: +3.0075",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "D-T-14",
+   "desc": "3.3 token present: -6.0409",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "D-T-15",
+   "desc": "3.3 token present: -3.0334",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "D-T-16",
+   "desc": "3.3 token present: -0.9914",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "D-T-17",
+   "desc": "3.3 token present: 1.9914",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "D-T-18",
+   "desc": "3.3 token present: 0.6869%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "D-T-19",
+   "desc": "3.3 token present: 3.05% above the precise 2024 rate and 2.52% above printed 0.67%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "D-T-20",
+   "desc": "3.3 token present: [-4.44%, -1.50%]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "D-T-21",
+   "desc": "3.3 token present: contains the exact -2.99%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "D-T-22",
+   "desc": "3.3 token present: [-5.06%, 0.00%]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "D-T-23",
+   "desc": "3.3 token present: includes zero, whereas the count-based change is -0.74%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "D-T-24",
+   "desc": "3.3 token present: 22,074,560",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "D-T-25",
+   "desc": "3.3 token present: a growth of 3.05% rather than 6.23%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "D-T-26",
+   "desc": "3.3 token present: 151,661, 3.08% above 147,130",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "D-T-27",
+   "desc": "3.3 token present: Removing the 156,660 gap leaves a decline of 2.32%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "D-T-28",
+   "desc": "3.3 token present: 115,773 to 113,305 (-2,468, -2.1%)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "D-T-29",
+   "desc": "3.3 token present: 26,998 to 33,825 (+6,827, +25.3%)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "D-T-30",
+   "desc": "3.3 token present: 2,098 to 2,248 (+150, +7.15%)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "D-T-31",
+   "desc": "3.3 token present: 827 to 872 (+45, +5.4%)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "D-T-32",
+   "desc": "3.3 token present: 1,271 to 1,376 (+105, +8.3%)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "D-T-33",
+   "desc": "3.3 token present: 0.38 per 10,000 in 2025 and 0.39 in 2024",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "D-T-34",
+   "desc": "3.3 token present: 0.3832 and 0.3861",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "D-T-35",
+   "desc": "3.3 token present: 128,256 victims among 18,297,939 insured workers in 2025 (0.7009%)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "D-T-36",
+   "desc": "3.3 token present: 123,654 among 17,588,746 in 2024 (0.7030%), a change of -0.30%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "D-T-37",
+   "desc": "3.3 token present: 18,874 victims among 4,299,837 insured (0.4389%)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "D-T-38",
+   "desc": "3.3 token present: 19,117 among 3,831,814 (0.4989%), a change of -12.02%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C-01",
+   "desc": "10 industry rows and 6 size rows",
+   "ok": true,
+   "detail": "(10, 6)"
+  },
+  {
+   "id": "C-02",
+   "desc": "industry insured 2025 sum 22,597,776; gap 156,660 to 22,754,436",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C-03",
+   "desc": "size insured 2025 sum 22,597,776; gap 156,660",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C-04",
+   "desc": "2024 insured closes exactly in both classifications (21,420,560)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C-05",
+   "desc": "victim and death sums close exactly both years",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C-06",
+   "desc": "gap share 0.6885% and bias factor 1/(1-g) = 1.0069325",
+   "ok": true,
+   "detail": "(0.6885, 1.0069325)"
+  },
+  {
+   "id": "C-07",
+   "desc": "pro-rata factor 0.993115; rankings unchanged in both classifications",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C-08",
+   "desc": "worst-case declines: other services 1.16, manufacturing 3.66, construction 6.26",
+   "ok": true,
+   "detail": "{'Other services': -1.16, 'Manufacturing': -3.66, 'Construction': -6.26}"
+  },
+  {
+   "id": "C-09",
+   "desc": "worst-case mining and fishing fall by more than 90%",
+   "ok": true,
+   "detail": "(-94.61, -96.19)"
+  },
+  {
+   "id": "C-10",
+   "desc": "size strata: >=300 falls more than <300 in all three scenarios (-15.11 to -12.02 vs -1.14 to -0.30)",
+   "ok": true,
+   "detail": "{'lt_base': -0.3, 'lt_prorata': -0.3, 'lt_gap': -1.14, 'ge_base': -12.02, 'ge_prorata': -12.02, 'ge_gap': -15.11}"
+  },
+  {
+   "id": "C-11",
+   "desc": "mining 2,444 victims, 408 deaths, 27.37% vs 31.54%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C-12",
+   "desc": "coal mining 2,102 victims, 377 deaths, 1,520 insured, 138.29%; other mining 4.61%, 342/7,411; total 8,931",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C-13",
+   "desc": "manufacturing 32,847 victims, 538 deaths, 0.80% both years",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C-14",
+   "desc": "construction 36,059 victims, 569 deaths, 1.54% vs 1.65%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C-15",
+   "desc": "other services 55,493 victims, 413 deaths, 0.42% both years",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C-16",
+   "desc": "manufacturing + construction deaths 1,107 = 49.24% of 2,248",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C-T-00",
+   "desc": "3.4 token present: 22,597,776",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C-T-01",
+   "desc": "3.4 token present: 156,660 below the published total of 22,754,436 (0.69%)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C-T-02",
+   "desc": "3.4 token present: 2024 both sums equalled 21,420,560",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C-T-03",
+   "desc": "3.4 token present: Victim and death sums closed exactly in both years (147,130 and 142,771; 2,248 and 2,098)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C-T-04",
+   "desc": "3.4 token present: 1/(1-g) = 1.0069325",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C-T-05",
+   "desc": "3.4 token present: 0.6511%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C-T-06",
+   "desc": "3.4 token present: -2.32%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C-T-07",
+   "desc": "3.4 token present: 0.993115",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C-T-08",
+   "desc": "3.4 token present: 1.16%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C-T-09",
+   "desc": "3.4 token present: 3.66%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C-T-10",
+   "desc": "3.4 token present: 6.26%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C-T-11",
+   "desc": "3.4 token present: fall over 90%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C-T-12",
+   "desc": "3.4 token present: -15.11% to -12.02% against -1.14% to -0.30%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C-T-13",
+   "desc": "3.4 token present: 2,444 victims, 408 deaths",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C-T-14",
+   "desc": "3.4 token present: 27.37% against 31.54%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C-T-15",
+   "desc": "3.4 token present: 2,102 victims, 377 deaths, 1,520 insured, 138.29%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C-T-16",
+   "desc": "3.4 token present: other mining (4.61%, 342 of 7,411; total 8,931 insured)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C-T-17",
+   "desc": "3.4 token present: 32,847 victims, 538 deaths",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C-T-18",
+   "desc": "3.4 token present: 0.80% in both years",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C-T-19",
+   "desc": "3.4 token present: 36,059 victims, 569 deaths",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C-T-20",
+   "desc": "3.4 token present: 1.54% against 1.65%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C-T-21",
+   "desc": "3.4 token present: 55,493 victims, 413 deaths",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C-T-22",
+   "desc": "3.4 token present: 0.42%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C-T-23",
+   "desc": "3.4 token present: Manufacturing and construction accounted for 1,107 deaths (49.24%)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B-01",
+   "desc": "2014 rate 0.59 to 0.53 (-10.17%), victims 91,824 to 90,909, deaths 1,929 to 1,850, kappa -1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B-02",
+   "desc": "2015 rate 0.53 to 0.50 (-5.66%), victims 90,909 to 90,129, deaths 1,850 to 1,810, kappa +1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B-03",
+   "desc": "2018 printed rate 0.48 to 0.54 (+12.50%), victims 89,848 to 102,305 (+13.86%), deaths 1,957 to 2,142 (+9.45%), kappa -1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B-04",
+   "desc": "2018 insured 19,073,438 vs 18,560,142 (+2.77%)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B-05",
+   "desc": "2018 recomputed rates 0.4841% and 0.5364%, +10.80%, victim +13.86%, denominator -2.69%",
+   "ok": true,
+   "detail": "10.800254540357045"
+  },
+  {
+   "id": "B-06",
+   "desc": "2018 accident victims +12.60%, disease +24.94%, accident deaths +0.73%, disease deaths +17.93%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B-07",
+   "desc": "R9 step intervals recomputed: 2013-2014 [-11.76, -8.55], 2014-2015 [-7.48, -3.81], 2017-2018 [10.31, 14.74]",
+   "ok": true,
+   "detail": "([-11.76, -8.55], [-7.48, -3.81], [10.31, 14.74])"
+  },
+  {
+   "id": "B-08",
+   "desc": "all three R9 step intervals exclude zero",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B-T-00",
+   "desc": "3.5 token present: 0.59% to 0.53%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B-T-01",
+   "desc": "3.5 token present: 91,824 to 90,909",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B-T-02",
+   "desc": "3.5 token present: 1,929 to 1,850",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B-T-03",
+   "desc": "3.5 token present: kappa = -1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B-T-04",
+   "desc": "3.5 token present: 0.53% to 0.50%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B-T-05",
+   "desc": "3.5 token present: 90,909 to 90,129",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B-T-06",
+   "desc": "3.5 token present: 1,850 to 1,810",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B-T-07",
+   "desc": "3.5 token present: kappa = +1",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B-T-08",
+   "desc": "3.5 token present: 12.50% single-year rise in the injury rate (0.48% to 0.54%)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B-T-09",
+   "desc": "3.5 token present: 89,848 to 102,305 (+13.86%)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B-T-10",
+   "desc": "3.5 token present: 1,957 to 2,142 (+9.45%)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B-T-11",
+   "desc": "3.5 token present: Insured workers were 19,073,438 against 18,560,142 in 2017 (+2.77%)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B-T-12",
+   "desc": "3.5 token present: 0.4841% and 0.5364% (+10.80%)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B-T-13",
+   "desc": "3.5 token present: victim effect +13.86% and denominator effect -2.69%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B-T-14",
+   "desc": "3.5 token present: Accident victims rose 12.60%, disease victims 24.94%, accident deaths 0.73% and disease deaths 17.93%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B-T-15",
+   "desc": "3.5 token present: [-11.76%, -8.55%], [-7.48%, -3.81%], [10.31%, 14.74%]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E-01",
+   "desc": "ILOSTAT fatal rate covers 1999-2025 (27 years)",
+   "ok": true,
+   "detail": "(1977, 2025, 27)"
+  },
+  {
+   "id": "E-02",
+   "desc": "ILOSTAT vs 10x1514 fatal rate: 19 of 27 consistent, all 2007-2025",
+   "ok": true,
+   "detail": "(19, [2007, 2008, 2009])"
+  },
+  {
+   "id": "E-03",
+   "desc": "8 exceptions 1999-2006; |diff| 0.62 to 2.43 per 100,000; largest in 2001",
+   "ok": true,
+   "detail": "([1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006], 0.62, 2.43)"
+  },
+  {
+   "id": "E-04",
+   "desc": "ILOSTAT 2024/2025 rates 3.86 and 3.83; cases 827 and 872; workers 21,420,560 and 22,754,436",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E-05",
+   "desc": "1514 fatal rates 0.39 and 0.38 -> 3.861 and 3.832 per 100,000 recomputed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E-06",
+   "desc": "24 years with worker counts; rate vs cases/workers max residual 0.004729 within 0.0048 per 100,000",
+   "ok": true,
+   "detail": "(24, 0.004729)"
+  },
+  {
+   "id": "E-07",
+   "desc": "non-fatal injury indicators contain no Korean observations after 1993",
+   "ok": true,
+   "detail": "1993"
+  },
+  {
+   "id": "E-08",
+   "desc": "ILOSTAT cases 2024/2025 equal annual report accident deaths 827 and 872",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E-09",
+   "desc": "ILOSTAT workers equal published totals 21,420,560 and 22,754,436",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E-10",
+   "desc": "LFS coverage 36.67% (1999), 69.08% (2017), 74.65% (2024), 78.79% (2025); rise 42.11 pp",
+   "ok": true,
+   "detail": "(36.67, 69.08, 74.65, 78.79)"
+  },
+  {
+   "id": "E-11",
+   "desc": "insured +6.23% vs LFS employment +0.65%; coverage +4.14 pp",
+   "ok": true,
+   "detail": "(6.23, 0.65, 4.14)"
+  },
+  {
+   "id": "E-12",
+   "desc": "log decomposition 0.65 of 6.04 to employment and 5.40 to coverage",
+   "ok": true,
+   "detail": "(6.04, 0.65, 5.4)"
+  },
+  {
+   "id": "E-13",
+   "desc": "coverage-frozen insured 21,559,241 vs 22,754,436, excess 1,195,195",
+   "ok": true,
+   "detail": "(21559241, 1195195)"
+  },
+  {
+   "id": "E-14",
+   "desc": "LFS-denominator injury rate 0.4975% (2024) to 0.5094% (2025), +2.39%; official -2.99%",
+   "ok": true,
+   "detail": "(0.4975, 0.5094)"
+  },
+  {
+   "id": "E-15",
+   "desc": "LFS-denominator fatal rate 2.882 to 3.019 per 100,000, +4.76%; ILOSTAT 3.86 to 3.83, -0.78%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E-16",
+   "desc": "1999-2025 published fatal rate -79.82%, LFS-denominator -56.61%, gap 23.21 pp",
+   "ok": true,
+   "detail": "(-79.82, -56.61)"
+  },
+  {
+   "id": "E-17",
+   "desc": "24 paired years: official/LFS rate ratio equals employment/insured (identity residual < 1e-12)",
+   "ok": true,
+   "detail": "(24, 4.440892098500626e-16)"
+  },
+  {
+   "id": "E-T-00",
+   "desc": "3.6 token present: 1999 to 2025",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E-T-01",
+   "desc": "3.6 token present: Nineteen of the 27 comparison years, all 2007 to 2025",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E-T-02",
+   "desc": "3.6 token present: within 0.05 per 100,000",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E-T-03",
+   "desc": "3.6 token present: 1999 to 2006",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E-T-04",
+   "desc": "3.6 token present: differed by 0.62 to 2.43 per 100,000",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E-T-05",
+   "desc": "3.6 token present: largest in 2001",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E-T-06",
+   "desc": "3.6 token present: 3.86 and 3.83 per 100,000",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E-T-07",
+   "desc": "3.6 token present: 0.39 and 0.38 per 10,000",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E-T-08",
+   "desc": "3.6 token present: 3.861 and 3.832",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E-T-09",
+   "desc": "3.6 token present: 827 and 872, equal to annual report counts",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E-T-10",
+   "desc": "3.6 token present: 21,420,560 and 22,754,436",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E-T-11",
+   "desc": "3.6 token present: across 24 years with worker counts",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E-T-12",
+   "desc": "3.6 token present: within 0.0048 per 100,000",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E-T-13",
+   "desc": "3.6 token present: no Korean observations after 1993",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E-T-14",
+   "desc": "3.6 token present: 36.67% of LFS employment (ILOSTAT, 2026) in 1999",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E-T-15",
+   "desc": "3.6 token present: 69.08% in 2017",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E-T-16",
+   "desc": "3.6 token present: 74.65% in 2024",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E-T-17",
+   "desc": "3.6 token present: 78.79% in 2025",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E-T-18",
+   "desc": "3.6 token present: 42.11 percentage points",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E-T-19",
+   "desc": "3.6 token present: Insured workers grew 6.23% in 2024-2025 while LFS employment grew 0.65%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E-T-20",
+   "desc": "3.6 token present: coverage rose 4.14 percentage points",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E-T-21",
+   "desc": "3.6 token present: 0.65 of the 6.04 log percentage points",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E-T-22",
+   "desc": "3.6 token present: 5.40 to coverage",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E-T-23",
+   "desc": "3.6 token present: At 2024 coverage, insured workers would have been 21,559,241",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E-T-24",
+   "desc": "3.6 token present: an excess of 1,195,195",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E-T-25",
+   "desc": "3.6 token present: 0.4975% in 2024 and 0.5094% in 2025",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E-T-26",
+   "desc": "3.6 token present: +2.39%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E-T-27",
+   "desc": "3.6 token present: fell 2.99% from 0.6665% to 0.6466%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E-T-28",
+   "desc": "3.6 token present: rose 4.76% from 2.882 to 3.019 per 100,000",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E-T-29",
+   "desc": "3.6 token present: fell 0.78% from 3.86 to 3.83",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E-T-30",
+   "desc": "3.6 token present: fell 79.82%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E-T-31",
+   "desc": "3.6 token present: LFS-denominator rate 56.61%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E-T-32",
+   "desc": "3.6 token present: 23.21 percentage points",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E-T-33",
+   "desc": "3.6 token present: across 24 paired years",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "U-OLS-RATE",
+   "desc": "RATE annualised -1.21 and OLS CI [-1.83, -0.59] match U3 JSON",
+   "ok": true,
+   "detail": "(-1.21, -1.83, -0.59)"
+  },
+  {
+   "id": "U-JK-RATE",
+   "desc": "RATE jackknife range [-1.35, -1.11] matches U3",
+   "ok": true,
+   "detail": "(-1.35, -1.11)"
+  },
+  {
+   "id": "U-BOOT-RATE",
+   "desc": "RATE block bootstrap CI reproduces U3 JSON",
+   "ok": true,
+   "detail": "(-2.1786, -0.2367)"
+  },
+  {
+   "id": "U-HAC-U3-RATE",
+   "desc": "RATE U3 stored HAC CI matches corrected Newey-West formula",
+   "ok": true,
+   "detail": "(-2.1203, -0.2964)"
+  },
+  {
+   "id": "U-HAC-CORRECT-RATE",
+   "desc": "RATE correct Newey-West HAC lag-3 CI [-2.12, -0.3] matches U3 [-2.12, -0.3]",
+   "ok": true,
+   "detail": "{'correct': [-2.12, -0.3], 'u3': [-2.12, -0.3], 'ratio_u3_over_correct_se': 8.08}"
+  },
+  {
+   "id": "U-T4ROW-RATE",
+   "desc": "Table 4 row present for Overall injury rate",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "id": "U-OLS-LT300_RATE",
+   "desc": "LT300_RATE annualised -1.85 and OLS CI [-2.39, -1.31] match U3 JSON",
+   "ok": true,
+   "detail": "(-1.85, -2.39, -1.31)"
+  },
+  {
+   "id": "U-JK-LT300_RATE",
+   "desc": "LT300_RATE jackknife range [-1.99, -1.78] matches U3",
+   "ok": true,
+   "detail": "(-1.99, -1.78)"
+  },
+  {
+   "id": "U-BOOT-LT300_RATE",
+   "desc": "LT300_RATE block bootstrap CI reproduces U3 JSON",
+   "ok": true,
+   "detail": "(-2.6751, -1.0127)"
+  },
+  {
+   "id": "U-HAC-U3-LT300_RATE",
+   "desc": "LT300_RATE U3 stored HAC CI matches corrected Newey-West formula",
+   "ok": true,
+   "detail": "(-2.6184, -1.0769)"
+  },
+  {
+   "id": "U-HAC-CORRECT-LT300_RATE",
+   "desc": "LT300_RATE correct Newey-West HAC lag-3 CI [-2.62, -1.08] matches U3 [-2.62, -1.08]",
+   "ok": true,
+   "detail": "{'correct': [-2.62, -1.08], 'u3': [-2.62, -1.08], 'ratio_u3_over_correct_se': 8.08}"
+  },
+  {
+   "id": "U-T4ROW-LT300_RATE",
+   "desc": "Table 4 row present for Rate, <300 workers",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "id": "U-OLS-FATAL_RATE_10K",
+   "desc": "FATAL_RATE_10K annualised -5.88 and OLS CI [-6.31, -5.44] match U3 JSON",
+   "ok": true,
+   "detail": "(-5.88, -6.31, -5.44)"
+  },
+  {
+   "id": "U-JK-FATAL_RATE_10K",
+   "desc": "FATAL_RATE_10K jackknife range [-5.99, -5.68] matches U3",
+   "ok": true,
+   "detail": "(-5.99, -5.68)"
+  },
+  {
+   "id": "U-BOOT-FATAL_RATE_10K",
+   "desc": "FATAL_RATE_10K block bootstrap CI reproduces U3 JSON",
+   "ok": true,
+   "detail": "(-6.4731, -5.2447)"
+  },
+  {
+   "id": "U-HAC-U3-FATAL_RATE_10K",
+   "desc": "FATAL_RATE_10K U3 stored HAC CI matches corrected Newey-West formula",
+   "ok": true,
+   "detail": "(-6.569, -5.1821)"
+  },
+  {
+   "id": "U-HAC-CORRECT-FATAL_RATE_10K",
+   "desc": "FATAL_RATE_10K correct Newey-West HAC lag-3 CI [-6.57, -5.18] matches U3 [-6.57, -5.18]",
+   "ok": true,
+   "detail": "{'correct': [-6.57, -5.18], 'u3': [-6.57, -5.18], 'ratio_u3_over_correct_se': 8.08}"
+  },
+  {
+   "id": "U-T4ROW-FATAL_RATE_10K",
+   "desc": "Table 4 row present for Accident fatality rate",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "id": "U-OLS-DEATHS",
+   "desc": "DEATHS annualised -0.8 and OLS CI [-1.3, -0.3] match U3 JSON",
+   "ok": true,
+   "detail": "(-0.8, -1.3, -0.3)"
+  },
+  {
+   "id": "U-JK-DEATHS",
+   "desc": "DEATHS jackknife range [-0.94, -0.7] matches U3",
+   "ok": true,
+   "detail": "(-0.94, -0.7)"
+  },
+  {
+   "id": "U-BOOT-DEATHS",
+   "desc": "DEATHS block bootstrap CI reproduces U3 JSON",
+   "ok": true,
+   "detail": "(-1.563, -0.0365)"
+  },
+  {
+   "id": "U-HAC-U3-DEATHS",
+   "desc": "DEATHS U3 stored HAC CI matches corrected Newey-West formula",
+   "ok": true,
+   "detail": "(-1.5014, -0.097)"
+  },
+  {
+   "id": "U-HAC-CORRECT-DEATHS",
+   "desc": "DEATHS correct Newey-West HAC lag-3 CI [-1.5, -0.1] matches U3 [-1.5, -0.1]",
+   "ok": true,
+   "detail": "{'correct': [-1.5, -0.1], 'u3': [-1.5, -0.1], 'ratio_u3_over_correct_se': 8.08}"
+  },
+  {
+   "id": "U-T4ROW-DEATHS",
+   "desc": "Table 4 row present for Deaths",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "id": "U-OLS-DISEASE",
+   "desc": "DISEASE annualised 6.99 and OLS CI [5.24, 8.77] match U3 JSON",
+   "ok": true,
+   "detail": "(6.99, 5.24, 8.77)"
+  },
+  {
+   "id": "U-JK-DISEASE",
+   "desc": "DISEASE jackknife range [6.34, 7.29] matches U3",
+   "ok": true,
+   "detail": "(6.34, 7.29)"
+  },
+  {
+   "id": "U-BOOT-DISEASE",
+   "desc": "DISEASE block bootstrap CI reproduces U3 JSON",
+   "ok": true,
+   "detail": "(4.462, 9.5901)"
+  },
+  {
+   "id": "U-HAC-U3-DISEASE",
+   "desc": "DISEASE U3 stored HAC CI matches corrected Newey-West formula",
+   "ok": true,
+   "detail": "(4.503, 9.5383)"
+  },
+  {
+   "id": "U-HAC-CORRECT-DISEASE",
+   "desc": "DISEASE correct Newey-West HAC lag-3 CI [4.5, 9.54] matches U3 [4.5, 9.54]",
+   "ok": true,
+   "detail": "{'correct': [4.5, 9.54], 'u3': [4.5, 9.54], 'ratio_u3_over_correct_se': 8.08}"
+  },
+  {
+   "id": "U-T4ROW-DISEASE",
+   "desc": "Table 4 row present for Disease cases",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "id": "U-01",
+   "desc": "all five OLS and bootstrap intervals exclude zero (U3/U4)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "U-02",
+   "desc": "correct HAC lag-3 intervals exclude zero for five of five series and match U4",
+   "ok": true,
+   "detail": "{'correct_excl_zero': 5, 'u4_stored': 5}"
+  },
+  {
+   "id": "U-03",
+   "desc": "correct HAC/OLS width ratios 1.39 to 1.60 match U4",
+   "ok": true,
+   "detail": "{'correct': [1.39, 1.6], 'u4': [1.39, 1.6]}"
+  },
+  {
+   "id": "U-04",
+   "desc": "jackknife signs stable for all five; max deviation 0.65 pp (disease)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "U-05",
+   "desc": "overall rate jackknife range -1.35% to -1.11%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "U-T4-Overall injury rate",
+   "desc": "Table 4 HAC cell for Overall injury rate no longer contains stale value [-8.31, 6.44]",
+   "ok": true,
+   "detail": "[-2.12, -0.30]"
+  },
+  {
+   "id": "U-T4-Rate, <300 workers",
+   "desc": "Table 4 HAC cell for Rate, <300 workers no longer contains stale value [-7.88, 4.58]",
+   "ok": true,
+   "detail": "[-2.62, -1.08]"
+  },
+  {
+   "id": "U-T4-Accident fatality rate",
+   "desc": "Table 4 HAC cell for Accident fatality rate no longer contains stale value [-11.32, -0.11]",
+   "ok": true,
+   "detail": "[-6.57, -5.18]"
+  },
+  {
+   "id": "U-T4-Deaths",
+   "desc": "Table 4 HAC cell for Deaths no longer contains stale value [-6.31, 5.04]",
+   "ok": true,
+   "detail": "[-1.50, -0.10]"
+  },
+  {
+   "id": "U-T4-Disease cases",
+   "desc": "Table 4 HAC cell for Disease cases no longer contains stale value [-11.53, 29.39]",
+   "ok": true,
+   "detail": "[4.50, 9.54]"
+  },
+  {
+   "id": "U-T4C-Overall injury rate",
+   "desc": "Table 4 HAC cell for Overall injury rate should be [-2.12, -0.30] under correct Newey-West",
+   "ok": true,
+   "detail": "[-2.12, -0.30]"
+  },
+  {
+   "id": "U-T4C-Rate, <300 workers",
+   "desc": "Table 4 HAC cell for Rate, <300 workers should be [-2.62, -1.08] under correct Newey-West",
+   "ok": true,
+   "detail": "[-2.62, -1.08]"
+  },
+  {
+   "id": "U-T4C-Accident fatality rate",
+   "desc": "Table 4 HAC cell for Accident fatality rate should be [-6.57, -5.18] under correct Newey-West",
+   "ok": true,
+   "detail": "[-6.57, -5.18]"
+  },
+  {
+   "id": "U-T4C-Deaths",
+   "desc": "Table 4 HAC cell for Deaths should be [-1.50, -0.10] under correct Newey-West",
+   "ok": true,
+   "detail": "[-1.50, -0.10]"
+  },
+  {
+   "id": "U-T4C-Disease cases",
+   "desc": "Table 4 HAC cell for Disease cases should be [4.50, 9.54] under correct Newey-West",
+   "ok": true,
+   "detail": "[4.50, 9.54]"
+  },
+  {
+   "id": "U-06",
+   "desc": "manuscript 3.7 states all five HAC intervals exclude zero with corrected FATAL interval",
+   "ok": true,
+   "detail": "{'correct_excl_zero': 5, 'manuscript_claim_present': True}"
+  },
+  {
+   "id": "U-07",
+   "desc": "manuscript 3.7 states HAC intervals 1.39 to 1.60 times wider than OLS",
+   "ok": true,
+   "detail": "{'correct': [1.39, 1.6]}"
+  },
+  {
+   "id": "U-08",
+   "desc": "manuscript 4.4 states OLS, bootstrap and HAC intervals exclude zero for all five",
+   "ok": true,
+   "detail": "{'correct_excl_zero': 5}"
+  },
+  {
+   "id": "U-09",
+   "desc": "manuscript 4.5 no longer claims four of five HAC intervals include zero; zero include zero",
+   "ok": true,
+   "detail": "{'correct_include_zero': 0}"
+  },
+  {
+   "id": "U-T-00",
+   "desc": "3.7/Table 4 token present: [-1.83%, -0.59%]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "U-T-01",
+   "desc": "3.7/Table 4 token present: -1.85% for the under-300 rate",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "U-T-02",
+   "desc": "3.7/Table 4 token present: -5.88% for the accident fatality rate",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "U-T-03",
+   "desc": "3.7/Table 4 token present: -0.80% for deaths",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "U-T-04",
+   "desc": "3.7/Table 4 token present: +6.99% for disease cases",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "U-T-05",
+   "desc": "3.7/Table 4 token present: [-2.12, -0.30]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "U-T-06",
+   "desc": "3.7/Table 4 token present: [-2.62, -1.08]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "U-T-07",
+   "desc": "3.7/Table 4 token present: [-6.57, -5.18]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "U-T-08",
+   "desc": "3.7/Table 4 token present: [-1.50, -0.10]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "U-T-09",
+   "desc": "3.7/Table 4 token present: [4.50, 9.54]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "U-T-10",
+   "desc": "3.7/Table 4 token present: [-2.18, -0.24]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "U-T-11",
+   "desc": "3.7/Table 4 token present: [-2.68, -1.01]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "U-T-12",
+   "desc": "3.7/Table 4 token present: [-6.47, -5.24]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "U-T-13",
+   "desc": "3.7/Table 4 token present: [-1.56, -0.04]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "U-T-14",
+   "desc": "3.7/Table 4 token present: [4.46, 9.59]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "U-T-15",
+   "desc": "3.7/Table 4 token present: [-1.35, -1.11]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "U-T-16",
+   "desc": "3.7/Table 4 token present: [-1.99, -1.78]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "U-T-17",
+   "desc": "3.7/Table 4 token present: [-5.99, -5.68]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "U-T-18",
+   "desc": "3.7/Table 4 token present: [-0.94, -0.70]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "U-T-19",
+   "desc": "3.7/Table 4 token present: [6.34, 7.29]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "U-T-20",
+   "desc": "3.7/Table 4 token present: maximum deviation 0.65 percentage points",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "M-01",
+   "desc": "8102 all-cause rate 0.9879 per 10,000 printed 0.99",
+   "ok": true,
+   "detail": "0.987939"
+  },
+  {
+   "id": "M-02",
+   "desc": "1514 accident rate 0.3832 per 10,000",
+   "ok": true,
+   "detail": "0.383222"
+  },
+  {
+   "id": "M-03",
+   "desc": "exact ratio 2.577982 = 1 + 1,376/872",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "M-04",
+   "desc": "printed ratio 2.605 in rounding interval [2.5584, 2.6533]",
+   "ok": true,
+   "detail": "(2.5584, 2.6533)"
+  },
+  {
+   "id": "M-05",
+   "desc": "8102 narrative anchors 2001 2.6, 2010 1.36, 2021 1.07, 2022 1.10, 2023 0.98 and death counts 2024/2025",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "M-06",
+   "desc": "release lag: page 2026-12-08 vs Q3 attachment 2026-12-09, one day before release, lag one quarter",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "M-07",
+   "desc": "Q2 values 0.32%, 1,049 deaths, 20,419 disease cases; Q3 0.50%, 118,028 victims, 1,564 deaths, 584 accident deaths, 31,496 disease cases",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "M-08",
+   "desc": "Q3 vs Q2 differences: rate 0.18 pp, victims 42,156, deaths 515",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "M-09",
+   "desc": "five 2025 values matched across the 1514 table and the annual report",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "M-T-00",
+   "desc": "3.8 token present: 8102 defines the occupational fatality rate as all deaths per 10,000 insured workers",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "M-T-01",
+   "desc": "3.8 token present: 2,248/22,754,436 times 10,000 = 0.9879, printed 0.99",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "M-T-02",
+   "desc": "3.8 token present: accident fatality rate of 0.38 per 10,000 (0.3832 recomputed) based on 872 accident deaths",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "M-T-03",
+   "desc": "3.8 token present: exact ratio is 2.577982",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "M-T-04",
+   "desc": "3.8 token present: equal to 1 + 1,376/872",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "M-T-05",
+   "desc": "3.8 token present: printed ratio 2.605 lies in",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "M-T-06",
+   "desc": "3.8 token present: [2.5584, 2.6533]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "M-T-07",
+   "desc": "3.8 token present: 2.6 (2001), 1.36 (2010), 1.07 (2021), 1.10 (2022) and 0.98 (2023)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "M-T-08",
+   "desc": "3.8 token present: last updated on 8 December 2026",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "M-T-09",
+   "desc": "3.8 token present: 0.32%, 1,049 deaths and 20,419 disease cases",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "M-T-10",
+   "desc": "3.8 token present: released on 16 September 2026",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "M-T-11",
+   "desc": "3.8 token present: released on 9 December 2026",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "M-T-12",
+   "desc": "3.8 token present: 0.50%, 118,028 victims, 1,564 deaths, 584 accident deaths and 31,496 disease cases",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "M-T-13",
+   "desc": "3.8 token present: preceded the release by one day",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "M-T-14",
+   "desc": "3.8 token present: differed by 0.18 percentage points in rate, 42,156 victims and 515 deaths",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "M-T-15",
+   "desc": "3.8 token present: five 2025 values matched",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T-A0",
+   "desc": "abstract ends with U4 prewritten conclusion sentence verbatim",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T-A1",
+   "desc": "abstract token: 132 of 133",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T-A2",
+   "desc": "abstract token: 2003 death change printed as 10.9%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T-A3",
+   "desc": "abstract token: 2024-2025 rate 0.67% to 0.65%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T-A4",
+   "desc": "abstract token: victims rose 3.05%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T-A5",
+   "desc": "abstract token: denominator rose 6.23%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T-A6",
+   "desc": "abstract token: assigning +3.05% to numerator",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T-A7",
+   "desc": "abstract token: -5.86% to the denominator",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T-A8",
+   "desc": "abstract token: -2.99% to the net change",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T-A9",
+   "desc": "abstract token: 0.69% below the published total",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T-A10",
+   "desc": "abstract token: 156,660 insured workers below total",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T-I0",
+   "desc": "4.4 implications equals U4 prewritten paragraph with only the P1 B transfer clause replaced",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T-I1",
+   "desc": "4.4 three denominator specs -2.99%, -2.32%, +2.39% and spread 5.38 pp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T-I2",
+   "desc": "4.4 fatal rate changes -0.74% and -0.78% to +4.76%, spread 5.54 pp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T-I3",
+   "desc": "4.4 fatal spread: 4.76 - (-0.78) = 5.54",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T-I4",
+   "desc": "4.4 overall spread: 2.3902 - (-2.9879) = 5.38",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T-I5",
+   "desc": "4.4 window range -27.78% to +35.42%, spread 63.20 pp, 15/2/10",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T-I6",
+   "desc": "4.4 75.9 times its admissible bound of 0.0939 and count-cell bounds at most 0.1178",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T-I7",
+   "desc": "4.4 ILOSTAT 19 of 27, LFS coverage 42.11 pp, 23.21 pp difference",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T-I8",
+   "desc": "4.4 third reading rule text (OLS, bootstrap and HAC exclude zero for all five; width 1.39 to 1.60)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T-C0",
+   "desc": "Conclusions equals U4 prewritten paragraph with only the P1 B transfer clause replaced",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T-C1",
+   "desc": "Conclusions numbers match Abstract and Results",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T-L1",
+   "desc": "4.5 limitations contain revised wide-interval sentence and no stale four-of-five HAC claim",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "W-T2-1998",
+   "desc": "Table 2 row 1998 matches annual panel",
+   "ok": true,
+   "detail": "(['0.68', '0.87', '2.19', '2,212', '1,838'], ['0.68', '0.87', '2.19', '2,212', '1,838'])"
+  },
+  {
+   "id": "W-T2-2002",
+   "desc": "Table 2 row 2002 matches annual panel",
+   "ok": true,
+   "detail": "(['0.77', '0.92', '1.14', '2,605', '5,417'], ['0.77', '0.92', '1.14', '2,605', '5,417'])"
+  },
+  {
+   "id": "W-T2-2003",
+   "desc": "Table 2 row 2003 matches annual panel",
+   "ok": true,
+   "detail": "(['0.90', '1.02', '1.24', '2,701', '9,130'], ['0.90', '1.02', '1.24', '2,701', '9,130'])"
+  },
+  {
+   "id": "W-T2-2010",
+   "desc": "Table 2 row 2010 matches annual panel",
+   "ok": true,
+   "detail": "(['0.69', '0.83', '0.78', '1,931', '7,803'], ['0.69', '0.83', '0.78', '1,931', '7,803'])"
+  },
+  {
+   "id": "W-T2-2014",
+   "desc": "Table 2 row 2014 matches annual panel",
+   "ok": true,
+   "detail": "(['0.53', '0.61', '0.58', '1,850', '7,678'], ['0.53', '0.61', '0.58', '1,850', '7,678'])"
+  },
+  {
+   "id": "W-T2-2017",
+   "desc": "Table 2 row 2017 matches annual panel",
+   "ok": true,
+   "detail": "(['0.48', '0.55', '0.52', '1,957', '9,183'], ['0.48', '0.55', '0.52', '1,957', '9,183'])"
+  },
+  {
+   "id": "W-T2-2018",
+   "desc": "Table 2 row 2018 matches annual panel",
+   "ok": true,
+   "detail": "(['0.54', '0.60', '0.51', '2,142', '11,473'], ['0.54', '0.60', '0.51', '2,142', '11,473'])"
+  },
+  {
+   "id": "W-T2-2024",
+   "desc": "Table 2 row 2024 matches annual panel",
+   "ok": true,
+   "detail": "(['0.67', '0.70', '0.39', '2,098', '26,998'], ['0.67', '0.70', '0.39', '2,098', '26,998'])"
+  },
+  {
+   "id": "W-T2-2025",
+   "desc": "Table 2 row 2025 matches annual panel",
+   "ok": true,
+   "detail": "(['0.65', '0.70', '0.38', '2,248', '33,825'], ['0.65', '0.70', '0.38', '2,248', '33,825'])"
+  },
+  {
+   "id": "W-T2",
+   "desc": "Table 2 nine rows match the annual panel",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "W-T3-Victims (n)",
+   "desc": "Table 3 row matches: Victims (n)",
+   "ok": true,
+   "detail": "['142,771', '147,130', '+4,359 (+3.05%)']"
+  },
+  {
+   "id": "W-T3-Insured workers (n)",
+   "desc": "Table 3 row matches: Insured workers (n)",
+   "ok": true,
+   "detail": "['21,420,560', '22,754,436', '+1,333,876 (+6.23%)']"
+  },
+  {
+   "id": "W-T3-Published injury rate (%)",
+   "desc": "Table 3 row matches: Published injury rate (%)",
+   "ok": true,
+   "detail": "['0.67', '0.65', '-0.02 percentage points (-2.99% precise)']"
+  },
+  {
+   "id": "W-T3-Rounding interval for rate change (%)",
+   "desc": "Table 3 row matches: Rounding interval for rate change (%)",
+   "ok": true,
+   "detail": "['-', '-', '[-4.44, -1.50], contains -2.99']"
+  },
+  {
+   "id": "W-T3-Recomputed injury rate (%)",
+   "desc": "Table 3 row matches: Recomputed injury rate (%)",
+   "ok": true,
+   "detail": "['0.6665', '0.6466', '-0.0199 percentage points']"
+  },
+  {
+   "id": "W-T3-Victim effect (%)",
+   "desc": "Table 3 row matches: Victim effect (%)",
+   "ok": true,
+   "detail": "['-', '-', '+3.053']"
+  },
+  {
+   "id": "W-T3-Denominator effect (%)",
+   "desc": "Table 3 row matches: Denominator effect (%)",
+   "ok": true,
+   "detail": "['-', '-', '-5.862']"
+  },
+  {
+   "id": "W-T3-Net rate change (%)",
+   "desc": "Table 3 row matches: Net rate change (%)",
+   "ok": true,
+   "detail": "['-', '-', '-2.988']"
+  },
+  {
+   "id": "W-T3-Counterfactual 2025 rate with 2024 denominator (%)",
+   "desc": "Table 3 row matches: Counterfactual 2025 rate with 2024 denominator (%)",
+   "ok": true,
+   "detail": "['-', '0.6869', '+3.05 against precise 2024 (2.52 against printed 0.67)']"
+  },
+  {
+   "id": "W-T3-Break-even 2025 insured count at observed victims (n)",
+   "desc": "Table 3 row matches: Break-even 2025 insured count at observed victims (n)",
+   "ok": true,
+   "detail": "['-', '22,074,560', 'Observed 22,754,436']"
+  },
+  {
+   "id": "W-T3-Rounding interval for accident fatality rate change (%)",
+   "desc": "Table 3 row matches: Rounding interval for accident fatality rate change (%)",
+   "ok": true,
+   "detail": "['-', '-', '[-5.06, 0.00], includes zero; count-based -0.74']"
+  },
+  {
+   "id": "W-T3-2025 rate with component-sum denominator (%)",
+   "desc": "Table 3 row matches: 2025 rate with component-sum denominator (%)",
+   "ok": true,
+   "detail": "['-', '0.6511', '-2.32 against 2024']"
+  },
+  {
+   "id": "W-T3-Industry sum of insured workers (n)",
+   "desc": "Table 3 row matches: Industry sum of insured workers (n)",
+   "ok": true,
+   "detail": "['21,420,560', '22,597,776', '2025 gap 156,660 (0.69%)']"
+  },
+  {
+   "id": "W-T3-Size sum of insured workers (n)",
+   "desc": "Table 3 row matches: Size sum of insured workers (n)",
+   "ok": true,
+   "detail": "['21,420,560', '22,597,776', '2025 gap 156,660 (0.69%)']"
+  },
+  {
+   "id": "W-T3-Victims, <300 workers (n)",
+   "desc": "Table 3 row matches: Victims, <300 workers (n)",
+   "ok": true,
+   "detail": "['123,654', '128,256', '+4,602']"
+  },
+  {
+   "id": "W-T3-Insured, <300 workers (n)",
+   "desc": "Table 3 row matches: Insured, <300 workers (n)",
+   "ok": true,
+   "detail": "['17,588,746', '18,297,939', '+709,193']"
+  },
+  {
+   "id": "W-T3-Recomputed rate, <300 workers (%)",
+   "desc": "Table 3 row matches: Recomputed rate, <300 workers (%)",
+   "ok": true,
+   "detail": "['0.7030', '0.7009', '-0.30%']"
+  },
+  {
+   "id": "W-T3-Victims, 300 or more workers (n)",
+   "desc": "Table 3 row matches: Victims, 300 or more workers (n)",
+   "ok": true,
+   "detail": "['19,117', '18,874', '-243']"
+  },
+  {
+   "id": "W-T3-Insured, 300 or more workers (n)",
+   "desc": "Table 3 row matches: Insured, 300 or more workers (n)",
+   "ok": true,
+   "detail": "['3,831,814', '4,299,837', '+468,023']"
+  },
+  {
+   "id": "W-T3-Recomputed rate, 300 or more workers (%)",
+   "desc": "Table 3 row matches: Recomputed rate, 300 or more workers (%)",
+   "ok": true,
+   "detail": "['0.4989', '0.4389', '-12.02%']"
+  },
+  {
+   "id": "W-T3-Injury rate with LFS employment denominator (%)",
+   "desc": "Table 3 row matches: Injury rate with LFS employment denominator (%)",
+   "ok": true,
+   "detail": "['0.4975', '0.5094', '+2.39%']"
+  },
+  {
+   "id": "W-T3-Accident fatality rate with LFS denominator (per 100,000)",
+   "desc": "Table 3 row matches: Accident fatality rate with LFS denominator (per 100,000)",
+   "ok": true,
+   "detail": "['2.8820', '3.0193', '+4.76%']"
+  },
+  {
+   "id": "W-T3",
+   "desc": "Table 3 22 rows match",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "W-X1",
+   "desc": "Table 3 victim and insured deltas recompute",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "W-X2",
+   "desc": "Table 3 300+ insured +468,023 and victims -243",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "W-X3",
+   "desc": "Table 3 <300 insured +709,193 and victims +4,602",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "W-X4",
+   "desc": "Table 3 300+ insured +12.21% and victims -1.27%",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "status": "PASS"
+}

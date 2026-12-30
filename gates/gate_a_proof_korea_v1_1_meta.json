@@ -1,0 +1,243 @@
+{
+  "generated": "2026-12-31 03:54:47",
+  "journal": "Journal of Applied Statistics (Taylor & Francis / Routledge)",
+  "article_type": "Research Article (single-anonymized main manuscript)",
+  "source": {
+    "file": "Manuscript_en_v1_1_JAS.md",
+    "sha256": "aea4b9f6dc2a56d564a9e88664d9cb1a848156c8d451d9262032f4b98b5f0a82",
+    "bytes": 54407,
+    "lines": 319
+  },
+  "figures": [
+    {
+      "file": "Figure1_Korea_annual_series_breaks.png",
+      "sha256": "73fd0312b3fdac6fe7bc13c9ad1622bf8f2943f589a620ac24de9f8fe7e9e4b5",
+      "bytes": 777537
+    },
+    {
+      "file": "Figure2_Korea_rate_decline_denominator_closure.png",
+      "sha256": "4919b7a15b195d6160a123b12ee4502afad6a429effc680c8d66a5d7da97a35a",
+      "bytes": 534343
+    },
+    {
+      "file": "Figure3_Korea_external_products_rule_steps.png",
+      "sha256": "e07815a8dec0b511982c98eb39c3dbd12078daa14ff6396198402dcb652a4e4d",
+      "bytes": 587596
+    }
+  ],
+  "outputs": {
+    "docx": {
+      "file": "GateA_proof_Manuscript_en_v1_1_JAS.docx",
+      "sha256": "39d08faa15c08ec6dd1adf43cbba47cb6bc54f74810860b06cfb306ff2e9becb",
+      "bytes": 1693064
+    },
+    "pdf": {
+      "file": "GateA_proof_Manuscript_en_v1_1_JAS.pdf",
+      "sha256": "31c1fa73764620374a0e35a67327308f82ab32962be1420dc2267e29e047ebd0",
+      "bytes": 818368
+    }
+  },
+  "word_pages": 31,
+  "word_words": 7795,
+  "pdf_pages": 31,
+  "page_of_refs": null,
+  "page_of_tables": 21,
+  "page_of_figleg": 29,
+  "line_numbers": {
+    "count": 613,
+    "min": 2,
+    "max": 614,
+    "continuous": true
+  },
+  "build": {
+    "tables": 4,
+    "figures": 3,
+    "headings": [
+      "Abstract",
+      "1. Introduction",
+      "2. Methods",
+      "3. Results",
+      "4. Discussion",
+      "5. Conclusions",
+      "Declarations",
+      "References",
+      "Tables",
+      "Figure legends"
+    ],
+    "table_font_pt": {
+      "Table 1": 9.0,
+      "Table 2": 9.0,
+      "Table 3": 9.0,
+      "Table 4": 9.0
+    }
+  },
+  "format": {
+    "page": "A4",
+    "margins_cm": 2.54,
+    "font": "Times New Roman",
+    "body_pt": 12,
+    "body_line_spacing": 2.0,
+    "caption_pt": 9.5,
+    "caption_line_spacing": 1.15,
+    "figure_width_cm": 14.0,
+    "line_numbers": "continuous, left margin",
+    "footer": "Page X of Y"
+  },
+  "pages": [
+    {
+      "page": 1,
+      "chars": 1882,
+      "head": "Page 1 of 31 Six measurement operators for auditing official statistics: application to 2 South Korea's work accident series, 1998-2025 3 Abstract 4 R"
+    },
+    {
+      "page": 2,
+      "chars": 2016,
+      "head": "Page 2 of 31 component closure (C), break direction (B), metric divergence (M) and release lag (L). We 26 apply them to South Korea's indicator 1514 s"
+    },
+    {
+      "page": 3,
+      "chars": 1998,
+      "head": "Page 3 of 31 Three statistical literatures inform how such a series is read. Probabilistic record linkage 50 scores agreement across files and adjusts"
+    },
+    {
+      "page": 4,
+      "chars": 1985,
+      "head": "Page 4 of 31 PMC. We report following STROBE, adapted to aggregate tables. The analysis plan was 74 fixed before the operator calculations: primary ou"
+    },
+    {
+      "page": 5,
+      "chars": 2038,
+      "head": "Page 5 of 31 January 2018, ordinary commuting accidents have been excluded from the injury count. 98 Deaths exclude off-site traffic accidents (except"
+    },
+    {
+      "page": 6,
+      "chars": 2085,
+      "head": "Page 6 of 31 The decomposition operator D writes r_t = 100 V_t/N_t (victims V_t, insured workers N_t). 122 With rho_V = V_t/V_{t-1}, rho_N = N_t/N_{t-"
+    },
+    {
+      "page": 7,
+      "chars": 2088,
+      "head": "Page 7 of 31 The release-lag operator L compares the vintage of a narrative page with the latest dated 146 attachment. It records the narrative update"
+    },
+    {
+      "page": 8,
+      "chars": 2081,
+      "head": "Page 8 of 31 ILOSTAT rate as fatal cases divided by reference-group workers and compared counts with 170 national totals. The second series is total e"
+    },
+    {
+      "page": 9,
+      "chars": 1992,
+      "head": "Page 9 of 31 starts. R7 recomputes log-linear trends for nine break-aligned windows and the full period 194 excluding 2020-2021. R8 allocates the 156,"
+    },
+    {
+      "page": 10,
+      "chars": 2095,
+      "head": "Page 10 of 31 death change printed 10.9% whereas levels 2,605 (2002) to 2,701 (2003) give 3.69%, a 218 difference of 7.21 percentage points; the level"
+    },
+    {
+      "page": 11,
+      "chars": 2141,
+      "head": "Page 11 of 31 from 1,838 in 1998 to 33,825 in 2025 (31,987, +1,740.32%, 18.4-fold), from 18.91% of 242 victims in 2024 to 22.99% in 2025; the deaths-t"
+    },
+    {
+      "page": 12,
+      "chars": 1907,
+      "head": "Page 12 of 31 workers stayed at or below 22,074,560, a growth of 3.05% rather than 6.23%; at the observed 266 denominator the break-even victim count "
+    },
+    {
+      "page": 13,
+      "chars": 1961,
+      "head": "Page 13 of 31 strata, 300 or more workers falls more than fewer than 300 in all three scenarios (-15.11% to 289 -12.02% against -1.14% to -0.30%). 290"
+    },
+    {
+      "page": 14,
+      "chars": 2084,
+      "head": "Page 14 of 31 followed by declines (0.53% to 0.50%, victims 90,909 to 90,129, deaths 1,850 to 1,810, 312 kappa = +1), although the step cannot be sepa"
+    },
+    {
+      "page": 15,
+      "chars": 2134,
+      "head": "Page 15 of 31 in 2024-2025 while LFS employment grew 0.65%, so coverage rose 4.14 percentage points; a 336 log decomposition attributes 0.65 of the 6."
+    },
+    {
+      "page": 16,
+      "chars": 1922,
+      "head": "Page 16 of 31 2.6 (2001), 1.36 (2010), 1.07 (2021), 1.10 (2022) and 0.98 (2023), with the 2025 and 2024 360 death counts. 361 The 1514 webpage narrati"
+    },
+    {
+      "page": 17,
+      "chars": 1993,
+      "head": "Page 17 of 31 Orellana et al. (2021) used capture-recapture methods to show organisational factors shape 384 injury reporting in Sweden; Kreshpaj et a"
+    },
+    {
+      "page": 18,
+      "chars": 2121,
+      "head": "Page 18 of 31 The 2018 increase may reflect reporting, enforcement, claim recognition or injury occurrence; 407 the report notes increases across inju"
+    },
+    {
+      "page": 19,
+      "chars": 2047,
+      "head": "Page 19 of 31 Second, state the starting year and window distribution: across 27 start years the overall rate 431 change ranges from -27.78% to +35.42"
+    },
+    {
+      "page": 20,
+      "chars": 1988,
+      "head": "Page 20 of 31 the annualised change describes 28 observations with breaks. Worst-case allocation changes 455 the level of small categories, although l"
+    },
+    {
+      "page": 21,
+      "chars": 1746,
+      "head": "Page 21 of 31 available in the public project repository (repository URL on the title page). Supplementary 479 Tables S1 to S6 and the literature sear"
+    },
+    {
+      "page": 22,
+      "chars": 1704,
+      "head": "Page 22 of 31 ILOSTAT. (2026). Fatal occupational injuries and employed persons by sex and migrant 503 status (indicators INJ_FATL_SEX_MIG_RT_A, INJ_F"
+    },
+    {
+      "page": 23,
+      "chars": 1802,
+      "head": "Page 23 of 31 Ministry of Employment and Labor. (2026a). e-Nara indicator 1514: industrial accident 525 status, 1998-2025 [Internet]. Sejong: Ministry"
+    },
+    {
+      "page": 24,
+      "chars": 1366,
+      "head": "Page 24 of 31 Park, H., Woo, M., and Lee, W. (2026). Early effects of the Serious Accidents Punishment 548 Act on occupational health outcomes in Kore"
+    },
+    {
+      "page": 25,
+      "chars": 2055,
+      "head": "Page 25 of 31 Tables 565 Table 1. The six measurement operators: statistic, decision rule and benchmark result 566 on indicator 1514 567 Operator Stat"
+    },
+    {
+      "page": 26,
+      "chars": 1435,
+      "head": "Page 26 of 31 Table 2. Selected values from the 1514 annual series, 1998-2025 569 Year Injury rate (%) Rate, <300 workers (%) Accident fatality rate ("
+    },
+    {
+      "page": 27,
+      "chars": 2557,
+      "head": "Page 27 of 31 Table 3. Decomposition of the 2024-2025 injury rate change, closure checks and 580 uncertainty bounds 581 Quantity 2024 2025 Change, gap"
+    },
+    {
+      "page": 28,
+      "chars": 1301,
+      "head": "Page 28 of 31 Table 4. Trend uncertainty for the five annual series, 1998-2025 592 Series Annualised change (%) OLS 95% interval HAC lag 3 95% interva"
+    },
+    {
+      "page": 29,
+      "chars": 397,
+      "head": "Page 29 of 31 Figure legends 601 602 Figure 1. Long-term series from the 1514 annual table, 1998-2025. Panels show (A) overall injury rate and the rat"
+    },
+    {
+      "page": 30,
+      "chars": 353,
+      "head": "Page 30 of 31 606 Figure 2. The 2024-2025 injury rate decline and denominator closure. Panels show (A) victims, insured workers and 607 the published "
+    },
+    {
+      "page": 31,
+      "chars": 395,
+      "head": "Page 31 of 31 610 Figure 3. Comparison with related official products. Panels show (A) the all-cause occupational fatality rate in 611 indicator 8102 "
+    }
+  ]
+}

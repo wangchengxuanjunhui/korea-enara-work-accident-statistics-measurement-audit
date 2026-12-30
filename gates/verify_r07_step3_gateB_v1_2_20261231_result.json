@@ -1,0 +1,187 @@
+{
+ "total": 36,
+ "passed": 36,
+ "failed": 0,
+ "checks": [
+  {
+   "id": "MS-HASH",
+   "ok": true,
+   "detail": "1daebc3226123a0328345063e50258715ffa76cf6f8f36acec59c4d00b7ab3b6"
+  },
+  {
+   "id": "MS-BYTES",
+   "ok": true,
+   "detail": "54620"
+  },
+  {
+   "id": "PRIOR-Manuscript_en_v1_1_JAS.md",
+   "ok": true,
+   "detail": "aea4b9f6dc2a"
+  },
+  {
+   "id": "PRIOR-Manuscript_en_v1_JAS.md",
+   "ok": true,
+   "detail": "40fafacb1fc0"
+  },
+  {
+   "id": "PRIOR-Manuscript_draft_v0.6.md",
+   "ok": true,
+   "detail": "97e8f5f1187a"
+  },
+  {
+   "id": "REC-HASH",
+   "ok": true,
+   "detail": "bc87cb0727885a579cf31e2dcf8ab91e04c548ba3a37ccedf405e078d4a09e91"
+  },
+  {
+   "id": "REC-BYTES",
+   "ok": true,
+   "detail": "14309"
+  },
+  {
+   "id": "REC-TOKEN-新版手册已读（2026-12-30）",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "id": "REC-TOKEN-No P0 remains",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "id": "REC-TOKEN-P1-1",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "id": "REC-TOKEN-P1-2",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "id": "REC-TOKEN-ByteDance-Seed/Seed-",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "id": "REC-TOKEN-0.0891",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "id": "REC-TOKEN-0.0939",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "id": "REC-TOKEN-门 B v1.2 复评 P0 清零",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "id": "REC-TOKEN-R-07 保持未完成",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "id": "META-3-VENDORS",
+   "ok": true,
+   "detail": "['deepseek', 'glm', 'seed']"
+  },
+  {
+   "id": "META-deepseek-OK",
+   "ok": true,
+   "detail": "(True, 'stop')"
+  },
+  {
+   "id": "META-deepseek-PROMPT",
+   "ok": true,
+   "detail": "gateB_kr_v1_2_JAS_prompt_deepseek.txt"
+  },
+  {
+   "id": "TEXT-deepseek-NOP0",
+   "ok": true,
+   "detail": "7349"
+  },
+  {
+   "id": "TEXT-deepseek-CHARS",
+   "ok": true,
+   "detail": "(7349, 7349)"
+  },
+  {
+   "id": "META-glm-OK",
+   "ok": true,
+   "detail": "(True, 'stop')"
+  },
+  {
+   "id": "META-glm-PROMPT",
+   "ok": true,
+   "detail": "gateB_kr_v1_2_JAS_prompt_glm.txt"
+  },
+  {
+   "id": "TEXT-glm-NOP0",
+   "ok": true,
+   "detail": "10202"
+  },
+  {
+   "id": "TEXT-glm-CHARS",
+   "ok": true,
+   "detail": "(10202, 10202)"
+  },
+  {
+   "id": "META-seed-OK",
+   "ok": true,
+   "detail": "(True, 'stop')"
+  },
+  {
+   "id": "META-seed-PROMPT",
+   "ok": true,
+   "detail": "gateB_kr_v1_2_JAS_prompt_seed.txt"
+  },
+  {
+   "id": "TEXT-seed-NOP0",
+   "ok": true,
+   "detail": "6596"
+  },
+  {
+   "id": "TEXT-seed-CHARS",
+   "ok": true,
+   "detail": "(6596, 6596)"
+  },
+  {
+   "id": "META-NEW-VENDOR",
+   "ok": true,
+   "detail": "ByteDance-Seed/Seed-OSS-36B-Instruct"
+  },
+  {
+   "id": "PROG-ENTRY",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "id": "PROG-GATE-B-V12",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "id": "PROG-ENDS-NEWLINE",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "id": "POOL-ENTRY",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "id": "AG-ENTRY",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "id": "AI-ENTRY",
+   "ok": true,
+   "detail": null
+  }
+ ]
+}

@@ -1,0 +1,478 @@
+{
+  "unit": "verify R-07 step 3 U2",
+  "generated_at": "2026-12-31",
+  "status": "PASS",
+  "total": 78,
+  "passed": 78,
+  "failed": 0,
+  "checks": [
+    {
+      "id": "V-01",
+      "desc": "v0.6 unchanged 97e8f5f1...",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-02",
+      "desc": "stage2 results unchanged 1516cc86...",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-03",
+      "desc": "target journal record unchanged f5e0e00a...",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-P-kr_ann",
+      "desc": "kr_annual_1998_2025_panel.csv hash unchanged",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-P-kr_ind",
+      "desc": "kr_industry_2025_2024_panel.csv hash unchanged",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-P-kr_siz",
+      "desc": "kr_size_2025_2024_panel.csv hash unchanged",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-P-kr_qua",
+      "desc": "kr_quarterly_2026_panel.csv hash unchanged",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-P-kr_bre",
+      "desc": "kr_break_register.csv hash unchanged",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-P-kr_ext",
+      "desc": "kr_external_8102_panel.csv hash unchanged",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-I0",
+      "desc": "ILOSTAT manifest 2,962 bytes hash 48fc443e",
+      "ok": true,
+      "detail": "(2962, '48fc443e7453360c4b05956fd235cd849d55cd66e9a30011c7b59cf2e3f53d02')"
+    },
+    {
+      "id": "V-I-INJ_FATL_S",
+      "desc": "ILOSTAT INJ_FATL_SEX_MIG_NB_A frozen bytes and sha256",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-I-INJ_FATL_S",
+      "desc": "ILOSTAT INJ_FATL_SEX_MIG_RT_A frozen bytes and sha256",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-I-INJ_NFTL_S",
+      "desc": "ILOSTAT INJ_NFTL_SEX_MIG_NB_A frozen bytes and sha256",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-I-INJ_NFTL_S",
+      "desc": "ILOSTAT INJ_NFTL_SEX_MIG_RT_A frozen bytes and sha256",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-I-INJ_WORK_S",
+      "desc": "ILOSTAT INJ_WORK_SEX_MIG_NB_A frozen bytes and sha256",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-I-EMP_TEMP_S",
+      "desc": "ILOSTAT EMP_TEMP_SEX_AGE_NB_A frozen bytes and sha256",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-10",
+      "desc": "U2 JSON PASS with 66 assertions 0 failed",
+      "ok": true,
+      "detail": "0"
+    },
+    {
+      "id": "V-11",
+      "desc": "B1 19 consistent 2007-2025 and 8 mismatch 1999-2006",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-12",
+      "desc": "B1 max mismatch 2001 -2.43; tolerance 0.05; max rate residual 0.004729",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-13",
+      "desc": "B1 anchors 2024/2025 rates 3.86/3.83 cases 827/872 workers 21420.560/22754.436",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-14",
+      "desc": "B2 coverage 1999 36.67 2017 69.08 2024 74.65 2025 78.79 and 24 years",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-15",
+      "desc": "B2 growth insured 6.2271 employment 0.6474 coverage ratio 5.5438",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-16",
+      "desc": "alt injury change +2.3902 vs official -2.9879 gap 5.3781",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-17",
+      "desc": "fatal printed -0.7772 vs LFS +4.7631; long-run -79.8209 vs -56.6117 gap 23.2092",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-18",
+      "desc": "identity ratio 1.269247 and max residual < 1e-12",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-19",
+      "desc": "U2 md 16,003 bytes 91edcfce; json 27,000 bytes aad029d8; script 37,137 bytes a144d634",
+      "ok": true,
+      "detail": "(16003, '91edcfce9655', 27000, 'aad029d89673', 37227, 'ae1d46b029ad')"
+    },
+    {
+      "id": "V-20",
+      "desc": "论证链自检.md 21,677 bytes hash 6204d897",
+      "ok": true,
+      "detail": "(21677, '6204d8970fe7764f4df58ed74e1aa28c22be9805509b73d7c4bd1b8f8fd16d10')"
+    },
+    {
+      "id": "V-21",
+      "desc": "AI使用记录.md 13,242 bytes hash 0143b779",
+      "ok": true,
+      "detail": "(13242, '0143b779bf20aa457bf498af167413ac860d1e361e1188762f9cf8506856f652')"
+    },
+    {
+      "id": "V-22-新版手册已",
+      "desc": "论证链自检 contains 新版手册已读（2026-12-30）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-22-一句话贡献",
+      "desc": "论证链自检 contains 一句话贡献",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-22-核心结论—",
+      "desc": "论证链自检 contains 核心结论—证据表",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-22-假设是否预",
+      "desc": "论证链自检 contains 假设是否预先锁定",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-22-不利与阴性",
+      "desc": "论证链自检 contains 不利与阴性结果",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-22-方法复现清",
+      "desc": "论证链自检 contains 方法复现清单",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-22-反防御性写",
+      "desc": "论证链自检 contains 反防御性写作五问",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-22-新版手册接",
+      "desc": "论证链自检 contains 新版手册接入核对",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-22-变更记录",
+      "desc": "论证链自检 contains 变更记录",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-22-36.67",
+      "desc": "论证链自检 contains 36.67%",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-22-78.79",
+      "desc": "论证链自检 contains 78.79%",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-22-19 年",
+      "desc": "论证链自检 contains 19 年",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-22-2.43",
+      "desc": "论证链自检 contains 2.43",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-22-U2 外部",
+      "desc": "论证链自检 contains U2 外部独立官方基准对照",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-22-第③步 U",
+      "desc": "论证链自检 contains 第③步 U2",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-23-用途",
+      "desc": "AI使用记录 contains 用途",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-23-工具/模型",
+      "desc": "AI使用记录 contains 工具/模型/版本",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-23-人工核验方",
+      "desc": "AI使用记录 contains 人工核验方式与结果",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-23-披露声明",
+      "desc": "AI使用记录 contains 披露声明",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-23-责任",
+      "desc": "AI使用记录 contains 责任",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-23-Taylo",
+      "desc": "AI使用记录 contains Taylor & Francis",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-23-DeepS",
+      "desc": "AI使用记录 contains DeepSeek Harness",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-23-U2 外部",
+      "desc": "AI使用记录 contains U2 外部官方基准",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-23-ILOST",
+      "desc": "AI使用记录 contains ILOSTAT",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-23-LFS",
+      "desc": "AI使用记录 contains LFS",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-23-66 项断",
+      "desc": "AI使用记录 contains 66 项断言",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-23-91edc",
+      "desc": "AI使用记录 contains 91edcfce",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-24-upgr",
+      "desc": "upgrade_U2_external_benchmark_JAS.md has no Chinese double em dash or full-width semicolon",
+      "ok": true,
+      "detail": "(0, 0)"
+    },
+    {
+      "id": "V-25-upgr159",
+      "desc": "upgrade_U2_external_benchmark_JAS.md avoids personal contact token 159",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-25-upgr314",
+      "desc": "upgrade_U2_external_benchmark_JAS.md avoids personal contact token 314",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-24-论证链自",
+      "desc": "论证链自检.md has no Chinese double em dash or full-width semicolon",
+      "ok": true,
+      "detail": "(0, 0)"
+    },
+    {
+      "id": "V-25-论证链自159",
+      "desc": "论证链自检.md avoids personal contact token 159",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-25-论证链自314",
+      "desc": "论证链自检.md avoids personal contact token 314",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-24-AI使用",
+      "desc": "AI使用记录.md has no Chinese double em dash or full-width semicolon",
+      "ok": true,
+      "detail": "(0, 0)"
+    },
+    {
+      "id": "V-25-AI使用159",
+      "desc": "AI使用记录.md avoids personal contact token 159",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-25-AI使用314",
+      "desc": "AI使用记录.md avoids personal contact token 314",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-30-U2_external",
+      "desc": "U2_external writing_check passed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-31-U2_external",
+      "desc": "U2_external gate_text FAIL 0 WARN 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-32-U2_external",
+      "desc": "U2_external writing-gate PASS with expected AI rate 52.4",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-30-R07_argument_chain",
+      "desc": "R07_argument_chain writing_check passed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-31-R07_argument_chain",
+      "desc": "R07_argument_chain gate_text FAIL 0 WARN 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-32-R07_argument_chain",
+      "desc": "R07_argument_chain writing-gate PASS with expected AI rate 49.2",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-30-R07_ai_record",
+      "desc": "R07_ai_record writing_check passed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-31-R07_ai_record",
+      "desc": "R07_ai_record gate_text FAIL 0 WARN 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-32-R07_ai_record",
+      "desc": "R07_ai_record writing-gate PASS with expected AI rate 51.1",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-40",
+      "desc": "task pool has exactly one 02:42 R-07 U2 bullet starting with new-manual-read note",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "id": "V-41",
+      "desc": "lane progress has exactly one 02:42 line starting with new-manual-read note",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "id": "V-42",
+      "desc": "progress and task pool both mention U2 hashes and gate results",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-50",
+      "desc": "no locked entry targets Journal of Applied Statistics",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "id": "V-51",
+      "desc": "oemed-2026-111700 is released",
+      "ok": true,
+      "detail": "['released']"
+    }
+  ]
+}

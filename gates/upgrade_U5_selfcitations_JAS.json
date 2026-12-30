@@ -1,0 +1,906 @@
+{
+ "unit": "退稿处理车道 R-07 · 内容升级 U5：JAS 本刊自引并入与参考文献适配（JAS 改投标准）",
+ "generated_at": "2026-12-31",
+ "status": "PASS",
+ "assertions": {
+  "total": 101,
+  "passed": 101,
+  "failed": 0,
+  "log": [
+   {
+    "ok": true,
+    "name": "v0.6 unchanged 97e8f5f1 36,528 bytes",
+    "detail": "97e8f5f1187ae7c5"
+   },
+   {
+    "ok": true,
+    "name": "v0.6 has 249 lines",
+    "detail": 249
+   },
+   {
+    "ok": true,
+    "name": "U4 JSON PASS 55 assertions 0 failed",
+    "detail": 55
+   },
+   {
+    "ok": true,
+    "name": "JAS named as first choice in target recommendation",
+    "detail": ""
+   },
+   {
+    "ok": true,
+    "name": "year match xu2022",
+    "detail": "2022"
+   },
+   {
+    "ok": true,
+    "name": "volume issue match xu2022",
+    "detail": "49(11)"
+   },
+   {
+    "ok": true,
+    "name": "pages match xu2022",
+    "detail": "2789-2804"
+   },
+   {
+    "ok": true,
+    "name": "first author match xu2022",
+    "detail": "Xu"
+   },
+   {
+    "ok": true,
+    "name": "pmid match xu2022",
+    "detail": "35909667"
+   },
+   {
+    "ok": true,
+    "name": "doi suffix match xu2022",
+    "detail": "10.1080/02664763.2021.1922615"
+   },
+   {
+    "ok": true,
+    "name": "journal name xu2022",
+    "detail": ""
+   },
+   {
+    "ok": true,
+    "name": "journal abbrev xu2022",
+    "detail": ""
+   },
+   {
+    "ok": true,
+    "name": "JAS doi prefix xu2022",
+    "detail": "10.1080/02664763.2021.1922615"
+   },
+   {
+    "ok": true,
+    "name": "within 5 years of 2026 xu2022",
+    "detail": "2022"
+   },
+   {
+    "ok": true,
+    "name": "doi listed in target recommendation xu2022",
+    "detail": ""
+   },
+   {
+    "ok": true,
+    "name": "evidence quotes are substrings of stored abstract xu2022",
+    "detail": ""
+   },
+   {
+    "ok": true,
+    "name": "year match diop2024",
+    "detail": "2024"
+   },
+   {
+    "ok": true,
+    "name": "volume issue match diop2024",
+    "detail": "51(6)"
+   },
+   {
+    "ok": true,
+    "name": "pages match diop2024",
+    "detail": "1131-1150"
+   },
+   {
+    "ok": true,
+    "name": "first author match diop2024",
+    "detail": "Diop"
+   },
+   {
+    "ok": true,
+    "name": "pmid match diop2024",
+    "detail": "38628444"
+   },
+   {
+    "ok": true,
+    "name": "doi suffix match diop2024",
+    "detail": "10.1080/02664763.2023.2179567"
+   },
+   {
+    "ok": true,
+    "name": "journal name diop2024",
+    "detail": ""
+   },
+   {
+    "ok": true,
+    "name": "journal abbrev diop2024",
+    "detail": ""
+   },
+   {
+    "ok": true,
+    "name": "JAS doi prefix diop2024",
+    "detail": "10.1080/02664763.2023.2179567"
+   },
+   {
+    "ok": true,
+    "name": "within 5 years of 2026 diop2024",
+    "detail": "2024"
+   },
+   {
+    "ok": true,
+    "name": "doi listed in target recommendation diop2024",
+    "detail": ""
+   },
+   {
+    "ok": true,
+    "name": "evidence quotes are substrings of stored abstract diop2024",
+    "detail": ""
+   },
+   {
+    "ok": true,
+    "name": "year match yang2026",
+    "detail": "2026"
+   },
+   {
+    "ok": true,
+    "name": "volume issue match yang2026",
+    "detail": "()"
+   },
+   {
+    "ok": true,
+    "name": "pages match yang2026",
+    "detail": "1-22"
+   },
+   {
+    "ok": true,
+    "name": "first author match yang2026",
+    "detail": "Yang"
+   },
+   {
+    "ok": true,
+    "name": "pmid match yang2026",
+    "detail": ""
+   },
+   {
+    "ok": true,
+    "name": "doi suffix match yang2026",
+    "detail": "10.1080/02664763.2026.2646574"
+   },
+   {
+    "ok": true,
+    "name": "journal name yang2026",
+    "detail": ""
+   },
+   {
+    "ok": true,
+    "name": "journal abbrev yang2026",
+    "detail": ""
+   },
+   {
+    "ok": true,
+    "name": "JAS doi prefix yang2026",
+    "detail": "10.1080/02664763.2026.2646574"
+   },
+   {
+    "ok": true,
+    "name": "within 5 years of 2026 yang2026",
+    "detail": "2026"
+   },
+   {
+    "ok": true,
+    "name": "doi listed in target recommendation yang2026",
+    "detail": ""
+   },
+   {
+    "ok": true,
+    "name": "evidence quotes are substrings of stored abstract yang2026",
+    "detail": ""
+   },
+   {
+    "ok": true,
+    "name": "three distinct DOIs",
+    "detail": ""
+   },
+   {
+    "ok": true,
+    "name": "three distinct titles",
+    "detail": ""
+   },
+   {
+    "ok": true,
+    "name": "anchor appears exactly once in v0.6: I-P5_new",
+    "detail": 1
+   },
+   {
+    "ok": true,
+    "name": "anchor unique: Indicator 1514 sits alongside the annual",
+    "detail": 1
+   },
+   {
+    "ok": true,
+    "name": "I-P5_new is a standalone new paragraph",
+    "detail": ""
+   },
+   {
+    "ok": true,
+    "name": "I-P5_new anchored to v0.6 paragraph and changes text",
+    "detail": ""
+   },
+   {
+    "ok": true,
+    "name": "anchor appears exactly once in v0.6: M-A1",
+    "detail": 1
+   },
+   {
+    "ok": true,
+    "name": "anchor unique: A1 parsed the table cell by cell, counte",
+    "detail": 1
+   },
+   {
+    "ok": true,
+    "name": "M-A1 is original paragraph plus appended sentence",
+    "detail": ""
+   },
+   {
+    "ok": true,
+    "name": "M-A1 anchored to v0.6 paragraph and changes text",
+    "detail": ""
+   },
+   {
+    "ok": true,
+    "name": "anchor appears exactly once in v0.6: M-B",
+    "detail": 1
+   },
+   {
+    "ok": true,
+    "name": "anchor unique: A7 ran four sensitivity checks: R1 exclu",
+    "detail": 1
+   },
+   {
+    "ok": true,
+    "name": "M-B is a standalone new paragraph",
+    "detail": ""
+   },
+   {
+    "ok": true,
+    "name": "M-B anchored to v0.6 paragraph and changes text",
+    "detail": ""
+   },
+   {
+    "ok": true,
+    "name": "anchor appears exactly once in v0.6: D-P4_new",
+    "detail": 1
+   },
+   {
+    "ok": true,
+    "name": "anchor unique: Orellana et al. used capture-recapture m",
+    "detail": 1
+   },
+   {
+    "ok": true,
+    "name": "D-P4_new is a standalone new paragraph",
+    "detail": ""
+   },
+   {
+    "ok": true,
+    "name": "D-P4_new anchored to v0.6 paragraph and changes text",
+    "detail": ""
+   },
+   {
+    "ok": true,
+    "name": "anchor appears exactly once in v0.6: D-Lim",
+    "detail": 1
+   },
+   {
+    "ok": true,
+    "name": "anchor unique: This study audits aggregate tables and c",
+    "detail": 1
+   },
+   {
+    "ok": true,
+    "name": "D-Lim is original paragraph plus appended sentence",
+    "detail": ""
+   },
+   {
+    "ok": true,
+    "name": "D-Lim anchored to v0.6 paragraph and changes text",
+    "detail": ""
+   },
+   {
+    "ok": true,
+    "name": "cited at least twice (substantive reuse): Xu et al., 2022",
+    "detail": "3"
+   },
+   {
+    "ok": true,
+    "name": "cited at least twice (substantive reuse): Diop and Kengne, 2024",
+    "detail": "3"
+   },
+   {
+    "ok": true,
+    "name": "cited at least twice (substantive reuse): Yang et al., 2026",
+    "detail": "3"
+   },
+   {
+    "ok": true,
+    "name": "first-appearance order across revised blocks is Xu -> Diop -> Yang",
+    "detail": "xu2022 -> diop2024 -> yang2026"
+   },
+   {
+    "ok": true,
+    "name": "appears in Introduction: Xu et al., 2022",
+    "detail": ""
+   },
+   {
+    "ok": true,
+    "name": "appears in Discussion: Xu et al., 2022",
+    "detail": ""
+   },
+   {
+    "ok": true,
+    "name": "appears in Introduction: Diop and Kengne, 2024",
+    "detail": ""
+   },
+   {
+    "ok": true,
+    "name": "appears in Discussion: Diop and Kengne, 2024",
+    "detail": ""
+   },
+   {
+    "ok": true,
+    "name": "appears in Introduction: Yang et al., 2026",
+    "detail": ""
+   },
+   {
+    "ok": true,
+    "name": "appears in Discussion: Yang et al., 2026",
+    "detail": ""
+   },
+   {
+    "ok": true,
+    "name": "inserted-sentence numbers all whitelisted",
+    "detail": "[]"
+   },
+   {
+    "ok": true,
+    "name": "no online-first years in inserted sentences",
+    "detail": ""
+   },
+   {
+    "ok": true,
+    "name": "no forbidden wording in inserted sentences",
+    "detail": "[]"
+   },
+   {
+    "ok": true,
+    "name": "only the three JAS refs are cited in inserted sentences",
+    "detail": "['Diop and Kengne, 2024', 'Xu et al., 2022', 'Yang et al., 2026']"
+   },
+   {
+    "ok": true,
+    "name": "citation form present: Xu et al., 2022",
+    "detail": ""
+   },
+   {
+    "ok": true,
+    "name": "citation form present: Diop and Kengne, 2024",
+    "detail": ""
+   },
+   {
+    "ok": true,
+    "name": "citation form present: Yang et al., 2026",
+    "detail": ""
+   },
+   {
+    "ok": true,
+    "name": "author-date entry format xu2022",
+    "detail": ""
+   },
+   {
+    "ok": true,
+    "name": "author-date fields xu2022",
+    "detail": ""
+   },
+   {
+    "ok": true,
+    "name": "NLM entry format xu2022",
+    "detail": ""
+   },
+   {
+    "ok": true,
+    "name": "page range in entry xu2022",
+    "detail": ""
+   },
+   {
+    "ok": true,
+    "name": "author-date entry format diop2024",
+    "detail": ""
+   },
+   {
+    "ok": true,
+    "name": "author-date fields diop2024",
+    "detail": ""
+   },
+   {
+    "ok": true,
+    "name": "NLM entry format diop2024",
+    "detail": ""
+   },
+   {
+    "ok": true,
+    "name": "page range in entry diop2024",
+    "detail": ""
+   },
+   {
+    "ok": true,
+    "name": "author-date entry format yang2026",
+    "detail": ""
+   },
+   {
+    "ok": true,
+    "name": "author-date fields yang2026",
+    "detail": ""
+   },
+   {
+    "ok": true,
+    "name": "NLM entry format yang2026",
+    "detail": ""
+   },
+   {
+    "ok": true,
+    "name": "page range in entry yang2026",
+    "detail": ""
+   },
+   {
+    "ok": true,
+    "name": "v0.6 reference entries == 16",
+    "detail": "16"
+   },
+   {
+    "ok": true,
+    "name": "no existing duplicate surname in v0.6 references: Xu",
+    "detail": ""
+   },
+   {
+    "ok": true,
+    "name": "no existing duplicate surname in v0.6 references: Diop",
+    "detail": ""
+   },
+   {
+    "ok": true,
+    "name": "no existing duplicate surname in v0.6 references: Yang",
+    "detail": ""
+   },
+   {
+    "ok": true,
+    "name": "v0.6 references contain no Journal of Applied Statistics paper",
+    "detail": ""
+   },
+   {
+    "ok": true,
+    "name": "target journal named in recommendation",
+    "detail": ""
+   },
+   {
+    "ok": true,
+    "name": "three JAS DOIs listed in target recommendation",
+    "detail": ""
+   },
+   {
+    "ok": true,
+    "name": "self-citation count meets minimum of 3",
+    "detail": ""
+   },
+   {
+    "ok": true,
+    "name": "v0.6 body word count in expected range",
+    "detail": "3469"
+   },
+   {
+    "ok": true,
+    "name": "U5 added words in expected range",
+    "detail": "394"
+   }
+  ]
+ },
+ "inputs": {
+  "manuscript_v0.6": {
+   "file": "Manuscript_draft_v0.6.md",
+   "sha256": "97e8f5f1187ae7c56d97ad527cd2eebabd1c7402fc6d32edc08e14a658ed4696",
+   "sha256_16": "97e8f5f1187ae7c5",
+   "bytes": 36528
+  },
+  "target_recommendation": {
+   "file": "目标刊推荐_改投_JAS_20261231.md",
+   "sha256": "f5e0e00a6abfdde5f25de53c108bbc145133f60014511938c896e0c15cd27beb",
+   "sha256_16": "f5e0e00a6abfdde5",
+   "bytes": 41806
+  },
+  "upgrade_U4_json": {
+   "file": "upgrade_U4_claim_calibration_JAS.json",
+   "sha256": "d021ef1810f4cc335d42946e96710a7805ffd05cea39c2a5cc9f22dd4155c10a",
+   "sha256_16": "d021ef1810f4cc33",
+   "bytes": 53836
+  }
+ },
+ "A_metadata_verification": [
+  {
+   "key": "xu2022",
+   "surname": "Xu",
+   "authors_nlm": "Xu H, Li X, Grannis S",
+   "authors_tf": "Xu, H., Li, X., and Grannis, S.",
+   "title": "A simple two-step procedure using the Fellegi-Sunter model for frequency-based record linkage",
+   "journal": "Journal of Applied Statistics",
+   "journal_abbrev": "J Appl Stat",
+   "issue_year": 2022,
+   "online_first": "2021-05-04",
+   "year_note": "online first 2021-05-04，print 2022-08-18，PubMed 与 Crossref 期次年 2022，NLM 与作者年制取 2022",
+   "volume": "49",
+   "issue": "11",
+   "pages": "2789-2804",
+   "doi": "10.1080/02664763.2021.1922615",
+   "pmid": "35909667",
+   "pmcid": "PMC9336505",
+   "cited_by_openalex_20261231": 14,
+   "cited_by_crossref_20261231": 9,
+   "abstract_source": "paper_get 返回摘要（Europe PMC 与 OpenAlex 索引，PMC9336505 开放获取）",
+   "verification": {
+    "paper_get": "ok",
+    "crossref_works_api": "ok",
+    "pubmed_or_europepmc": "ok",
+    "cite_batch": "ok",
+    "retraction_check": "clear",
+    "retraction_watch": "unchanged",
+    "date": "2026-12-31"
+   },
+   "evidence_quotes": [
+    "The widely used Fellegi-Sunter model for probabilistic record linkage does not leverage information contained in field values",
+    "Matching weights are adjusted based on frequency distributions of the agreed field values among matches and non-matches",
+    "Through a real-world application and simulation, our method is found to produce comparable or better performance than the unadjusted method."
+   ]
+  },
+  {
+   "key": "diop2024",
+   "surname": "Diop",
+   "authors_nlm": "Diop ML, Kengne W",
+   "authors_tf": "Diop, M. L., and Kengne, W.",
+   "title": "Epidemic change-point detection in general integer-valued time series",
+   "journal": "Journal of Applied Statistics",
+   "journal_abbrev": "J Appl Stat",
+   "issue_year": 2024,
+   "online_first": "2023-02-20",
+   "year_note": "online first 2023-02-20，print 2024-04-25，PubMed 与 Crossref 期次年 2024，NLM 与作者年制取 2024",
+   "volume": "51",
+   "issue": "6",
+   "pages": "1131-1150",
+   "doi": "10.1080/02664763.2023.2179567",
+   "pmid": "38628444",
+   "pmcid": "PMC11018010",
+   "cited_by_openalex_20261231": 6,
+   "cited_by_crossref_20261231": 3,
+   "abstract_source": "paper_get 返回摘要（Europe PMC 与 OpenAlex 索引，PMC11018010 开放获取）",
+   "verification": {
+    "paper_get": "ok",
+    "crossref_works_api": "ok",
+    "pubmed_or_europepmc": "ok",
+    "cite_batch": "ok",
+    "retraction_check": "clear",
+    "retraction_watch": "unchanged",
+    "date": "2026-12-31"
+   },
+   "evidence_quotes": [
+    "we consider the structural change in a class of discrete valued time series",
+    "We consider an epidemic change-point detection and propose a test statistic based on the QMLE of the parameter.",
+    "The test statistic diverges to infinity under the epidemic alternative, which establishes that the proposed procedure is consistent in power."
+   ]
+  },
+  {
+   "key": "yang2026",
+   "surname": "Yang",
+   "authors_nlm": "Yang Y, Vu C, Potgieter CJ, Wang X, Kamata A",
+   "authors_tf": "Yang, Y., Vu, C., Potgieter, C. J., Wang, X., and Kamata, A.",
+   "title": "Inference for error-prone count data: estimation under a binomial convolution framework",
+   "journal": "Journal of Applied Statistics",
+   "journal_abbrev": "J Appl Stat",
+   "issue_year": 2026,
+   "online_first": "2026-03-20",
+   "year_note": "Crossref 记录为 published-online 2026-03-20，page 1-22，无卷期，作者年制条目写 Online first, 1-22",
+   "volume": "",
+   "issue": "",
+   "pages": "1-22",
+   "doi": "10.1080/02664763.2026.2646574",
+   "pmid": "",
+   "pmcid": "",
+   "cited_by_openalex_20261231": 0,
+   "cited_by_crossref_20261231": 0,
+   "abstract_source": "Crossref 未存摘要，摘要取自同文 arXiv 预印本 2506.20596 HTML（2026-12-31 paper_read 读取）",
+   "verification": {
+    "paper_get": "ok",
+    "crossref_works_api": "ok",
+    "pubmed_or_europepmc": "not indexed / no PMID",
+    "cite_batch": "ok",
+    "retraction_check": "clear",
+    "retraction_watch": "unchanged",
+    "date": "2026-12-31"
+   },
+   "evidence_quotes": [
+    "Measurement error in count data is common but underexplored in the literature",
+    "we propose a binomial convolution framework that extends binary misclassification models to settings where only the aggregate number of correct responses is observed",
+    "errors may involve both overcounting and undercounting the number of events",
+    "The model accommodates distinct true positive and true negative accuracy rates and preserves the bounded nature of the data."
+   ]
+  }
+ ],
+ "B_first_appearance_plan": {
+  "reading_order_blocks": [
+   "I-P5_new",
+   "M-A1",
+   "M-B",
+   "D-P4_new",
+   "D-Lim"
+  ],
+  "first_appearance_order": [
+   "xu2022",
+   "diop2024",
+   "yang2026"
+  ],
+  "expected": [
+   "xu2022",
+   "diop2024",
+   "yang2026"
+  ],
+  "note": "三条 JAS 自引按全文首现顺序锁定为 Xu 2022 -> Diop and Kengne 2024 -> Yang et al. 2026，升级稿 v1 作者年制参考文献按此顺序列示并在全稿首现处引用"
+ },
+ "C_placement_and_draft_blocks": {
+  "placement": [
+   {
+    "block": "I-P5_new",
+    "section": "Introduction",
+    "paragraph": "新增第 5 段（接 v0.6 L32 之后、L34 之前）",
+    "mode": "insert_after",
+    "anchor_prefix": "Indicator 1514 sits alongside the annual report with total, industry a",
+    "jas_refs": [
+     "Xu et al., 2022",
+     "Diop and Kengne, 2024",
+     "Yang et al., 2026"
+    ],
+    "first_appearance_of": [
+     "Xu et al., 2022",
+     "Diop and Kengne, 2024",
+     "Yang et al., 2026"
+    ]
+   },
+   {
+    "block": "M-A1",
+    "section": "Methods",
+    "paragraph": "Audit procedures A1 段末追加 1 句（v0.6 L54）",
+    "mode": "append_to_paragraph",
+    "anchor_prefix": "A1 parsed the table cell by cell, counted numeric cells, blanks and pr",
+    "jas_refs": [
+     "Xu et al., 2022"
+    ],
+    "first_appearance_of": []
+   },
+   {
+    "block": "M-B",
+    "section": "Methods",
+    "paragraph": "Audit procedures 新增 1 段（接 v0.6 L66 之后、Historical verification 小节之前）",
+    "mode": "insert_after",
+    "anchor_prefix": "A7 ran four sensitivity checks: R1 excluded 2020-2021 from the trend; ",
+    "jas_refs": [
+     "Diop and Kengne, 2024"
+    ],
+    "first_appearance_of": []
+   },
+   {
+    "block": "D-P4_new",
+    "section": "Discussion",
+    "paragraph": "Relation to previous work 新增 1 段（接 v0.6 L132 之后，讨论末节之前）",
+    "mode": "insert_after",
+    "anchor_prefix": "Orellana et al. used capture-recapture methods to show that organisati",
+    "jas_refs": [
+     "Xu et al., 2022",
+     "Diop and Kengne, 2024",
+     "Yang et al., 2026"
+    ],
+    "first_appearance_of": []
+   },
+   {
+    "block": "D-Lim",
+    "section": "Discussion",
+    "paragraph": "讨论末节段末追加 1 句（v0.6 L150）",
+    "mode": "append_to_paragraph",
+    "anchor_prefix": "This study audits aggregate tables and cannot estimate true incidence,",
+    "jas_refs": [
+     "Yang et al., 2026"
+    ],
+    "first_appearance_of": []
+   }
+  ],
+  "inserted_sentences": {
+   "I-P5_new": "Three statistical literatures inform how such a series is read. Probabilistic record linkage scores agreement across files and adjusts match weights for the frequency of field values when error rates are unknown (Xu et al., 2022), which is analogous to checking that one year's value agrees across a webpage, a quarterly attachment, an annual report and a second indicator. Change-point tests for integer-valued time series formalise shifts in the conditional mean under a specified model (Diop and Kengne, 2024), whereas the present audit compares the sign of a year-before and year-after change with the direction implied by each documented rule change. Models for error-prone count data express observed counts as over- or under-counted versions of latent counts under assumed accuracy rates (Yang et al., 2026), and because the audited tables provide no accuracy rates, the audit reports arithmetic and rounding bounds instead of estimating reporting error.",
+   "M-A1": "Each cross-source comparison is a deterministic reconciliation of named cells that should agree by definition, with no match weights of the kind used in probabilistic record linkage (Xu et al., 2022).",
+   "M-B": "Break checks compare the sign of the year-before and year-after change with the direction expected from each documented rule change. This sign concordance is a deterministic check on published levels and does not estimate a model-based change-point or its date, which would require a specified model for the integer-valued series (Diop and Kengne, 2024).",
+   "D-P4_new": "Three statistical methods clarify the boundary between this audit and model-based inference. Record linkage evaluates agreement across files under probabilistic models when identifiers are noisy (Xu et al., 2022), whereas the cells compared here are named and should agree by definition, so a discrepancy is a reporting or vintage issue. Change-point tests for integer-valued time series estimate break dates and evaluate shifts in the conditional mean under a specified model (Diop and Kengne, 2024), while with 28 annual observations, several documented rule changes and no individual data, the audit restricts itself to sign concordance at the documented dates. Count measurement-error models require accuracy parameters such as sensitivity and specificity (Yang et al., 2026), which the aggregate tables do not provide, so the 156,660 insured-worker gap and the 2003 discordant cell are reported as arithmetic findings with rounding bounds.",
+   "D-Lim": "Because no validation data or accuracy parameters accompany the tables, misclassification cannot be modelled (Yang et al., 2026), and the audit provides no corrected counts."
+  },
+  "revised_paragraphs": {
+   "I-P5_new": "Three statistical literatures inform how such a series is read. Probabilistic record linkage scores agreement across files and adjusts match weights for the frequency of field values when error rates are unknown (Xu et al., 2022), which is analogous to checking that one year's value agrees across a webpage, a quarterly attachment, an annual report and a second indicator. Change-point tests for integer-valued time series formalise shifts in the conditional mean under a specified model (Diop and Kengne, 2024), whereas the present audit compares the sign of a year-before and year-after change with the direction implied by each documented rule change. Models for error-prone count data express observed counts as over- or under-counted versions of latent counts under assumed accuracy rates (Yang et al., 2026), and because the audited tables provide no accuracy rates, the audit reports arithmetic and rounding bounds instead of estimating reporting error.",
+   "M-A1": "A1 parsed the table cell by cell, counted numeric cells, blanks and printed year-on-year values, and recomputed each printed change from adjacent levels with a threshold pre-specified as 0.2 percentage points. Each cross-source comparison is a deterministic reconciliation of named cells that should agree by definition, with no match weights of the kind used in probabilistic record linkage (Xu et al., 2022).",
+   "M-B": "Break checks compare the sign of the year-before and year-after change with the direction expected from each documented rule change. This sign concordance is a deterministic check on published levels and does not estimate a model-based change-point or its date, which would require a specified model for the integer-valued series (Diop and Kengne, 2024).",
+   "D-P4_new": "Three statistical methods clarify the boundary between this audit and model-based inference. Record linkage evaluates agreement across files under probabilistic models when identifiers are noisy (Xu et al., 2022), whereas the cells compared here are named and should agree by definition, so a discrepancy is a reporting or vintage issue. Change-point tests for integer-valued time series estimate break dates and evaluate shifts in the conditional mean under a specified model (Diop and Kengne, 2024), while with 28 annual observations, several documented rule changes and no individual data, the audit restricts itself to sign concordance at the documented dates. Count measurement-error models require accuracy parameters such as sensitivity and specificity (Yang et al., 2026), which the aggregate tables do not provide, so the 156,660 insured-worker gap and the 2003 discordant cell are reported as arithmetic findings with rounding bounds.",
+   "D-Lim": "This study audits aggregate tables and cannot estimate true incidence, individual risk or under-reporting. It lacks individual data, working hours, exposure, age and sex, so composition changes cannot be adjusted for. The historical report set is incomplete: the 1514 attachment list begins in 2007, the 2002 and 2003 reports came from the Korea Workers' Compensation and Welfare Service archive, the 2017 file is a press release with a table image, and the 2013-2014 comparison came from the 2014 report. The 0.2 percentage point threshold was pre-specified for one-decimal printed values and is not a formal test. Scopus, Web of Science, Embase, CNKI and Korean-language databases were not searched. Quarterly values are cumulative. The audit does not infer motives or causal effects. Because no validation data or accuracy parameters accompany the tables, misclassification cannot be modelled (Yang et al., 2026), and the audit provides no corrected counts."
+  },
+  "originals_sha_note": "v0.6 只读，未写回任何稿件文件",
+  "number_whitelist_check": {
+   "numbers_found": [
+    "156,660",
+    "2003",
+    "2022",
+    "2024",
+    "2026",
+    "28"
+   ],
+   "unknown": [],
+   "whitelist_source": {
+    "2022": "Xu 期次年与引用年",
+    "2024": "Diop 与 Kengne 期次年与引用年",
+    "2026": "Yang 等 online first 年与引用年",
+    "28": "1514 年度序列年数 1998 至 2025",
+    "156,660": "2025 年参保缺口（v0.6 L102 已有）",
+    "2003": "异常死亡前年比年份（v0.6 L78 已有）"
+   }
+  },
+  "forbidden_wording_check": {
+   "patterns_checked": 15,
+   "hits": []
+  },
+  "citation_set_check": {
+   "citations_found": [
+    "Diop and Kengne, 2024",
+    "Xu et al., 2022",
+    "Yang et al., 2026"
+   ],
+   "expected": [
+    "Diop and Kengne, 2024",
+    "Xu et al., 2022",
+    "Yang et al., 2026"
+   ]
+  }
+ },
+ "D_substantive_integration": [
+  {
+   "ref": "Xu 2022",
+   "key": "xu2022",
+   "first_block": "I-P5_new",
+   "also_blocks": [
+    "M-A1",
+    "D-P4_new"
+   ],
+   "finding_in_text": "概率记录链接在字段值频率上调整匹配权重，不依赖先验错误率或训练数据，真实应用与模拟中性能相当于或优于未调整方法",
+   "abstract_quote_used": "Matching weights are adjusted based on frequency distributions of the agreed field values among matches and non-matches / Through a real-world application and simulation, our method is found to produce comparable or better performance than the unadjusted method.",
+   "argument_link": "Introduction 定位段说明跨源核对与概率记录链接的类比，Methods A1 说明本文逐格核对为确定性对账且不设匹配权重，Discussion 关系段区分命名单元格核对与概率匹配，支撑跨源差异归为报告或版本问题",
+   "removal_loses": "跨源核对与记录链接方法的分界，Methods 与 Discussion 各少一处方法定位"
+  },
+  {
+   "ref": "Diop and Kengne 2024",
+   "key": "diop2024",
+   "first_block": "I-P5_new",
+   "also_blocks": [
+    "M-B",
+    "D-P4_new"
+   ],
+   "finding_in_text": "对一般整数值时间序列在条件分布未知时用 Poisson 拟极大似然构造流行病式变点检验统计量，原假设下收敛到布朗桥增量分布，备择下发散且功效一致",
+   "abstract_quote_used": "We consider an epidemic change-point detection and propose a test statistic based on the QMLE of the parameter. / The test statistic diverges to infinity under the epidemic alternative, which establishes that the proposed procedure is consistent in power.",
+   "argument_link": "Introduction 与 Methods B 段把断点方向核对定位为已记录规则日期上的符号一致性确定性检查，Discussion 关系段说明 28 个年度观测与多个规则变更不支持模型化断点日期估计",
+   "removal_loses": "断点方向算子与整数值时间序列变点检验文献的区分，B 算子的方法定位变弱"
+  },
+  {
+   "ref": "Yang et al. 2026",
+   "key": "yang2026",
+   "first_block": "I-P5_new",
+   "also_blocks": [
+    "D-P4_new",
+    "D-Lim"
+   ],
+   "finding_in_text": "有界离散计数的测量误差用二项卷积框架建模，允许过度计数与计数不足并存，区分真阳性率与真阴性率并保持计数有界性",
+   "abstract_quote_used": "we propose a binomial convolution framework that extends binary misclassification models to settings where only the aggregate number of correct responses is observed / errors may involve both overcounting and undercounting the number of events / The model accommodates distinct true positive and true negative accuracy rates and preserves the bounded nature of the data.",
+   "argument_link": "Introduction 定位段说明误差模型需要准确率参数，Discussion 关系段与讨论末节把 156,660 缺口与 2003 异常单元定位为带舍入界的算术发现，并说明无准确率参数时不产生校正计数",
+   "removal_loses": "报告误差建模参数与算术界之区分的依据，讨论末节对为何不估计误分类的说明变弱"
+  }
+ ],
+ "E_reference_entries": {
+  "author_date_style": [
+   {
+    "rank_by_first_appearance": 1,
+    "key": "xu2022",
+    "in_text_citation": "(Xu et al., 2022)",
+    "entry": "Xu, H., Li, X., and Grannis, S. (2022). A simple two-step procedure using the Fellegi-Sunter model for frequency-based record linkage. Journal of Applied Statistics, 49(11), 2789-2804. https://doi.org/10.1080/02664763.2021.1922615"
+   },
+   {
+    "rank_by_first_appearance": 2,
+    "key": "diop2024",
+    "in_text_citation": "(Diop and Kengne, 2024)",
+    "entry": "Diop, M. L., and Kengne, W. (2024). Epidemic change-point detection in general integer-valued time series. Journal of Applied Statistics, 51(6), 1131-1150. https://doi.org/10.1080/02664763.2023.2179567"
+   },
+   {
+    "rank_by_first_appearance": 3,
+    "key": "yang2026",
+    "in_text_citation": "(Yang et al., 2026)",
+    "entry": "Yang, Y., Vu, C., Potgieter, C. J., Wang, X., and Kamata, A. (2026). Inference for error-prone count data: estimation under a binomial convolution framework. Journal of Applied Statistics, Online first, 1-22. https://doi.org/10.1080/02664763.2026.2646574"
+   }
+  ],
+  "nlm_style_for_crosscheck": [
+   {
+    "rank_by_first_appearance": 1,
+    "key": "xu2022",
+    "entry": "Xu H, Li X, Grannis S. A simple two-step procedure using the Fellegi-Sunter model for frequency-based record linkage. J Appl Stat. 2022;49(11):2789-2804. doi:10.1080/02664763.2021.1922615."
+   },
+   {
+    "rank_by_first_appearance": 2,
+    "key": "diop2024",
+    "entry": "Diop ML, Kengne W. Epidemic change-point detection in general integer-valued time series. J Appl Stat. 2024;51(6):1131-1150. doi:10.1080/02664763.2023.2179567."
+   },
+   {
+    "rank_by_first_appearance": 3,
+    "key": "yang2026",
+    "entry": "Yang Y, Vu C, Potgieter CJ, Wang X, Kamata A. Inference for error-prone count data: estimation under a binomial convolution framework. J Appl Stat. 2026;Online first:1-22. doi:10.1080/02664763.2026.2646574."
+   }
+  ]
+ },
+ "F_selfcitation_accounting": {
+  "rule": "质量标准 第九节第 10 条与 2026-12-27 用户令：每篇至少 3 条目标期刊自身文章，优先近 5 年、主题直接相关、经 DOI/Crossref/OpenAlex 核实并正文实质引用",
+  "target_journal": "Journal of Applied Statistics (JAS)",
+  "jas_self_citations_n": 3,
+  "minimum_required": 3,
+  "all_within_5_years_of_2026": true,
+  "all_doi_crossref_pubmed_verified": true,
+  "all_retraction_clear": true,
+  "v06_reference_entries": 16,
+  "v06_existing_jas_papers": 0,
+  "other_journal_self_citations_not_counted": [
+   "JOSE 4 条",
+   "ICSP 4 条"
+  ],
+  "note": "v0.6 的 16 条参考文献中无 Journal of Applied Statistics 论文，3 条 JAS 本刊自引全部为新并入，计数 3 条达到不少于 3 条门槛。v0.6 使用 Vancouver 编号制，升级稿 v1 统一转为 JAS 作者年制并按全文首现顺序重排。"
+ },
+ "G_word_budget": {
+  "v0_6_abstract_words": 254,
+  "v0_6_body_words_introduction_to_conclusions": 3469,
+  "v0_6_abstract_plus_body_words": 3723,
+  "added_words_U5_insertions": 394,
+  "total_body_words_after_U5": 3863,
+  "jas_body_page_limit": 20,
+  "jas_word_limit_note": "JAS 官方未设固定字数上限，正文不超过 20 页。改投建议区间约 6,000 至 8,000 词用于 v1 装配，U1 至 U4 的方法框架、外部基准、不确定性与含义增量另计，U5 只并入自引句，不压缩",
+  "word_count_method": "whitespace-split tokens containing at least one alphanumeric character; body = Introduction to Conclusions (before Declarations); abstract = Abstract section before Key messages"
+ },
+ "summary": {
+  "n_checks": 101,
+  "n_failed": 0,
+  "jas_self_citations_n": 3,
+  "first_appearance_order": [
+   "xu2022",
+   "diop2024",
+   "yang2026"
+  ],
+  "n_revised_blocks": 5,
+  "added_words": 394,
+  "u4_assertions": 55
+ },
+ "files": {
+  "json": "upgrade_U5_selfcitations_JAS.json",
+  "md": "upgrade_U5_selfcitations_JAS.md",
+  "script": "upgrade_U5_selfcitations_JAS.py"
+ }
+}

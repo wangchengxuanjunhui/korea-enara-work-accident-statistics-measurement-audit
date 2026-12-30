@@ -1,0 +1,447 @@
+{
+  "generated": "2026-12-31 04:15:40",
+  "unit": "R-07 step 3 v1.2 JAS English manuscript revision (Gate B v1.1 P1 A-D + accepted P2)",
+  "source": {
+    "file": "Manuscript_en_v1_1_JAS.md",
+    "bytes": 54407,
+    "lines": 319,
+    "sha256": "aea4b9f6dc2a56d564a9e88664d9cb1a848156c8d451d9262032f4b98b5f0a82"
+  },
+  "output": {
+    "file": "Manuscript_en_v1_2_JAS.md",
+    "bytes": 54620,
+    "lines": 319,
+    "chars_lf": 54297,
+    "sha256": "1daebc3226123a0328345063e50258715ffa76cf6f8f36acec59c4d00b7ab3b6",
+    "abstract_words": 182,
+    "body_words": 5522,
+    "title_to_conclusions_words": 5735,
+    "v11_title_to_conclusions_words": 5736
+  },
+  "edited_blocks": [
+    2,
+    5,
+    7,
+    8,
+    10,
+    13,
+    15,
+    17,
+    20,
+    21,
+    26,
+    30,
+    32,
+    34,
+    36,
+    40,
+    42,
+    46,
+    49,
+    53,
+    54,
+    58,
+    59,
+    61,
+    62,
+    64,
+    70,
+    76,
+    78,
+    80,
+    81,
+    84,
+    86,
+    95,
+    120,
+    126,
+    127,
+    129
+  ],
+  "u4_changed_clauses": [
+    {
+      "paragraph": "conclusions",
+      "old": "that transfer to other official statistical series.",
+      "new": "that can be applied to other official statistical series under the stated conditions."
+    },
+    {
+      "paragraph": "implications",
+      "old": "The same operators transfer to other administrative series because each operator states",
+      "new": "The operators can be applied to other administrative series under the stated conditions because each operator states"
+    }
+  ],
+  "assertions": {
+    "total": 61,
+    "passed": 61,
+    "failed": 0
+  },
+  "checks": [
+    {
+      "id": "B-00",
+      "desc": "v1.1 source frozen (319 lines, 54,407 bytes, sha aea4b9f6)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "E-abstract-block",
+      "desc": "block 2 replaced (was 185 words)",
+      "ok": true,
+      "detail": "Rates in work accident statistics combine administ"
+    },
+    {
+      "id": "E-intro1-block",
+      "desc": "block 5 replaced (was 131 words)",
+      "ok": true,
+      "detail": "Official work accident statistics pair administrat"
+    },
+    {
+      "id": "E-intro4-block",
+      "desc": "block 8 replaced (was 61 words)",
+      "ok": true,
+      "detail": "Indicator 1514 sits alongside the annual report wi"
+    },
+    {
+      "id": "E-trim-thai",
+      "desc": "block 7 edit 'and a Thai study used workers' compensatio' occurs once",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "id": "E-intro6-block",
+      "desc": "block 10 replaced (was 97 words)",
+      "ok": true,
+      "detail": "The article asks four questions. First, how intern"
+    },
+    {
+      "id": "E-design-block",
+      "desc": "block 13 replaced (was 112 words)",
+      "ok": true,
+      "detail": "We conducted a cross-source measurement audit of p"
+    },
+    {
+      "id": "E-data-block",
+      "desc": "block 15 replaced (was 139 words)",
+      "ok": true,
+      "detail": "We retrieved and froze official products on 29 Dec"
+    },
+    {
+      "id": "E-defs-block",
+      "desc": "block 17 replaced (was 107 words)",
+      "ok": true,
+      "detail": "The 1514 table has 10 rows: five levels (overall i"
+    },
+    {
+      "id": "E-opening-block",
+      "desc": "block 20 replaced (was 65 words)",
+      "ok": true,
+      "detail": "We treat each published table as a measurement sys"
+    },
+    {
+      "id": "E-P1A-admissible",
+      "desc": "block 21 edit 'inf(I_t) - (p_t+h/2)) is the separation in' occurs once",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "id": "E-lag-block",
+      "desc": "block 26 replaced (was 46 words)",
+      "ok": true,
+      "detail": "The release-lag operator L compares the vintage of"
+    },
+    {
+      "id": "E-benchmarks-block",
+      "desc": "block 30 replaced (was 186 words)",
+      "ok": true,
+      "detail": "We added two external official series. The first i"
+    },
+    {
+      "id": "E-uncertainty-block",
+      "desc": "block 32 replaced (was 127 words)",
+      "ok": true,
+      "detail": "We quantified uncertainty from rounding, specifica"
+    },
+    {
+      "id": "E-robust-R9",
+      "desc": "block 34 edit 'with rounding intervals and checks them ag' occurs once",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "id": "E-history-block",
+      "desc": "block 36 replaced (was 47 words)",
+      "ok": true,
+      "detail": "Historical reports were used to examine the 2002 b"
+    },
+    {
+      "id": "E-structure-block",
+      "desc": "block 40 replaced (was 140 words)",
+      "ok": true,
+      "detail": "Of 280 cells, 278 were numeric and two were blank "
+    },
+    {
+      "id": "E-approx-11.06",
+      "desc": "block 42 edit 'gives 11.06%, close to 10.9%.' occurs once",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "id": "E-break-even",
+      "desc": "block 49 edit 'At the observed 2025 victim count' occurs once",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "id": "E-P1A-gap-g",
+      "desc": "block 53 edit 'The gap appeared only in the insured denom' occurs once",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "id": "E-trim-bound",
+      "desc": "block 53 edit 'while mining and fishing fall more than 90' occurs once",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "id": "E-gap-note",
+      "desc": "block 54 edit 'The 156,660 gap is an amount in the total ' occurs once",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "id": "E-break-2014",
+      "desc": "block 58 edit 'The 2014 change did not produce a positive' occurs once",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "id": "E-break-2014-basis",
+      "desc": "block 58 edit 'The 2014 report described a combined basis' occurs once",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "id": "E-break-2018",
+      "desc": "block 59 edit 'The report states that commuting accidents' occurs once",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "id": "E-coverage",
+      "desc": "block 62 edit 'The insured denominator covered 36.67% of ' occurs once",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "id": "E-workers-order",
+      "desc": "block 61 edit 'reference-group workers 22,754,436 and 21,' occurs once",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "id": "E-s6-sentence",
+      "desc": "block 64 edit 'Estimates and R5 to R9 outcomes are in Sup' occurs once",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "id": "E-trim-windows",
+      "desc": "block 46 edit 'Across all 27 start years ending 2025 (R6)' occurs once",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "id": "E-trim-ilostat",
+      "desc": "block 61 edit 'ILOSTAT publishes the Korean fatal rate an' occurs once",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "id": "E-trim-findings",
+      "desc": "block 70 edit 'its component tables, historical reports a' occurs once",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "id": "E-trim-findings2",
+      "desc": "block 70 edit 'and the insured population rose 6.23%' occurs once",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "id": "E-trim-platform",
+      "desc": "block 76 edit 'counted on a net basis across several esta' occurs once",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "id": "E-break-2003",
+      "desc": "block 78 edit 'treat the cell as a hard break, avoid shor' occurs once",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "id": "E-P1B-impl",
+      "desc": "block 80 edit 'The same operators transfer to other admin' occurs once",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "id": "E-P1A-reading4",
+      "desc": "block 81 edit 'Fourth, distinguish count from rounding di' occurs once",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "id": "E-lim-break",
+      "desc": "limitations sentence appended for 2003 unresolved break",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "E-P1B-concl",
+      "desc": "block 86 edit 'that transfer to other official statistica' occurs once",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "id": "E-ai-disclosure",
+      "desc": "block 95 edit '**Use of artificial intelligence** Generat' occurs once",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "id": "E-table1-R",
+      "desc": "block 120 edit 'against an admissible bound of 0.094' occurs once",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "id": "E-table1-B",
+      "desc": "block 120 edit 'kappa = sign(s_t0) epsilon' occurs once",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "id": "E-table3-note",
+      "desc": "block 126 edit 'The 156,660 gap may reflect platform worke' occurs once",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "id": "E-table4-title",
+      "desc": "block 127 edit '### Table 4. Trend uncertainty for the fiv' occurs once",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "id": "E-table4-note",
+      "desc": "block 129 edit 'The intervals describe temporal variation ' occurs once",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "id": "S-01",
+      "desc": "line count unchanged at 319",
+      "ok": true,
+      "detail": "319"
+    },
+    {
+      "id": "S-02",
+      "desc": "paragraph block count unchanged at 137",
+      "ok": true,
+      "detail": "137"
+    },
+    {
+      "id": "N-01",
+      "desc": "check_en numeric token list retained with 0.0939",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "id": "G-01",
+      "desc": "all 24 Gate B v1.2 required strings present",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "id": "G-02",
+      "desc": "superseded v1.1 strings absent",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "id": "G-03",
+      "desc": "no 'novel' wording and no overclaim tokens",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "G-04",
+      "desc": "no em dash, Chinese semicolon or placeholder",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "G-05",
+      "desc": "causal wording count 5 and all boundary phrases retained",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "L-01",
+      "desc": "all 5 U5 locked blocks verbatim",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "id": "L-02",
+      "desc": "U4 abstract conclusion sentence verbatim and final",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "L-03",
+      "desc": "U4 conclusions differ only in the P1 B clause",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "L-04",
+      "desc": "U4 implications differ only in the P1 B clause",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "L-05",
+      "desc": "U4 conclusions and implications changes limited to 2 clauses",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "W-01",
+      "desc": "abstract <= 200 words",
+      "ok": true,
+      "detail": "182"
+    },
+    {
+      "id": "W-02",
+      "desc": "body words held below v1.1 (<= 5,522)",
+      "ok": true,
+      "detail": "5522"
+    },
+    {
+      "id": "W-03",
+      "desc": "title..Conclusions words not above v1.1 (<= 5,736) for 20-page limit",
+      "ok": true,
+      "detail": "(5735, 5736)"
+    },
+    {
+      "id": "W-04",
+      "desc": "line count within 250-320",
+      "ok": true,
+      "detail": "319"
+    }
+  ],
+  "status": "PASS"
+}

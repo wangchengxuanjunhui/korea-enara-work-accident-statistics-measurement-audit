@@ -1,0 +1,436 @@
+{
+ "unit": "verify R-07 step 3 U5",
+ "generated_at": "2026-12-31",
+ "status": "PASS",
+ "total": 71,
+ "passed": 71,
+ "failed": 0,
+ "checks": [
+  {
+   "id": "V-01",
+   "desc": "v0.6 unchanged 97e8f5f1... 36,528 bytes",
+   "ok": true,
+   "detail": "(36528, '97e8f5f1187ae7c5')"
+  },
+  {
+   "id": "V-02",
+   "desc": "stage2 results unchanged 1516cc86... 14,426 bytes",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-P-kr_ann",
+   "desc": "kr_annual_1998_2025_panel.csv hash unchanged",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-P-kr_ind",
+   "desc": "kr_industry_2025_2024_panel.csv hash unchanged",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-P-kr_siz",
+   "desc": "kr_size_2025_2024_panel.csv hash unchanged",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-U4",
+   "desc": "U4 json unchanged 1a408bc3 53,826 bytes",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-REC",
+   "desc": "target recommendation unchanged f5e0e00a 41,806 bytes",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-10",
+   "desc": "U5 JSON PASS with 101 assertions 0 failed",
+   "ok": true,
+   "detail": "101"
+  },
+  {
+   "id": "V-11",
+   "desc": "three JAS refs metadata: Xu 2022 49(11) 2789-2804, Diop 2024 51(6) 1131-1150, Yang 2026 online first 1-22",
+   "ok": true,
+   "detail": "{'xu2022': ('49', '11', '2789-2804', '35909667'), 'diop2024': ('51', '6', '1131-1150', '38628444'), 'yang2026': ('', '', '1-22', '')}"
+  },
+  {
+   "id": "V-12",
+   "desc": "three JAS DOIs exact and verification fields ok/clear/unchanged",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-13",
+   "desc": "evidence quotes counts 3/3/4 and all verified substrings",
+   "ok": true,
+   "detail": "[3, 3, 4]"
+  },
+  {
+   "id": "V-14",
+   "desc": "first appearance order Xu -> Diop -> Yang",
+   "ok": true,
+   "detail": "['xu2022', 'diop2024', 'yang2026']"
+  },
+  {
+   "id": "V-15",
+   "desc": "five revised blocks, added words 394; 10 citations; forbidden hits 0; whitelist 6 tokens",
+   "ok": true,
+   "detail": "(5, 394, ['156,660', '2003', '2022', '2024', '2026', '28'])"
+  },
+  {
+   "id": "V-16",
+   "desc": "substantive integration 3 refs; each appears in Introduction and Discussion blocks",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-17",
+   "desc": "author-date entries 3 with JAS name and DOI; NLM entries 3",
+   "ok": true,
+   "detail": "['xu2022', 'diop2024', 'yang2026']"
+  },
+  {
+   "id": "V-18",
+   "desc": "self-citation accounting: 3 >= 3, 16 v0.6 refs, 0 existing JAS papers, 5-year window",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-19",
+   "desc": "word budget: abstract 254, body 3469, added 394, total 3863, JAS 20-page limit",
+   "ok": true,
+   "detail": "(254, 3469, 394)"
+  },
+  {
+   "id": "V-20",
+   "desc": "U5 md 16,586 bytes dc531e2e; json 32,736 bytes 8036385c; script 49,232 bytes 0c9e4117",
+   "ok": true,
+   "detail": "(16586, 'dc531e2ec9ec', 32736, '8036385c6409', 49232, '0c9e411758f3')"
+  },
+  {
+   "id": "V-22",
+   "desc": "论证链自检.md 38,083 bytes hash 72449138",
+   "ok": true,
+   "detail": "(38083, '72449138421f0c22be0488b9ffba7a037daaaf2124a117142991ca83efb9a8ab')"
+  },
+  {
+   "id": "V-23",
+   "desc": "AI使用记录.md 19,687 bytes hash 5dc74032",
+   "ok": true,
+   "detail": "(19687, '5dc740328fa4457450d5b3961153ac1f3dcaebd2d1fe8f7da69382acc5480e6d')"
+  },
+  {
+   "id": "V-24-新版手册已读",
+   "desc": "论证链自检 contains 新版手册已读（2026-12-30）",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-24-一句话贡献",
+   "desc": "论证链自检 contains 一句话贡献",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-24-核心结论—证",
+   "desc": "论证链自检 contains 核心结论—证据表",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-24-假设是否预先",
+   "desc": "论证链自检 contains 假设是否预先锁定",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-24-不利与阴性结",
+   "desc": "论证链自检 contains 不利与阴性结果",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-24-方法复现清单",
+   "desc": "论证链自检 contains 方法复现清单",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-24-反防御性写作",
+   "desc": "论证链自检 contains 反防御性写作五问",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-24-新版手册接入",
+   "desc": "论证链自检 contains 新版手册接入核对",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-24-变更记录",
+   "desc": "论证链自检 contains 变更记录",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-24-dc531e",
+   "desc": "论证链自检 contains dc531e2e",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-24-803638",
+   "desc": "论证链自检 contains 8036385c",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-24-0c9e41",
+   "desc": "论证链自检 contains 0c9e4117",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-24-101 项断",
+   "desc": "论证链自检 contains 101 项断言",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-24-第③步 U5",
+   "desc": "论证链自检 contains 第③步 U5",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-24-359",
+   "desc": "论证链自检 contains 359",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-24-394",
+   "desc": "论证链自检 contains 394",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-24-3,863",
+   "desc": "论证链自检 contains 3,863",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-25-用途",
+   "desc": "AI使用记录 contains 用途",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-25-工具/模型/",
+   "desc": "AI使用记录 contains 工具/模型/版本",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-25-人工核验方式",
+   "desc": "AI使用记录 contains 人工核验方式与结果",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-25-披露声明",
+   "desc": "AI使用记录 contains 披露声明",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-25-责任",
+   "desc": "AI使用记录 contains 责任",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-25-Taylor",
+   "desc": "AI使用记录 contains Taylor & Francis",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-25-DeepSe",
+   "desc": "AI使用记录 contains DeepSeek Harness",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-25-U5 JAS",
+   "desc": "AI使用记录 contains U5 JAS 本刊自引与文献适配",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-25-dc531e",
+   "desc": "AI使用记录 contains dc531e2e",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-25-803638",
+   "desc": "AI使用记录 contains 8036385c",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-25-101 项断",
+   "desc": "AI使用记录 contains 101 项断言",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-26-upgr",
+   "desc": "upgrade_U5_selfcitations_JAS.md has no Chinese double em dash or full-width semicolon",
+   "ok": true,
+   "detail": "(0, 0)"
+  },
+  {
+   "id": "V-27-upgr159",
+   "desc": "upgrade_U5_selfcitations_JAS.md avoids personal contact token 159",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-27-upgr314",
+   "desc": "upgrade_U5_selfcitations_JAS.md avoids personal contact token 314",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-26-论证链自",
+   "desc": "论证链自检.md has no Chinese double em dash or full-width semicolon",
+   "ok": true,
+   "detail": "(0, 0)"
+  },
+  {
+   "id": "V-27-论证链自159",
+   "desc": "论证链自检.md avoids personal contact token 159",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-27-论证链自314",
+   "desc": "论证链自检.md avoids personal contact token 314",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-26-AI使用",
+   "desc": "AI使用记录.md has no Chinese double em dash or full-width semicolon",
+   "ok": true,
+   "detail": "(0, 0)"
+  },
+  {
+   "id": "V-27-AI使用159",
+   "desc": "AI使用记录.md avoids personal contact token 159",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-27-AI使用314",
+   "desc": "AI使用记录.md avoids personal contact token 314",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-30-U5_selfcitations",
+   "desc": "U5_selfcitations writing_check passed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-31-U5_selfcitations",
+   "desc": "U5_selfcitations gate_text FAIL 0 WARN 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-32-U5_selfcitations",
+   "desc": "U5_selfcitations writing-gate PASS with AI rate 47.4 and 防御性命中: 0",
+   "ok": true,
+   "detail": "['- AI 率: 47.4（low）', '- 防御性命中: 0    AI 腔命中: 0', '- 判定: **PASS** —— 无阻断项、无警告项', '## 段落 AI 率']"
+  },
+  {
+   "id": "V-30-R07_u5_argument_chain",
+   "desc": "R07_u5_argument_chain writing_check passed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-31-R07_u5_argument_chain",
+   "desc": "R07_u5_argument_chain gate_text FAIL 0 WARN 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-32-R07_u5_argument_chain",
+   "desc": "R07_u5_argument_chain writing-gate PASS with AI rate 49.6 and 防御性命中: 3",
+   "ok": true,
+   "detail": "['- AI 率: 49.6（low）', '- 防御性命中: 3    AI 腔命中: 0', '- 判定: **PASS** —— 无阻断项、无警告项', '## 段落 AI 率']"
+  },
+  {
+   "id": "V-30-R07_u5_ai_record",
+   "desc": "R07_u5_ai_record writing_check passed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-31-R07_u5_ai_record",
+   "desc": "R07_u5_ai_record gate_text FAIL 0 WARN 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-32-R07_u5_ai_record",
+   "desc": "R07_u5_ai_record writing-gate PASS with AI rate 53.0 and 防御性命中: 0",
+   "ok": true,
+   "detail": "['- AI 率: 53.0（low）', '- 防御性命中: 0    AI 腔命中: 0', '- 判定: **PASS** —— 无阻断项、无警告项', '## 段落 AI 率']"
+  },
+  {
+   "id": "V-40",
+   "desc": "task pool has exactly one 03:05 R-07 U5 bullet starting with new-manual-read note",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "id": "V-41",
+   "desc": "lane progress has exactly one 03:05 line starting with new-manual-read note",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "id": "V-42",
+   "desc": "progress and task pool both mention U5 hashes and gate results and 359",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-50",
+   "desc": "no locked entry targets Journal of Applied Statistics",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "id": "V-51",
+   "desc": "oemed-2026-111700 is released",
+   "ok": true,
+   "detail": "['released']"
+  }
+ ]
+}

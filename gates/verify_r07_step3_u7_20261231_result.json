@@ -1,0 +1,313 @@
+{
+ "unit": "R-07 step 3 U7 independent verification",
+ "generated_at": "2026-12-31",
+ "manuscript_sha256": "87c6925be3c6f06219415c7354febf52d00d14ff13cfb870aeaa88874747b5b7",
+ "assertions": {
+  "total": 50,
+  "passed": 50,
+  "failed": 0
+ },
+ "checks": [
+  {
+   "id": "V-01",
+   "desc": "v0.6 unchanged 97e8f5f1... 36,528 bytes",
+   "ok": true,
+   "detail": "(36528, '97e8f5f1187ae7c5')"
+  },
+  {
+   "id": "V-02",
+   "desc": "stage2 results unchanged 1516cc86... 14,426 bytes",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-U0",
+   "desc": "upgrade_U1_framework_JAS.json unchanged c472845a 10811 bytes",
+   "ok": true,
+   "detail": "(10811, 'c472845a4ea954ac')"
+  },
+  {
+   "id": "V-U1",
+   "desc": "upgrade_U2_external_benchmark_JAS.json unchanged aad029d8 27000 bytes",
+   "ok": true,
+   "detail": "(27000, 'aad029d8967320bd')"
+  },
+  {
+   "id": "V-U2",
+   "desc": "upgrade_U3_uncertainty_robustness_JAS.json unchanged f474dd92 24421 bytes",
+   "ok": true,
+   "detail": "(24421, 'f474dd922840b304')"
+  },
+  {
+   "id": "V-U3",
+   "desc": "upgrade_U4_claim_calibration_JAS.json unchanged 1a408bc3 53826 bytes",
+   "ok": true,
+   "detail": "(53826, '1a408bc3ed9433c0')"
+  },
+  {
+   "id": "V-U4",
+   "desc": "upgrade_U5_selfcitations_JAS.json unchanged 8036385c 32736 bytes",
+   "ok": true,
+   "detail": "(32736, '8036385c6409c735')"
+  },
+  {
+   "id": "V-U5",
+   "desc": "upgrade_U6_innovation_JAS.json unchanged 7bc6f8f8 11287 bytes",
+   "ok": true,
+   "detail": "(11287, '7bc6f8f85ba659ad')"
+  },
+  {
+   "id": "V-U6",
+   "desc": "创新性评估.md unchanged 909f5bba 22677 bytes",
+   "ok": true,
+   "detail": "(22677, '909f5bba9be2c173')"
+  },
+  {
+   "id": "V-U7",
+   "desc": "目标刊推荐_改投_JAS_20261231.md unchanged f5e0e00a 41806 bytes",
+   "ok": true,
+   "detail": "(41806, 'f5e0e00a6abfdde5')"
+  },
+  {
+   "id": "M-01",
+   "desc": "Manuscript_en_v1_JAS.md 65,108 bytes sha 87c6925b 319 lines",
+   "ok": true,
+   "detail": "(65108, '87c6925be3c6f062')"
+  },
+  {
+   "id": "M-02",
+   "desc": "title and abstract present, abstract <= 200 words unstructured",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "M-03",
+   "desc": "keywords <= 6",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "M-04",
+   "desc": "references 20 including 3 JAS self-citations and ILOSTAT",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "M-05",
+   "desc": "4 tables and 3 figures and supplementary pointers S1-S6",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "M-06",
+   "desc": "OEM Key messages removed and overclaim words absent",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "M-07",
+   "desc": "U4 3 locked paragraphs and U5 5 locked blocks verbatim",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "M-08",
+   "desc": "no co-author or identity tokens in main text",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "M-09",
+   "desc": "no Chinese punctuation / placeholders in main text",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C-01",
+   "desc": "check_en_v1_JAS_result.json PASS 239/239",
+   "ok": true,
+   "detail": "{'total': 239, 'passed': 239, 'failed': 0}"
+  },
+  {
+   "id": "C-02",
+   "desc": "check result manuscript metadata matches file",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C-03",
+   "desc": "check result abstract 199 / body 7286 / refs 20 / keywords 6",
+   "ok": true,
+   "detail": "(199, 7286, 20)"
+  },
+  {
+   "id": "G-manuscript writing",
+   "desc": "manuscript writing_check log passed",
+   "ok": true,
+   "detail": "writing_check_Manuscript_en_v1_JAS.txt"
+  },
+  {
+   "id": "G-manuscript gate_te",
+   "desc": "manuscript gate_text log passed",
+   "ok": true,
+   "detail": "gate_text_Manuscript_en_v1_JAS.txt"
+  },
+  {
+   "id": "G-manuscript writing",
+   "desc": "manuscript writing-gate log passed",
+   "ok": true,
+   "detail": "writing_gate_Manuscript_en_v1_JAS.txt"
+  },
+  {
+   "id": "G-correspondence ema",
+   "desc": "correspondence email log passed",
+   "ok": true,
+   "detail": "check_correspondence_email_R07_v1.txt"
+  },
+  {
+   "id": "G-paper quality gate",
+   "desc": "paper quality gate log passed",
+   "ok": true,
+   "detail": "paper_quality_gate_R07_v1.txt"
+  },
+  {
+   "id": "G-U7 summary writing",
+   "desc": "U7 summary writing_check log passed",
+   "ok": true,
+   "detail": "writing_check_U7_summary.txt"
+  },
+  {
+   "id": "G-U7 summary gate_te",
+   "desc": "U7 summary gate_text log passed",
+   "ok": true,
+   "detail": "gate_text_U7_summary.txt"
+  },
+  {
+   "id": "G-U7 summary writing",
+   "desc": "U7 summary writing-gate log passed",
+   "ok": true,
+   "detail": "writing_gate_U7_summary.txt"
+  },
+  {
+   "id": "G-argument chain wri",
+   "desc": "argument chain writing_check log passed",
+   "ok": true,
+   "detail": "writing_check_R07_u7_argument_chain.txt"
+  },
+  {
+   "id": "G-argument chain gat",
+   "desc": "argument chain gate_text log passed",
+   "ok": true,
+   "detail": "gate_text_R07_u7_argument_chain.txt"
+  },
+  {
+   "id": "G-argument chain wri",
+   "desc": "argument chain writing-gate log passed",
+   "ok": true,
+   "detail": "writing_gate_R07_u7_argument_chain.txt"
+  },
+  {
+   "id": "G-AI record writing_",
+   "desc": "AI record writing_check log passed",
+   "ok": true,
+   "detail": "writing_check_R07_u7_ai_record.txt"
+  },
+  {
+   "id": "G-AI record gate_tex",
+   "desc": "AI record gate_text log passed",
+   "ok": true,
+   "detail": "gate_text_R07_u7_ai_record.txt"
+  },
+  {
+   "id": "G-AI record writing-",
+   "desc": "AI record writing-gate log passed",
+   "ok": true,
+   "detail": "writing_gate_R07_u7_ai_record.txt"
+  },
+  {
+   "id": "R-01",
+   "desc": "U7 summary 8,104 bytes sha 4f45f99f",
+   "ok": true,
+   "detail": "(8104, '4f45f99f1eef3378')"
+  },
+  {
+   "id": "R-02",
+   "desc": "U7 summary contains handbook-read marker and key results",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-03",
+   "desc": "论证链自检.md 47,851 bytes sha db62e889",
+   "ok": true,
+   "detail": "(47851, 'db62e889901b4726')"
+  },
+  {
+   "id": "R-04",
+   "desc": "AI使用记录.md 24,596 bytes sha 074d8a87",
+   "ok": true,
+   "detail": "(24596, '074d8a871666278f')"
+  },
+  {
+   "id": "R-05",
+   "desc": "argument chain has U7 row, assumption, limitation, method and change log",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-06",
+   "desc": "AI record has U7 scope, row, gate note, disclosure and responsibility",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-07",
+   "desc": "records writing_check passed (no Chinese semicolon / dash)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "P-01",
+   "desc": "task pool has U7 entry starting with 新版手册已读（2026-12-30）",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "P-02",
+   "desc": "lane progress has U7 line starting with 新版手册已读（2026-12-30）",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "P-03",
+   "desc": "both progress files state R-07 remains unfinished and R-01 blocked",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "P-04",
+   "desc": "previous U6 entries preserved",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "A-PROGRESS.md",
+   "desc": "PROGRESS.md not modified this round (mtime before 03:13)",
+   "ok": true,
+   "detail": "2026-12-31 03:07"
+  },
+  {
+   "id": "A-PENDING.md",
+   "desc": "PENDING.md not modified this round (mtime before 03:13)",
+   "ok": true,
+   "detail": "2026-12-31 02:53"
+  },
+  {
+   "id": "A-lock",
+   "desc": "submission-locks.json not modified this round",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "status": "PASS"
+}

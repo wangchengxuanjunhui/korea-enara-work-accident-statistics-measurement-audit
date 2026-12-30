@@ -1,0 +1,1485 @@
+{
+ "unit": "R-07 step 3 U7 JAS English upgrade manuscript v1 assembly check",
+ "generated_at": "2026-12-31",
+ "manuscript": {
+  "file": "Manuscript_en_v1_JAS.md",
+  "bytes": 65033,
+  "lines": 319,
+  "chars_lf": 65029,
+  "sha256": "40fafacb1fc0e6ae0c57d9036795d772fb53080774c94581263357ec24f0ecea",
+  "title": "Six measurement operators for auditing official statistics: application to South Korea's work accident series, 1998-2025",
+  "abstract_words": 199,
+  "keywords": [
+   "measurement audit",
+   "rounding intervals",
+   "reporting breaks",
+   "official statistics",
+   "data quality",
+   "occupational injuries"
+  ],
+  "body_words": 7261,
+  "reference_count": 20,
+  "tables": 4,
+  "figures": 3
+ },
+ "assertions": {
+  "total": 242,
+  "passed": 242,
+  "failed": 0
+ },
+ "checks": [
+  {
+   "id": "F-00",
+   "desc": "v0.6 unchanged 97e8f5f1187ae7c5 36528 bytes",
+   "ok": true,
+   "detail": "(36528, '97e8f5f1187ae7c5')"
+  },
+  {
+   "id": "F-01",
+   "desc": "U1 json unchanged c472845a4ea954ac 10811 bytes",
+   "ok": true,
+   "detail": "(10811, 'c472845a4ea954ac')"
+  },
+  {
+   "id": "F-02",
+   "desc": "U2 json unchanged aad029d8967320bd 27000 bytes",
+   "ok": true,
+   "detail": "(27000, 'aad029d8967320bd')"
+  },
+  {
+   "id": "F-03",
+   "desc": "U3 json unchanged c4f3ea4309c940cb 24438 bytes",
+   "ok": true,
+   "detail": "(24438, 'c4f3ea4309c940cb')"
+  },
+  {
+   "id": "F-04",
+   "desc": "U4 json unchanged d021ef1810f4cc33 53836 bytes",
+   "ok": true,
+   "detail": "(53836, 'd021ef1810f4cc33')"
+  },
+  {
+   "id": "F-05",
+   "desc": "U5 json unchanged 683a5015e2a70d55 32736 bytes",
+   "ok": true,
+   "detail": "(32736, '683a5015e2a70d55')"
+  },
+  {
+   "id": "F-06",
+   "desc": "U6 json unchanged 5bfd59ddc1a4dc18 11280 bytes",
+   "ok": true,
+   "detail": "(11280, '5bfd59ddc1a4dc18')"
+  },
+  {
+   "id": "F-07",
+   "desc": "创新性评估 unchanged 4e13af364cea8c0a 22626 bytes",
+   "ok": true,
+   "detail": "(22626, '4e13af364cea8c0a')"
+  },
+  {
+   "id": "F-08",
+   "desc": "目标刊推荐 unchanged f5e0e00a6abf 41806 bytes",
+   "ok": true,
+   "detail": "(41806, 'f5e0e00a6abfdde5')"
+  },
+  {
+   "id": "S-01",
+   "desc": "manuscript exists, UTF-8, non-empty",
+   "ok": true,
+   "detail": "65033"
+  },
+  {
+   "id": "S-02",
+   "desc": "line count",
+   "ok": true,
+   "detail": "319"
+  },
+  {
+   "id": "S-03",
+   "desc": "JAS title names six measurement operators and 1998-2025",
+   "ok": true,
+   "detail": "# Six measurement operators for auditing official statistics: application to South Korea's work accident series, 1998-2025"
+  },
+  {
+   "id": "S-04",
+   "desc": "Abstract section present",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "S-05",
+   "desc": "unstructured abstract <= 200 words",
+   "ok": true,
+   "detail": "199"
+  },
+  {
+   "id": "S-06",
+   "desc": "keywords <= 6 and >= 3",
+   "ok": true,
+   "detail": "6"
+  },
+  {
+   "id": "S-07",
+   "desc": "six keywords are JAS-oriented",
+   "ok": true,
+   "detail": "['measurement audit', 'rounding intervals', 'reporting breaks', 'official statistics', 'data quality', 'occupational injuries']"
+  },
+  {
+   "id": "S-08",
+   "desc": "body word count between 6,000 and 8,000",
+   "ok": true,
+   "detail": "7261"
+  },
+  {
+   "id": "H-00",
+   "desc": "heading present: ## 1. Introduction",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "H-01",
+   "desc": "heading present: ## 2. Methods",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "H-02",
+   "desc": "heading present: ## 3. Results",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "H-03",
+   "desc": "heading present: ## 4. Discussion",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "H-04",
+   "desc": "heading present: ## 5. Conclusions",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "H-05",
+   "desc": "heading present: ## Declarations",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "H-06",
+   "desc": "heading present: ## References",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "H-07",
+   "desc": "heading present: ## Tables",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "H-08",
+   "desc": "heading present: ## Figure legends",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "H-09",
+   "desc": "heading present: ### 2.1 Study design and reporting",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "H-10",
+   "desc": "heading present: ### 2.2 Data sources and frozen files",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "H-11",
+   "desc": "heading present: ### 2.3 Definitions and outcome measures",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "H-12",
+   "desc": "heading present: ### 2.4 Six-operator measurement audit framework",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "H-13",
+   "desc": "heading present: ### 2.5 External official benchmarks",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "H-14",
+   "desc": "heading present: ### 2.6 Uncertainty quantification",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "H-15",
+   "desc": "heading present: ### 2.7 Robustness and sensitivity analyses",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "H-16",
+   "desc": "heading present: ### 2.8 Historical verification and independent checks",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "H-17",
+   "desc": "heading present: ### 3.1 Structure and internal arithmetic of the 1514 table",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "H-18",
+   "desc": "heading present: ### 3.2 Long-term patterns and dependence on the starting year",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "H-19",
+   "desc": "heading present: ### 3.3 The 2025 rate change: numerator, denominator and rounding bounds",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "H-20",
+   "desc": "heading present: ### 3.4 Denominator closure and sector composition",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "H-21",
+   "desc": "heading present: ### 3.5 Definitional breaks and direction concordance",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "H-22",
+   "desc": "heading present: ### 3.6 External official benchmarks",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "H-23",
+   "desc": "heading present: ### 3.7 Uncertainty and sensitivity of trends",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "H-24",
+   "desc": "heading present: ### 3.8 Comparison with indicator 8102 and quarterly reports",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "H-25",
+   "desc": "heading present: ### 4.1 Principal findings",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "H-26",
+   "desc": "heading present: ### 4.2 Relation to previous work",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "H-27",
+   "desc": "heading present: ### 4.3 Interpreting the denominator gap and the 2018 jump",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "H-28",
+   "desc": "heading present: ### 4.4 Implications for statistical practice and official statistics",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "H-29",
+   "desc": "heading present: ### 4.5 Limitations",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C-01",
+   "desc": "OEM Key messages box removed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C-02",
+   "desc": "no overclaim token 'driven by'",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C-03",
+   "desc": "no 'reflects'",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C-04",
+   "desc": "no bare 'significant'",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C-05",
+   "desc": "no 'due to', 'caused by', 'led to', 'resulted in'",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C-06",
+   "desc": "no 'not ... but' contrast pattern",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "id": "C-07",
+   "desc": "no Chinese punctuation / placeholder",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C-08",
+   "desc": "single-author declarations and no co-author/identity tokens",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C-09",
+   "desc": "singular contributions sentence present",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C-10",
+   "desc": "data/code availability and AI disclosure present",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C-11",
+   "desc": "analysis plan pre-specified statement present",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C-12",
+   "desc": "STROBE reporting statement present",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C-13",
+   "desc": "causal wording only in negated boundary statements",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "C-14",
+   "desc": "no explicit em dash",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "L-U4-conclusions",
+   "desc": "U4 prewritten conclusions verbatim (176 words)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "L-U4-implications",
+   "desc": "U4 prewritten implications verbatim (146 words)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "L-U4-abstract_conclusion",
+   "desc": "U4 prewritten abstract_conclusion verbatim (45 words)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "L-U5-I-P5_new",
+   "desc": "U5 locked block I-P5_new verbatim",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "L-U5-M-A1",
+   "desc": "U5 locked block M-A1 verbatim",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "L-U5-M-B",
+   "desc": "U5 locked block M-B verbatim",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "L-U5-D-P4_new",
+   "desc": "U5 locked block D-P4_new verbatim",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "L-U5-D-Lim",
+   "desc": "U5 locked block D-Lim verbatim",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "L-U4-abs",
+   "desc": "abstract conclusion sentence is final sentence of abstract",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "L-U4-impl",
+   "desc": "Implications prewritten paragraph opens 4.4",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "L-ORD-intro",
+   "desc": "JAS self-citations appear in Xu -> Diop -> Yang order in intro",
+   "ok": true,
+   "detail": "[3910, 4187, 4493]"
+  },
+  {
+   "id": "L-ORD-disc",
+   "desc": "JAS self-citations appear in Xu -> Diop -> Yang order in disc",
+   "ok": true,
+   "detail": "[2733, 3015, 3298]"
+  },
+  {
+   "id": "R-01",
+   "desc": "reference count is 20 (16 original + 3 JAS + 1 ILOSTAT)",
+   "ok": true,
+   "detail": "20"
+  },
+  {
+   "id": "R-02",
+   "desc": "references in alphabetical order with expected entries",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "id": "R-JAS-Xu",
+   "desc": "JAS self-citation Xu 2022 with DOI 10.1080/02664763.2021.1922615",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-JAS-CITE-Xu",
+   "desc": "JAS self-citation Xu 2022 cited >= 2 times in body",
+   "ok": true,
+   "detail": "3"
+  },
+  {
+   "id": "R-JAS-Diop",
+   "desc": "JAS self-citation Diop 2024 with DOI 10.1080/02664763.2023.2179567",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-JAS-CITE-Diop",
+   "desc": "JAS self-citation Diop 2024 cited >= 2 times in body",
+   "ok": true,
+   "detail": "3"
+  },
+  {
+   "id": "R-JAS-Yang",
+   "desc": "JAS self-citation Yang 2026 with DOI 10.1080/02664763.2026.2646574",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-JAS-CITE-Yang",
+   "desc": "JAS self-citation Yang 2026 cited >= 2 times in body",
+   "ok": true,
+   "detail": "3"
+  },
+  {
+   "id": "R-CITE-00",
+   "desc": "in-text citation present: Choi et al., 2016",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-CITE-01",
+   "desc": "in-text citation present: Collie (2024)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-CITE-02",
+   "desc": "in-text citation present: Diop and Kengne, 2024",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-CITE-03",
+   "desc": "in-text citation present: ILOSTAT, 2026",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-CITE-04",
+   "desc": "in-text citation present: Jung et al., 2023",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-CITE-05",
+   "desc": "in-text citation present: Korea Workers' Compensation and Welfare Service, 2003, 2004",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-CITE-06",
+   "desc": "in-text citation present: Kreshpaj et al., 2022",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-CITE-07",
+   "desc": "in-text citation present: Lee et al., 2026",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-CITE-08",
+   "desc": "in-text citation present: Ministry of Employment and Labor [MOEL], 2026a",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-CITE-09",
+   "desc": "in-text citation present: MOEL, 2026b",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-CITE-10",
+   "desc": "in-text citation present: MOEL, 2026c",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-CITE-11",
+   "desc": "in-text citation present: MOEL, 2026d",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-CITE-12",
+   "desc": "in-text citation present: MOEL, 2026e",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-CITE-13",
+   "desc": "in-text citation present: Orellana et al., 2021",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-CITE-14",
+   "desc": "in-text citation present: Park et al., 2026",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-CITE-15",
+   "desc": "in-text citation present: Rhee et al., 2013",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-CITE-16",
+   "desc": "in-text citation present: Wangupadcha et al., 2026",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-CITE-17",
+   "desc": "in-text citation present: Xu et al., 2022",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-CITE-18",
+   "desc": "in-text citation present: Yang et al., 2026",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-03",
+   "desc": "each journal/online reference carries DOI or URL",
+   "ok": true,
+   "detail": "18"
+  },
+  {
+   "id": "R-04",
+   "desc": "v0.6 16 existing references retained (9 journal + 5 MOEL + 2 KWCS)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T-01",
+   "desc": "four tables numbered Table 1 to Table 4",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T-02",
+   "desc": "Table 1 has six operator rows (R, D, C, B, M, L)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T-03",
+   "desc": "Table 2 retains nine selected years",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T-04",
+   "desc": "Table 3 includes rounding interval, break-even, LFS rows",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T-05",
+   "desc": "Table 4 lists five series",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T-06",
+   "desc": "three figure legends and three embedded figure links",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T-FIG-0",
+   "desc": "figure exists: Figure1_Korea_annual_series_breaks.png",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T-FIG-1",
+   "desc": "figure exists: Figure2_Korea_rate_decline_denominator_closure.png",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T-FIG-2",
+   "desc": "figure exists: Figure3_Korea_external_products_rule_steps.png",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "T-07",
+   "desc": "Supplementary Tables S1-S6 all referenced",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-00",
+   "desc": "U1/U2/U3 assertion counts 76/66/61 all pass",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-000",
+   "desc": "numeric token present: 132 of 133",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-001",
+   "desc": "numeric token present: 7.126",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-002",
+   "desc": "numeric token present: 0.094",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-003",
+   "desc": "numeric token present: 3.69%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-004",
+   "desc": "numeric token present: 10.9%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-005",
+   "desc": "numeric token present: 0.1178",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-006",
+   "desc": "numeric token present: 1.471",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-007",
+   "desc": "numeric token present: 2.647",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-008",
+   "desc": "numeric token present: [3.646%, 3.724%]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-009",
+   "desc": "numeric token present: [10.85%, 10.95%]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-010",
+   "desc": "numeric token present: 1.030531",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-011",
+   "desc": "numeric token present: 1.062271",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-012",
+   "desc": "numeric token present: 0.970121",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-013",
+   "desc": "numeric token present: +3.0531%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-014",
+   "desc": "numeric token present: -5.8620%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-015",
+   "desc": "numeric token present: -2.9879%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-016",
+   "desc": "numeric token present: +3.0075",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-017",
+   "desc": "numeric token present: -6.0409",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-018",
+   "desc": "numeric token present: -3.0334",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-019",
+   "desc": "numeric token present: -0.9914",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-020",
+   "desc": "numeric token present: 1.9914",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-021",
+   "desc": "numeric token present: 0.6869%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-022",
+   "desc": "numeric token present: 22,597,776",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-023",
+   "desc": "numeric token present: 22,754,436",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-024",
+   "desc": "numeric token present: 156,660",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-025",
+   "desc": "numeric token present: 0.69%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-026",
+   "desc": "numeric token present: 0.6885%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-027",
+   "desc": "numeric token present: 1.0069325",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-028",
+   "desc": "numeric token present: 0.6511%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-029",
+   "desc": "numeric token present: -2.32%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-030",
+   "desc": "numeric token present: -10.17%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-031",
+   "desc": "numeric token present: -5.66%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-032",
+   "desc": "numeric token present: +12.50%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-033",
+   "desc": "numeric token present: +10.80%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-034",
+   "desc": "numeric token present: +13.86%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-035",
+   "desc": "numeric token present: -2.69%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-036",
+   "desc": "numeric token present: +9.45%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-037",
+   "desc": "numeric token present: 0.9879",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-038",
+   "desc": "numeric token present: 0.3832",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-039",
+   "desc": "numeric token present: 2.577982",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-040",
+   "desc": "numeric token present: 1,376/872",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-041",
+   "desc": "numeric token present: 2.605",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-042",
+   "desc": "numeric token present: 2.5584",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-043",
+   "desc": "numeric token present: 2.6533",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-044",
+   "desc": "numeric token present: 2026-12-08",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-045",
+   "desc": "numeric token present: 16 September 2026",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-046",
+   "desc": "numeric token present: 2026-12-09",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-047",
+   "desc": "numeric token present: 27 comparison years",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-048",
+   "desc": "numeric token present: Nineteen of the 27",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-049",
+   "desc": "numeric token present: 0.62 to 2.43",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-050",
+   "desc": "numeric token present: 3.86 and 3.83",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-051",
+   "desc": "numeric token present: 3.861 and 3.832",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-052",
+   "desc": "numeric token present: 0.0048",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-053",
+   "desc": "numeric token present: 36.67%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-054",
+   "desc": "numeric token present: 69.08%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-055",
+   "desc": "numeric token present: 74.65%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-056",
+   "desc": "numeric token present: 78.79%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-057",
+   "desc": "numeric token present: 42.11 percentage points",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-058",
+   "desc": "numeric token present: 4.14 percentage points",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-059",
+   "desc": "numeric token present: 6.04",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-060",
+   "desc": "numeric token present: 5.40",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-061",
+   "desc": "numeric token present: 21,559,241",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-062",
+   "desc": "numeric token present: 1,195,195",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-063",
+   "desc": "numeric token present: 0.4975%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-064",
+   "desc": "numeric token present: 0.5094%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-065",
+   "desc": "numeric token present: 2.39%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-066",
+   "desc": "numeric token present: 4.76%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-067",
+   "desc": "numeric token present: 2.882",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-068",
+   "desc": "numeric token present: 3.019",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-069",
+   "desc": "numeric token present: 79.82%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-070",
+   "desc": "numeric token present: 56.61%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-071",
+   "desc": "numeric token present: 23.21 percentage points",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-072",
+   "desc": "numeric token present: [-4.44%, -1.50%]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-073",
+   "desc": "numeric token present: [-5.06%, 0.00%]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-074",
+   "desc": "numeric token present: 22,074,560",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-075",
+   "desc": "numeric token present: 151,661",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-076",
+   "desc": "numeric token present: 3.08%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-077",
+   "desc": "numeric token present: 0.65",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-078",
+   "desc": "numeric token present: [-1.83%, -0.59%]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-079",
+   "desc": "numeric token present: [-2.12, -0.30]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-080",
+   "desc": "numeric token present: [-2.62, -1.08]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-081",
+   "desc": "numeric token present: [-6.57, -5.18]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-082",
+   "desc": "numeric token present: [-1.50, -0.10]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-083",
+   "desc": "numeric token present: [4.50, 9.54]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-084",
+   "desc": "numeric token present: [-6.57%, -5.18%]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-085",
+   "desc": "numeric token present: 1.39 to 1.60",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-086",
+   "desc": "numeric token present: -1.35% to -1.11%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-087",
+   "desc": "numeric token present: -27.78%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-088",
+   "desc": "numeric token present: +35.42%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-089",
+   "desc": "numeric token present: 15 windows were negative",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-090",
+   "desc": "numeric token present: two zero",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-091",
+   "desc": "numeric token present: 10 positive",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-092",
+   "desc": "numeric token present: -1.41%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-093",
+   "desc": "numeric token present: -4.33%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-094",
+   "desc": "numeric token present: +1.19%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-095",
+   "desc": "numeric token present: +3.17%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-096",
+   "desc": "numeric token present: +3.82%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-097",
+   "desc": "numeric token present: -6.75%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-098",
+   "desc": "numeric token present: -3.51%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-099",
+   "desc": "numeric token present: 0.993115",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-100",
+   "desc": "numeric token present: 1.16%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-101",
+   "desc": "numeric token present: 3.66%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-102",
+   "desc": "numeric token present: 6.26%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-103",
+   "desc": "numeric token present: -12.02%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-104",
+   "desc": "numeric token present: -0.30%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-105",
+   "desc": "numeric token present: -15.11%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-106",
+   "desc": "numeric token present: -1.14%",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-107",
+   "desc": "numeric token present: [-11.76%, -8.55%]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-108",
+   "desc": "numeric token present: [-7.48%, -3.81%]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-109",
+   "desc": "numeric token present: [10.31%, 14.74%]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-110",
+   "desc": "numeric token present: 5.38 percentage points",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-111",
+   "desc": "numeric token present: 5.54",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-112",
+   "desc": "numeric token present: 63.20 percentage points",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-113",
+   "desc": "numeric token present: 75.9 times",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-X01",
+   "desc": "U1 R: 133/132/7.1257/0.0939",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-X02",
+   "desc": "U1 D: +3.0531/-5.8620/-2.9879",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-X03",
+   "desc": "U1 C: gap 156660 and g 0.6885",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-X04",
+   "desc": "U1 M: exact ratio 2.577982 and interval [2.5584, 2.6533]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-X05",
+   "desc": "U2 ILOSTAT 27/19/8 and max 2.43",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-X06",
+   "desc": "U2 LFS coverage 36.67 and 78.79 and rise 42.11",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-X07",
+   "desc": "U3 rounding intervals and break-even",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-X08",
+   "desc": "U3 R6 windows 15/2/10, range -27.78 to +35.42",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-X09",
+   "desc": "U3 trend values match Table 4",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-X10",
+   "desc": "U4 reader implications spreads 5.38/5.54/63.20 and ratio 75.9",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "G-01",
+   "desc": "no 'Key messages' / OEM sections",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "G-02",
+   "desc": "manuscript does not cite itself or mention gate/review workflow residue",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "G-03",
+   "desc": "no personal/institutional affiliation in anonymous main text",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "G-04",
+   "desc": "author-year style only (no numbered bracket citations)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "G-05",
+   "desc": "4 tables and 3 figures all referenced in body",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "status": "PASS"
+}

@@ -1,0 +1,1323 @@
+{
+  "unit": "R-07 step 3 U4 claim-strength calibration and JAS reader implications",
+  "generated_at": "2026-12-31",
+  "status": "PASS",
+  "assertions": {
+    "total": 55,
+    "passed": 55,
+    "failed": 0,
+    "log": [
+      {
+        "id": "IN-01",
+        "desc": "v0.6 unchanged (97e8f5f1..., 36,528 bytes)",
+        "ok": true,
+        "detail": "(36528, '97e8f5f1187a')"
+      },
+      {
+        "id": "IN-02",
+        "desc": "stage2 results unchanged (1516cc86..., 14,426 bytes)",
+        "ok": true,
+        "detail": "(14426, '1516cc86d57a')"
+      },
+      {
+        "id": "IN-03",
+        "desc": "stage2 annual panel unchanged (5411b822...)",
+        "ok": true,
+        "detail": "5411b82266db"
+      },
+      {
+        "id": "IN-04",
+        "desc": "stage2 industry panel unchanged (d92781f5...)",
+        "ok": true,
+        "detail": "d92781f58624"
+      },
+      {
+        "id": "IN-05",
+        "desc": "stage2 size panel unchanged (ce25a235...)",
+        "ok": true,
+        "detail": "ce25a2354bf2"
+      },
+      {
+        "id": "IN-06",
+        "desc": "U1 json unchanged (c472845a..., 10,811 bytes)",
+        "ok": true,
+        "detail": "(10811, 'c472845a4ea9')"
+      },
+      {
+        "id": "IN-07",
+        "desc": "U2 json unchanged (aad029d8..., 27,000 bytes)",
+        "ok": true,
+        "detail": "(27000, 'aad029d89673')"
+      },
+      {
+        "id": "IN-08",
+        "desc": "U3 json unchanged after U10 fix (c4f3ea43..., 24,438 bytes)",
+        "ok": true,
+        "detail": "(24438, 'c4f3ea4309c9')"
+      },
+      {
+        "id": "IN-09",
+        "desc": "U1/U2/U3 status PASS and assertion totals 76/66/61",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "id": "A-01",
+        "desc": "v0.6 has 249 lines and References starts at line 176",
+        "ok": true,
+        "detail": "(249, '## References')"
+      },
+      {
+        "id": "A-02",
+        "desc": "body has 175 lines before References",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "id": "A-03",
+        "desc": "cause family 7 hits: 5 all-cause official term, 2 causal negated",
+        "ok": true,
+        "detail": "{'official_or_technical_term': 5, 'negated_or_boundary': 2}"
+      },
+      {
+        "id": "A-04",
+        "desc": "effect family 10 hits: 7 accounting terms, 3 negated or caveated",
+        "ok": true,
+        "detail": "{'accounting_term': 7, 'negated_or_caveated': 3}"
+      },
+      {
+        "id": "A-05",
+        "desc": "driven by 3 hits at L21, L126, L154 (calibration points)",
+        "ok": true,
+        "detail": "[{'line': 21, 'match': 'driven by', 'category': 'oem_key_messages'}, {'line': 126, 'match': 'driven by', 'category': 'principal_findings'}, {'line': 154, 'match': 'driven by', 'category': 'conclusions'}]"
+      },
+      {
+        "id": "A-06",
+        "desc": "reflect 2 hits: L11 accounting reading, L106 composition description",
+        "ok": true,
+        "detail": "{'accounting_reading': 1, 'composition_description': 1}"
+      },
+      {
+        "id": "A-07",
+        "desc": "because 7 hits, all definitional or data explanation",
+        "ok": true,
+        "detail": "{'definitional_or_data_explanation': 7}"
+      },
+      {
+        "id": "A-08",
+        "desc": "explain 2 hits: 1 candidate explanation, 1 negated",
+        "ok": true,
+        "detail": "{'candidate_explanation': 1, 'negated': 1}"
+      },
+      {
+        "id": "A-09",
+        "desc": "risk 1 hit is negated; prevent 2 hits background or caution; affect 1 hit in OEM heading",
+        "ok": true,
+        "detail": "({'negated_or_boundary': 1}, {'caution': 1, 'background': 1}, {'oem_heading': 1})"
+      },
+      {
+        "id": "A-10",
+        "desc": "11 overclaim families have 0 hits (impact, due to, led to, determinant, prove, confirm, demonstrate, significant, attributable, driver, result in/responsible)",
+        "ok": true,
+        "detail": "{'impact 族': 0, 'due to': 0, 'led/leads/leading to': 0, 'determinant 族': 0, 'prove 族': 0, 'confirm 族': 0, 'demonstrate 族': 0, 'significant 族': 0, 'attributable/attribution/attribute': 0, 'driver 族': 0, 'result in / responsible for': 0}"
+      },
+      {
+        "id": "A-11",
+        "desc": "no unclassified hits in any family",
+        "ok": true,
+        "detail": "[]"
+      },
+      {
+        "id": "A-12",
+        "desc": "15 boundary/non-detection phrases present with expected counts (cannot be reproduced = 2, others = 1)",
+        "ok": true,
+        "detail": "[]"
+      },
+      {
+        "id": "A-13",
+        "desc": "five calibration points recorded, driven by and reflects included",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "id": "B-01",
+        "desc": "eight claims each carry evidence, key statistics, allowed and forbidden wording",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "id": "B-02",
+        "desc": "CLAIM-1 key stats match U1/U3: 133, 132, 7.126, 0.094",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "id": "B-03",
+        "desc": "CLAIM-2 key stats match U1/U3: -2.99, +3.05, -5.86, 0.6869, 22,074,560, -2.32",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "id": "B-04",
+        "desc": "CLAIM-3 key stats match U1: 156,660, 0.6885, 1.0069325, 0.6511, -2.32",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "id": "B-05",
+        "desc": "CLAIM-4 key stats match U1: 2014 kappa -1, 2015 +1, 2018 +12.50/+10.80/+13.86/-2.69",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "id": "B-06",
+        "desc": "CLAIM-5 key stats match U1: 0.9879, 0.3832, 2.577982, 2.605, [2.5584, 2.6533]",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "id": "B-07",
+        "desc": "CLAIM-6 key stats match U1: page 2026-12-08, Q3 2026-12-09, lag 1, Q3 118,028 / 1,564 / 31,496",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "id": "B-08",
+        "desc": "CLAIM-7 key stats match U3/U2: 15/2/10, 27.78/35.42, HAC 5/5, LFS +2.39/+4.76",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "id": "B-09",
+        "desc": "CLAIM-8 key stats match U2: 19/27, 2.43, 827/872, coverage 36.67->78.79, +42.11 pp",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "id": "C-01",
+        "desc": "I1 overall rate change: total -2.99, component -2.32, LFS +2.39, spread 5.38 pp, 1 positive of 3",
+        "ok": true,
+        "detail": "({'total': -2.9878837285825743, 'component_sum': -2.315343292077665, 'lfs_employment': 2.3902480784311564}, 5.3781)"
+      },
+      {
+        "id": "C-02",
+        "desc": "I1 fatal rate change: official -0.74, ILOSTAT printed -0.78, LFS +4.76, spread 5.54 pp, 1 positive of 3",
+        "ok": true,
+        "detail": "({'official_count_total': -0.7396686911330663, 'ilostat_printed': -0.7772020725388518, 'lfs_employment': 4.763099061024723}, 5.5403)"
+      },
+      {
+        "id": "C-03",
+        "desc": "I1 long-run fatal decline both negative with gap 23.21 pp",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "id": "C-04",
+        "desc": "I2 27 windows: 15/2/10, shares 55.56/7.41/37.04, range 63.20 pp",
+        "ok": true,
+        "detail": "{'n_windows': 27, 'negative': 15, 'zero': 2, 'positive': 10, 'neg_share_pct': 55.55555555555556, 'zero_share_pct': 7.4074074074074066, 'pos_share_pct': 37.03703703703704, 'min': {'start': 2003, 'pct': -27.78}, 'median_pct': -2.99, 'max': {'start': 2017, 'pct': 35.42}, 'range_pp': 63.2, 'post2018_n': 7, 'post2018_negative': 2, 'post2018_zero': 1, 'post2018_positive': 4}"
+      },
+      {
+        "id": "C-05",
+        "desc": "I2 post-2018 7 windows: 4 positive, 1 zero, 2 negative",
+        "ok": true,
+        "detail": "{'n_windows': 27, 'negative': 15, 'zero': 2, 'positive': 10, 'neg_share_pct': 55.55555555555556, 'zero_share_pct': 7.4074074074074066, 'pos_share_pct': 37.03703703703704, 'min': {'start': 2003, 'pct': -27.78}, 'median_pct': -2.99, 'max': {'start': 2017, 'pct': 35.42}, 'range_pp': 63.2, 'post2018_n': 7, 'post2018_negative': 2, 'post2018_zero': 1, 'post2018_positive': 4}"
+      },
+      {
+        "id": "C-06",
+        "desc": "I3 OLS 5/5 and bootstrap 5/5 exclude zero, HAC lag3 5/5 exclude zero",
+        "ok": true,
+        "detail": "(5, 5, 5)"
+      },
+      {
+        "id": "C-07",
+        "desc": "I3 HAC widths 1.39 to 1.60 times OLS widths; RATE 1.47",
+        "ok": true,
+        "detail": "(1.393797604330396, 1.6015408360381655)"
+      },
+      {
+        "id": "C-08",
+        "desc": "I3 jackknife max deviation from full-period trend 0.65 pp",
+        "ok": true,
+        "detail": "0.6519620358401701"
+      },
+      {
+        "id": "C-09",
+        "desc": "I4 shared: 132/133 = 99.25%, flagged 0.75%, separation/bound 75.9",
+        "ok": true,
+        "detail": "{'recomputable': 133, 'consistent': 132, 'consistent_share_pct': 99.24812030075188, 'flagged_share_pct': 0.7518796992481203, 'separation_pp': 7.125676713380686, 'admissible_bound_pp': 0.09386682018807209, 'separation_over_bound': 75.91262492011171, 'rate_interval_width_pp': 2.9406850459482103, 'rate_exact_change_pct': -2.9878837285825743, 'rate_interval_to_point_ratio_pct': 98.42033067810324, 'rate_interval_upper_pct': -1.5037593984962405, 'fatal_printed_interval': [-5.0633, 0.0], 'fatal_count_change_pct': -0.7396686911330663, 'ratio_interval': [2.5584, 2.6533], 'ratio_exact': 2.5779816513761467, 'ratio_printed': 2.6052631578947367, 'ratio_width': 0.09490000000000043}"
+      },
+      {
+        "id": "C-10",
+        "desc": "I4 rate interval width 2.9407 pp (98.42% of |point|), upper margin 1.5038 pp; fatal printed interval includes 0 while count-based -0.74%",
+        "ok": true,
+        "detail": "{'recomputable': 133, 'consistent': 132, 'consistent_share_pct': 99.24812030075188, 'flagged_share_pct': 0.7518796992481203, 'separation_pp': 7.125676713380686, 'admissible_bound_pp': 0.09386682018807209, 'separation_over_bound': 75.91262492011171, 'rate_interval_width_pp': 2.9406850459482103, 'rate_exact_change_pct': -2.9878837285825743, 'rate_interval_to_point_ratio_pct': 98.42033067810324, 'rate_interval_upper_pct': -1.5037593984962405, 'fatal_printed_interval': [-5.0633, 0.0], 'fatal_count_change_pct': -0.7396686911330663, 'ratio_interval': [2.5584, 2.6533], 'ratio_exact': 2.5779816513761467, 'ratio_printed': 2.6052631578947367, 'ratio_width': 0.09490000000000043}"
+      },
+      {
+        "id": "C-11",
+        "desc": "I4 ratio interval [2.5584, 2.6533] contains exact 2.577982 and printed 2.605; width 0.0949",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "id": "C-12",
+        "desc": "I5 ILOSTAT 19/27 = 70.37% consistent, 8 = 29.63% mismatch, max 2.43 at 2001",
+        "ok": true,
+        "detail": "{'ilostat_years': 27, 'ilostat_consistent': 19, 'ilostat_mismatch': 8, 'ilostat_consistent_share_pct': 70.37037037037037, 'ilostat_mismatch_share_pct': 29.629629629629626, 'ilostat_max_abs_mismatch': 2.43, 'ilostat_max_year': 2001, 'ilostat_anchors': [827.0, 872.0], 'ilostat_workers_thousands': [21420.56, 22754.436], 'nonfatal_korea_years_count': 17, 'lfs_coverage_1999_pct': 36.6722, 'lfs_coverage_2025_pct': 78.7869, 'lfs_coverage_rise_pp': 42.114700000000006, 'insured_growth_pct': 6.227082765343206, 'employment_growth_pct': 0.6474180676958818, 'growth_gap_pp': 5.579664697647324, 'coverage_ratio_growth_pct': 5.54377330762168, 'excess_insured_thousands': 1195.195424358364, 'excess_pct': 5.54377330762168, 'identity_max_resid': 4.440892098500626e-16}"
+      },
+      {
+        "id": "C-13",
+        "desc": "I5 LFS coverage 36.67->78.79 (rise 42.11 pp), insured +6.23 vs employment +0.65, excess 1,195.2k (5.54%), identity 4.44e-16",
+        "ok": true,
+        "detail": "{'ilostat_years': 27, 'ilostat_consistent': 19, 'ilostat_mismatch': 8, 'ilostat_consistent_share_pct': 70.37037037037037, 'ilostat_mismatch_share_pct': 29.629629629629626, 'ilostat_max_abs_mismatch': 2.43, 'ilostat_max_year': 2001, 'ilostat_anchors': [827.0, 872.0], 'ilostat_workers_thousands': [21420.56, 22754.436], 'nonfatal_korea_years_count': 17, 'lfs_coverage_1999_pct': 36.6722, 'lfs_coverage_2025_pct': 78.7869, 'lfs_coverage_rise_pp': 42.114700000000006, 'insured_growth_pct': 6.227082765343206, 'employment_growth_pct': 0.6474180676958818, 'growth_gap_pp': 5.579664697647324, 'coverage_ratio_growth_pct': 5.54377330762168, 'excess_insured_thousands': 1195.195424358364, 'excess_pct': 5.54377330762168, 'identity_max_resid': 4.440892098500626e-16}"
+      },
+      {
+        "id": "C-14",
+        "desc": "five implication rules I1 to I5 recorded with quantified evidence",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "id": "D-01",
+        "desc": "seven wording rules C1 to C7 recorded",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "id": "D-02",
+        "desc": "C1 bans driven by and caused by; C7 bans bare significant",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "id": "E-01",
+        "desc": "Conclusions clean: numbers on whitelist, no forbidden wording, required phrases present",
+        "ok": true,
+        "detail": "{'outside': [], 'forbidden': [], 'missing': []}"
+      },
+      {
+        "id": "E-02",
+        "desc": "Implications for statistical practice and official statistics clean: numbers on whitelist, no forbidden wording, required phrases present",
+        "ok": true,
+        "detail": "{'outside': [], 'forbidden': [], 'missing': []}"
+      },
+      {
+        "id": "E-03",
+        "desc": "Abstract concluding sentences clean: numbers on whitelist, no forbidden wording, required phrases present",
+        "ok": true,
+        "detail": "{'outside': [], 'forbidden': [], 'missing': []}"
+      },
+      {
+        "id": "E-04",
+        "desc": "paragraph word counts: Conclusions 150-230, Implications 120-200, abstract sentences 30-60",
+        "ok": true,
+        "detail": "(176, 146, 45)"
+      },
+      {
+        "id": "E-05",
+        "desc": "Conclusions numbers include 132, 133, 10.9, -5.86, -2.99, [-4.44%, -1.50%], 156,660, -2.32, +2.39, -27.78, +35.42",
+        "ok": true,
+        "detail": ""
+      },
+      {
+        "id": "E-06",
+        "desc": "Implications contains only 156,660 as numeric token and no approved-cause or prevention claim",
+        "ok": true,
+        "detail": "{'156,660'}"
+      },
+      {
+        "id": "E-07",
+        "desc": "abstract conclusion sentence has 2 numeric tokens (2025, 156,660)",
+        "ok": true,
+        "detail": "['156,660', '2025']"
+      },
+      {
+        "id": "F-01",
+        "desc": "three OEM editor statements mapped to U1 to U4 increments",
+        "ok": true,
+        "detail": ""
+      }
+    ]
+  },
+  "inputs": {
+    "manuscript_v0.6": {
+      "file": "Manuscript_draft_v0.6.md",
+      "bytes": 36528,
+      "sha256": "97e8f5f1187ae7c56d97ad527cd2eebabd1c7402fc6d32edc08e14a658ed4696"
+    },
+    "stage2_results": {
+      "file": "stage2_kr_results.json",
+      "bytes": 14426,
+      "sha256": "1516cc86d57a6868d9c28d80311830867d6ec78d8d6cba27d431ceff14d998b2"
+    },
+    "annual_panel": {
+      "file": "kr_annual_1998_2025_panel.csv",
+      "bytes": 27305,
+      "sha256": "5411b82266dba353d7f594bfa0fd22e5788955230930ca4b5d6402255e640aea"
+    },
+    "industry_panel": {
+      "file": "kr_industry_2025_2024_panel.csv",
+      "bytes": 1505,
+      "sha256": "d92781f5862475e1ecdb5280f59cd0fcb4c6ea0561187a438cde9e070b12930f"
+    },
+    "size_panel": {
+      "file": "kr_size_2025_2024_panel.csv",
+      "bytes": 1016,
+      "sha256": "ce25a2354bf2a8fd7da3fcc6ee8c5540613a85abaf9f57263541cf41df4557bb"
+    },
+    "u1_json": {
+      "file": "upgrade_U1_framework_JAS.json",
+      "bytes": 10811,
+      "sha256": "c472845a4ea954ac6f199da15a1a1a8720c9481aa6086b915e0fe023f12e091d"
+    },
+    "u2_json": {
+      "file": "upgrade_U2_external_benchmark_JAS.json",
+      "bytes": 27000,
+      "sha256": "aad029d8967320bd76832c3d786519ce1eacc7aeeb426fe19414ba2ba6efc850"
+    },
+    "u3_json": {
+      "file": "upgrade_U3_uncertainty_robustness_JAS.json",
+      "bytes": 24438,
+      "sha256": "c4f3ea4309c940cb9a1481c9f877098c80cd425726465af167a6405e26093dc5"
+    }
+  },
+  "claim_audit": {
+    "body_lines": 175,
+    "references_start_line": 176,
+    "families": [
+      {
+        "family": "cause 族（all-cause 与 causal）",
+        "pattern": "\\bcaus(e|es|ed|ing|al|ation)\\b",
+        "hits": 7,
+        "by_category": {
+          "official_or_technical_term": 5,
+          "negated_or_boundary": 2
+        },
+        "items": [
+          {
+            "line": 9,
+            "match": "cause",
+            "category": "official_or_technical_term"
+          },
+          {
+            "line": 11,
+            "match": "cause",
+            "category": "official_or_technical_term"
+          },
+          {
+            "line": 24,
+            "match": "cause",
+            "category": "official_or_technical_term"
+          },
+          {
+            "line": 34,
+            "match": "causal",
+            "category": "negated_or_boundary"
+          },
+          {
+            "line": 64,
+            "match": "cause",
+            "category": "official_or_technical_term"
+          },
+          {
+            "line": 144,
+            "match": "cause",
+            "category": "official_or_technical_term"
+          },
+          {
+            "line": 150,
+            "match": "causal",
+            "category": "negated_or_boundary"
+          }
+        ]
+      },
+      {
+        "family": "effect 族",
+        "pattern": "\\beffect(s|ive)?\\b",
+        "hits": 10,
+        "by_category": {
+          "accounting_term": 7,
+          "negated_or_caveated": 3
+        },
+        "items": [
+          {
+            "line": 9,
+            "match": "effect",
+            "category": "accounting_term"
+          },
+          {
+            "line": 24,
+            "match": "effects",
+            "category": "negated_or_caveated"
+          },
+          {
+            "line": 34,
+            "match": "effects",
+            "category": "negated_or_caveated"
+          },
+          {
+            "line": 58,
+            "match": "effect",
+            "category": "accounting_term"
+          },
+          {
+            "line": 58,
+            "match": "effect",
+            "category": "accounting_term"
+          },
+          {
+            "line": 94,
+            "match": "effect",
+            "category": "accounting_term"
+          },
+          {
+            "line": 94,
+            "match": "effect",
+            "category": "accounting_term"
+          },
+          {
+            "line": 114,
+            "match": "effect",
+            "category": "accounting_term"
+          },
+          {
+            "line": 114,
+            "match": "effect",
+            "category": "accounting_term"
+          },
+          {
+            "line": 150,
+            "match": "effects",
+            "category": "negated_or_caveated"
+          }
+        ]
+      },
+      {
+        "family": "driven by",
+        "pattern": "\\bdriven by\\b",
+        "hits": 3,
+        "by_category": {
+          "oem_key_messages": 1,
+          "principal_findings": 1,
+          "conclusions": 1
+        },
+        "items": [
+          {
+            "line": 21,
+            "match": "driven by",
+            "category": "oem_key_messages"
+          },
+          {
+            "line": 126,
+            "match": "driven by",
+            "category": "principal_findings"
+          },
+          {
+            "line": 154,
+            "match": "driven by",
+            "category": "conclusions"
+          }
+        ]
+      },
+      {
+        "family": "reflect 族",
+        "pattern": "\\breflect(s|ed|ing)?\\b",
+        "hits": 2,
+        "by_category": {
+          "accounting_reading": 1,
+          "composition_description": 1
+        },
+        "items": [
+          {
+            "line": 11,
+            "match": "reflects",
+            "category": "accounting_reading"
+          },
+          {
+            "line": 106,
+            "match": "reflecting",
+            "category": "composition_description"
+          }
+        ]
+      },
+      {
+        "family": "because",
+        "pattern": "\\bbecause\\b",
+        "hits": 7,
+        "by_category": {
+          "definitional_or_data_explanation": 7
+        },
+        "items": [
+          {
+            "line": 104,
+            "match": "Because",
+            "category": "definitional_or_data_explanation"
+          },
+          {
+            "line": 136,
+            "match": "because",
+            "category": "definitional_or_data_explanation"
+          },
+          {
+            "line": 138,
+            "match": "because",
+            "category": "definitional_or_data_explanation"
+          },
+          {
+            "line": 138,
+            "match": "because",
+            "category": "definitional_or_data_explanation"
+          },
+          {
+            "line": 140,
+            "match": "because",
+            "category": "definitional_or_data_explanation"
+          },
+          {
+            "line": 144,
+            "match": "because",
+            "category": "definitional_or_data_explanation"
+          },
+          {
+            "line": 144,
+            "match": "because",
+            "category": "definitional_or_data_explanation"
+          }
+        ]
+      },
+      {
+        "family": "explain 族",
+        "pattern": "\\bexplain(s|ed|ing|ation|ations)?\\b",
+        "hits": 2,
+        "by_category": {
+          "candidate_explanation": 1,
+          "negated": 1
+        },
+        "items": [
+          {
+            "line": 138,
+            "match": "explain",
+            "category": "candidate_explanation"
+          },
+          {
+            "line": 154,
+            "match": "explained",
+            "category": "negated"
+          }
+        ]
+      },
+      {
+        "family": "risk",
+        "pattern": "\\brisk(s)?\\b",
+        "hits": 1,
+        "by_category": {
+          "negated_or_boundary": 1
+        },
+        "items": [
+          {
+            "line": 150,
+            "match": "risk",
+            "category": "negated_or_boundary"
+          }
+        ]
+      },
+      {
+        "family": "prevent 族",
+        "pattern": "\\bprevent(s|ed|ion|ive|ing)?\\b",
+        "hits": 2,
+        "by_category": {
+          "caution": 1,
+          "background": 1
+        },
+        "items": [
+          {
+            "line": 24,
+            "match": "prevention",
+            "category": "caution"
+          },
+          {
+            "line": 28,
+            "match": "prevention",
+            "category": "background"
+          }
+        ]
+      },
+      {
+        "family": "affect 族",
+        "pattern": "\\baffect(s|ed|ing)?\\b",
+        "hits": 1,
+        "by_category": {
+          "oem_heading": 1
+        },
+        "items": [
+          {
+            "line": 23,
+            "match": "affect",
+            "category": "oem_heading"
+          }
+        ]
+      },
+      {
+        "family": "impact 族",
+        "pattern": "\\bimpact(s|ed|ing)?\\b",
+        "hits": 0,
+        "by_category": {},
+        "items": []
+      },
+      {
+        "family": "due to",
+        "pattern": "\\bdue to\\b",
+        "hits": 0,
+        "by_category": {},
+        "items": []
+      },
+      {
+        "family": "led/leads/leading to",
+        "pattern": "\\b(led|leads?|leading) to\\b",
+        "hits": 0,
+        "by_category": {},
+        "items": []
+      },
+      {
+        "family": "determinant 族",
+        "pattern": "\\bdeterminants?\\b",
+        "hits": 0,
+        "by_category": {},
+        "items": []
+      },
+      {
+        "family": "prove 族",
+        "pattern": "\\bprov(e|es|ed|en|ing)\\b",
+        "hits": 0,
+        "by_category": {},
+        "items": []
+      },
+      {
+        "family": "confirm 族",
+        "pattern": "\\bconfirm(s|ed|ing)?\\b",
+        "hits": 0,
+        "by_category": {},
+        "items": []
+      },
+      {
+        "family": "demonstrate 族",
+        "pattern": "\\bdemonstrat(e|es|ed|ing)\\b",
+        "hits": 0,
+        "by_category": {},
+        "items": []
+      },
+      {
+        "family": "significant 族",
+        "pattern": "\\bsignificant(ly)?\\b",
+        "hits": 0,
+        "by_category": {},
+        "items": []
+      },
+      {
+        "family": "attributable/attribution/attribute",
+        "pattern": "\\b(attributable|attribution|attribut(e|es|ed|ing))\\b",
+        "hits": 0,
+        "by_category": {},
+        "items": []
+      },
+      {
+        "family": "driver 族",
+        "pattern": "\\bdrivers?\\b",
+        "hits": 0,
+        "by_category": {},
+        "items": []
+      },
+      {
+        "family": "result in / responsible for",
+        "pattern": "\\b(result(ed|s)? in|responsible for)\\b",
+        "hits": 0,
+        "by_category": {},
+        "items": []
+      }
+    ],
+    "hedges": [
+      {
+        "phrase": "cannot estimate true incidence, individual risk or under-reporting",
+        "count": 1,
+        "expected": 1
+      },
+      {
+        "phrase": "We do not estimate incidence, test causal effects or generalise beyond the audited products",
+        "count": 1,
+        "expected": 1
+      },
+      {
+        "phrase": "does not infer motives or causal effects",
+        "count": 1,
+        "expected": 1
+      },
+      {
+        "phrase": "cannot be used as a proxy",
+        "count": 1,
+        "expected": 1
+      },
+      {
+        "phrase": "cannot be equated with the number of platform workers",
+        "count": 1,
+        "expected": 1
+      },
+      {
+        "phrase": "cannot distinguish among reporting, recognition and true incidence",
+        "count": 1,
+        "expected": 1
+      },
+      {
+        "phrase": "is not a formal test",
+        "count": 1,
+        "expected": 1
+      },
+      {
+        "phrase": "do not use it for short-term changes, use published levels across the splice and do not interpolate",
+        "count": 1,
+        "expected": 1
+      },
+      {
+        "phrase": "cannot be reproduced",
+        "count": 2,
+        "expected": 2
+      },
+      {
+        "phrase": "is not comparable with capture-recapture estimates",
+        "count": 1,
+        "expected": 1
+      },
+      {
+        "phrase": "cannot explain a rise",
+        "count": 1,
+        "expected": 1
+      },
+      {
+        "phrase": "does not state another coverage change",
+        "count": 1,
+        "expected": 1
+      },
+      {
+        "phrase": "cannot be adjusted for",
+        "count": 1,
+        "expected": 1
+      },
+      {
+        "phrase": "a measurement finding, not a claim about platform employment",
+        "count": 1,
+        "expected": 1
+      },
+      {
+        "phrase": "the 2018 jump is not explained by the commuting-accident exclusion",
+        "count": 1,
+        "expected": 1
+      }
+    ],
+    "calibration_points": [
+      "CP-1 driven by 3 处（L21、L126、L154）在 JAS v1 统一改为 is accounted for by 或 the accounting decomposition assigns，避免把会计分解写成因果机制。L21 所在 OEM Key messages 框整框删除。",
+      "CP-2 L11 reflects denominator expansion rather than fewer victims 在 JAS v1 统一为 is accounted for by denominator expansion while victims increased，与 L154 表述一致。",
+      "CP-3 L23 标题 affect 与 L24 prevention effects 属 OEM Key messages 或提醒语境，JAS v1 删除 Key messages 框。若 Discussion 保留预防表述，用 confound coverage changes with prevention effects 的统计口径写法。",
+      "CP-4 全文无裸用 significant（0 命中），无 causal 肯定句，无 impact、due to、led to、demonstrate、confirm、prove、attributable、driver 等词（各 0 命中）。132/133 一致性的措辞限定为 consistent with rounding，不写 proves accuracy。",
+      "CP-5 all-cause 5 处保留为指标 8102 的官方口径名称，causal effects 2 处保留在否定句内（do not estimate、does not infer）。"
+    ],
+    "verdict": {
+      "overall": "原稿结论强度总体合规，无因果化或预防效果声称，无裸用 significant 与过度声称动词",
+      "v1_focus": "3 处 driven by 与 1 处 reflects 统一为会计表述，删除 OEM Key messages 框，保留否定句中的 causal 与官方术语 all-cause"
+    }
+  },
+  "claim_ladder": [
+    {
+      "id": "CLAIM-1",
+      "claim": "133 个可复算前年比单元中 132 个与舍入相容，唯一异常为 2003 年死亡前年比印刷 10.9%",
+      "evidence": "v0.6 L78-L82 与 Table 1 表注 L211，stage2_kr_results.json annual_table_structure，upgrade_U1_framework_JAS.json operator_R，upgrade_U3_uncertainty_robustness_JAS.json R5",
+      "key_stats": "133 可复算，132 一致（最大差 0.05 个百分点，阈值 0.2），1 标记（2003 DEATHS 印刷 10.9% 对水平复算 3.69%，差 7.21 个百分点）。区间 [3.646%, 3.724%] 对 [10.85%, 10.95%]，分离 7.126 个百分点，允许舍入界 0.094 个百分点。计数 52/53 一致，率 80/80 区间相交。阈值 0.04 至 0.50 网格失配 11→1，区间相交同为该单元",
+      "allowed": "consistent with rounding，the lone discordant cell，cannot be reproduced from the published levels",
+      "forbidden": "fabricated，agency error，deliberate，proves accuracy"
+    },
+    {
+      "id": "CLAIM-2",
+      "claim": "2024 至 2025 年整体率由分母扩张驱动，受害者增加而率下降",
+      "evidence": "v0.6 L94-L96 与 Table 2 L213-L235，Figure 2 L243，upgrade_U1_framework_JAS.json operator_D.y2024_2025，upgrade_U3_uncertainty_robustness_JAS.json uncertainty，upgrade_U2_external_benchmark_JAS.json alternative_rates",
+      "key_stats": "受害者 142,771→147,130（+4,359，+3.05%），参保 21,420,560→22,754,436（+1,333,876，+6.23%），率 0.6665%→0.6466%（印刷 0.67→0.65）。分子效应 +3.05%，分母效应 -5.86%，净变化 -2.99%，乘性恒等残差 0。反事实率 0.6869%，印刷率舍入区间 [-4.44%, -1.50%]，盈亏平衡分母 22,074,560 对实际 22,754,436（边际 3.17 个百分点），剔除缺口后 -2.32%。LFS 分母下 +2.39%",
+      "allowed": "is accounted for by，the accounting decomposition assigns，while victims increased，rounding interval",
+      "forbidden": "caused by，due to，safety improved，prevented injuries，driven by"
+    },
+    {
+      "id": "CLAIM-3",
+      "claim": "2025 年行业与规模分项参保合计均比总括少 156,660（0.6885%），2024 年闭合为 0",
+      "evidence": "v0.6 L102-L104 与 Table 2 L226-L227，upgrade_U1_framework_JAS.json operator_C，upgrade_U3_uncertainty_robustness_JAS.json R8",
+      "key_stats": "分项合计 22,597,776 对总括 22,754,436，缺口 156,660（0.6885%），2024 年缺口 0，受害者与死亡两年精确闭合。偏差因子 1/(1-g)=1.0069325，分项率 0.6511%，变化 -2.32%，绝对位移 +0.6725 个百分点。按比例分摊全部率同乘 0.993115 排序不变，极端归单类时其他服务业 -1.16%、制造业 -3.66%、建筑业 -6.26%",
+      "allowed": "closure residual，unallocated in the published breakdown，cannot be equated with platform workers",
+      "forbidden": "platform worker count，missing injuries，under-reporting"
+    },
+    {
+      "id": "CLAIM-4",
+      "claim": "2014 与 2018 年规则断点的方向与官方机制相反，2015 年方向一致但不能与其他同期变化分离",
+      "evidence": "v0.6 L110-L114 与 Supplementary Table S3，Figure 3C L247，upgrade_U1_framework_JAS.json operator_B，upgrade_U3_uncertainty_robustness_JAS.json R9",
+      "key_stats": "2014 率 0.59→0.53（-10.17%），受害者 -1.00%，死亡 -4.10%，方向一致性 -1。2015 率 0.53→0.50（-5.66%），受害者 -0.86%，死亡 -2.16%，一致性 +1。2018 印刷率 +12.50%，计数复算 +10.80%，受害者 +13.86%，死亡 +9.45%，参保 +2.77%，分解为分子 +13.86% 与分母 -2.69%。三年率变化舍入区间 [-11.76, -8.55]、[-7.48, -3.81]、[10.31, 14.74] 均不含零",
+      "allowed": "opposite direction to the rule as stated，direction-concordance check，unexplained discontinuity",
+      "forbidden": "the reform increased injuries，policy caused，the exclusion was ignored，under-reporting rose"
+    },
+    {
+      "id": "CLAIM-5",
+      "claim": "指标 8102 全口径死亡率 0.9879 对 1514 事故死亡率 0.3832，精确比值 2.578 等于 1+1,376/872",
+      "evidence": "v0.6 L118 与 Figure 3A L247，upgrade_U1_framework_JAS.json operator_M，upgrade_U3_uncertainty_robustness_JAS.json rounding_intervals",
+      "key_stats": "同一分母 22,754,436，分子为全部职业死亡 2,248 与事故死亡 872，疾病死亡 1,376。差 0.6047 每万，精确比 2.577982，印刷比 2.605，舍入区间 [2.5584, 2.6533] 同时含精确比与印刷比",
+      "allowed": "different numerators over a common denominator，ratio，rounding interval",
+      "forbidden": "one indicator is wrong，inflated，understates true fatality，caused"
+    },
+    {
+      "id": "CLAIM-6",
+      "claim": "1514 指标页更新于 2026-12-08 仍报 Q2 累计值，Q3 累计附件 2026-12-09 发布，叙述落后一个季度",
+      "evidence": "v0.6 L120 与 Figure 3B L247，kr_quarterly_2026_panel.csv，upgrade_U1_framework_JAS.json operator_L",
+      "key_stats": "页面更新 2026-12-08，Q2 发布 2026-09-16，Q3 发布 2026-12-09，页面早于 Q3 发布 1 天。Q2 率 0.32%、死亡 1,049、疾病 20,419，Q3 率 0.50%、受害者 118,028、死亡 1,564、事故死亡 584、疾病 31,496，率差 +0.18 个百分点，受害者 +42,156，死亡 +515",
+      "allowed": "vintage mismatch，matched to the latest attachment，release sequence",
+      "forbidden": "error，manipulated，concealed，wrong"
+    },
+    {
+      "id": "CLAIM-7",
+      "claim": "长期率变化的幅度与方向依赖起点窗口、分母口径与序列相关假设",
+      "evidence": "v0.6 L86-L90 与 Supplementary Table S4，upgrade_U3_uncertainty_robustness_JAS.json uncertainty 与 R6 与 R7 与 jackknife，upgrade_U2_external_benchmark_JAS.json alternative_rates",
+      "key_stats": "全段 -4.41%，2002-2025 -15.58%，2011-2025 0.00%，2017-2025 +35.42%，2019-2022 +12.07%。27 个起点窗口 RATE 15 降 2 平 10 升（-27.78% 至 +35.42%），2018 后 7 起点 4 升 1 平 2 降。OLS 5/5 区间排除零，HAC 滞后 3 五序列均排除零（宽为 OLS 的 1.39 至 1.60 倍），bootstrap 5/5 排除零。留一年最大偏离 0.65 个百分点。LFS 分母下整体率 +2.39% 对官方 -2.99%，事故死亡率 +4.76% 对 -0.74%",
+      "allowed": "depends on the starting year，the direction reverses under，the interval is wider under HAC，the interval excludes zero under HAC",
+      "forbidden": "the series is unreliable，no real decline exists，the official trend is wrong，significant"
+    },
+    {
+      "id": "CLAIM-8",
+      "claim": "六算子 R/D/C/B/M/L 可迁移，ILOSTAT 与 LFS 外部基准给出跨源一致性与覆盖边界",
+      "evidence": "upgrade_U1_framework_JAS.md 第一至八节，upgrade_U2_external_benchmark_JAS.md，upgrade_U2_external_benchmark_JAS.json benchmark1_ilostat_vs_1514 与 benchmark2_lfs_denominator，upgrade_U3_uncertainty_robustness_JAS.md",
+      "key_stats": "恒等式残差小于 1e-12。ILOSTAT 致死率 27 个可比年中 19 年一致（2007-2025），8 年偏离（1999-2006）最大 2.43 每十万（2001 年）。2024 与 2025 年件数 827 与 872 及参保 21,420,560 与 22,754,436 与年报一致。LFS 覆盖由 1999 年 36.67% 升至 2025 年 78.79%（+42.11 个百分点），2024 至 2025 年参保 +6.23% 对就业 +0.65%。24 年率比恒等残差最大 4.44e-16",
+      "allowed": "consistent with the external series within the rounding tolerance，coverage benchmark，does not validate",
+      "forbidden": "validated，proves the method，the official data are wrong"
+    }
+  ],
+  "reader_implications": {
+    "I1_denominator_specifications": {
+      "overall": {
+        "total": -2.9878837285825743,
+        "component_sum": -2.315343292077665,
+        "lfs_employment": 2.3902480784311564
+      },
+      "overall_spread_pp": 5.37813180701373,
+      "overall_positive_count": 1,
+      "fatal": {
+        "official_count_total": -0.7396686911330663,
+        "ilostat_printed": -0.7772020725388518,
+        "lfs_employment": 4.763099061024723
+      },
+      "fatal_spread_pp": 5.540301133563574,
+      "fatal_positive_count": 1,
+      "long_run": {
+        "ilostat_1999_2025_pct": -79.82086406743942,
+        "lfs_1999_2025_pct": -56.61165019645429,
+        "gap_pp": 23.209213870985124,
+        "both_negative": true
+      }
+    },
+    "I2_start_year_windows": {
+      "n_windows": 27,
+      "negative": 15,
+      "zero": 2,
+      "positive": 10,
+      "neg_share_pct": 55.55555555555556,
+      "zero_share_pct": 7.4074074074074066,
+      "pos_share_pct": 37.03703703703704,
+      "min": {
+        "start": 2003,
+        "pct": -27.78
+      },
+      "median_pct": -2.99,
+      "max": {
+        "start": 2017,
+        "pct": 35.42
+      },
+      "range_pp": 63.2,
+      "post2018_n": 7,
+      "post2018_negative": 2,
+      "post2018_zero": 1,
+      "post2018_positive": 4
+    },
+    "I3_serial_dependence_intervals": {
+      "rows": [
+        {
+          "series": "RATE",
+          "annualized_pct": -1.2125320236224146,
+          "ols_ci": [
+            -1.8330293934045283,
+            -0.5881125914243279
+          ],
+          "ols_width": 1.2449168019802004,
+          "hac3_ci": [
+            -2.1202622474862265,
+            -0.2963835696096928
+          ],
+          "hac3_width": 1.8238786778765337,
+          "hac_over_ols": 1.4650606972091789,
+          "boot_ci": [
+            -2.1786250271733087,
+            -0.23673812917366366
+          ],
+          "boot_width": 1.941886897999645,
+          "ols_excludes_zero": true,
+          "hac3_excludes_zero": true,
+          "boot_excludes_zero": true
+        },
+        {
+          "series": "LT300_RATE",
+          "annualized_pct": -1.8506576651633022,
+          "ols_ci": [
+            -2.385174755687469,
+            -1.3132136778348125
+          ],
+          "ols_width": 1.0719610778526567,
+          "hac3_ci": [
+            -2.6183686779203685,
+            -1.07689437959968
+          ],
+          "hac3_width": 1.5414742983206886,
+          "hac_over_ols": 1.4379946531347545,
+          "boot_ci": [
+            -2.6750682198937947,
+            -1.0127143035175923
+          ],
+          "boot_width": 1.6623539163762024,
+          "ols_excludes_zero": true,
+          "hac3_excludes_zero": true,
+          "boot_excludes_zero": true
+        },
+        {
+          "series": "FATAL_RATE_10K",
+          "annualized_pct": -5.878123977110916,
+          "ols_ci": [
+            -6.310122237494542,
+            -5.444133799335238
+          ],
+          "ols_width": 0.8659884381593042,
+          "hac3_ci": [
+            -6.5690273545106255,
+            -5.182111507261588
+          ],
+          "hac3_width": 1.3869158472490373,
+          "hac_over_ols": 1.6015408360381655,
+          "boot_ci": [
+            -6.4731386945655505,
+            -5.2447287371377165
+          ],
+          "boot_width": 1.228409957427834,
+          "ols_excludes_zero": true,
+          "hac3_excludes_zero": true,
+          "boot_excludes_zero": true
+        },
+        {
+          "series": "DEATHS",
+          "annualized_pct": -0.8016912760838046,
+          "ols_ci": [
+            -1.3041919495135668,
+            -0.2966321664672811
+          ],
+          "ols_width": 1.0075597830462857,
+          "hac3_ci": [
+            -1.5013733962357612,
+            -0.09703898440619474
+          ],
+          "hac3_width": 1.4043344118295664,
+          "hac_over_ols": 1.393797604330396,
+          "boot_ci": [
+            -1.5629742903837784,
+            -0.03647028556917897
+          ],
+          "boot_width": 1.5265040048145995,
+          "ols_excludes_zero": true,
+          "hac3_excludes_zero": true,
+          "boot_excludes_zero": true
+        },
+        {
+          "series": "DISEASE",
+          "annualized_pct": 6.991023588442946,
+          "ols_ci": [
+            5.237104195674536,
+            8.774174432037007
+          ],
+          "ols_width": 3.5370702363624718,
+          "hac3_ci": [
+            4.503004613583195,
+            9.53827759144521
+          ],
+          "hac3_width": 5.035272977862015,
+          "hac_over_ols": 1.4235716684665831,
+          "boot_ci": [
+            4.461995040864619,
+            9.590127416313244
+          ],
+          "boot_width": 5.128132375448625,
+          "ols_excludes_zero": true,
+          "hac3_excludes_zero": true,
+          "boot_excludes_zero": true
+        }
+      ],
+      "ols_excludes_zero_count": 5,
+      "hac3_excludes_zero_count": 5,
+      "boot_excludes_zero_count": 5,
+      "ratio_min": 1.393797604330396,
+      "ratio_max": 1.6015408360381655,
+      "jack_max_deviation_pp": 0.6519620358401701
+    },
+    "I4_rounding_vs_exact_counts": {
+      "recomputable": 133,
+      "consistent": 132,
+      "consistent_share_pct": 99.24812030075188,
+      "flagged_share_pct": 0.7518796992481203,
+      "separation_pp": 7.125676713380686,
+      "admissible_bound_pp": 0.09386682018807209,
+      "separation_over_bound": 75.91262492011171,
+      "rate_interval_width_pp": 2.9406850459482103,
+      "rate_exact_change_pct": -2.9878837285825743,
+      "rate_interval_to_point_ratio_pct": 98.42033067810324,
+      "rate_interval_upper_pct": -1.5037593984962405,
+      "fatal_printed_interval": [
+        -5.0633,
+        0.0
+      ],
+      "fatal_count_change_pct": -0.7396686911330663,
+      "ratio_interval": [
+        2.5584,
+        2.6533
+      ],
+      "ratio_exact": 2.5779816513761467,
+      "ratio_printed": 2.6052631578947367,
+      "ratio_width": 0.09490000000000043
+    },
+    "I5_external_benchmarks": {
+      "ilostat_years": 27,
+      "ilostat_consistent": 19,
+      "ilostat_mismatch": 8,
+      "ilostat_consistent_share_pct": 70.37037037037037,
+      "ilostat_mismatch_share_pct": 29.629629629629626,
+      "ilostat_max_abs_mismatch": 2.43,
+      "ilostat_max_year": 2001,
+      "ilostat_anchors": [
+        827.0,
+        872.0
+      ],
+      "ilostat_workers_thousands": [
+        21420.56,
+        22754.436
+      ],
+      "nonfatal_korea_years_count": 17,
+      "lfs_coverage_1999_pct": 36.6722,
+      "lfs_coverage_2025_pct": 78.7869,
+      "lfs_coverage_rise_pp": 42.114700000000006,
+      "insured_growth_pct": 6.227082765343206,
+      "employment_growth_pct": 0.6474180676958818,
+      "growth_gap_pp": 5.579664697647324,
+      "coverage_ratio_growth_pct": 5.54377330762168,
+      "excess_insured_thousands": 1195.195424358364,
+      "excess_pct": 5.54377330762168,
+      "identity_max_resid": 4.440892098500626e-16
+    },
+    "rules": [
+      {
+        "id": "I1",
+        "rule": "报告率变化须同时给出分母口径与分项闭合残差",
+        "quant": "同一分子下三种分母口径得 -2.99%、-2.32%、+2.39%，极差 5.38 个百分点，3 个口径中 1 个为正。事故死亡率三种口径 -0.74%、-0.78%、+4.76%，极差 5.54 个百分点"
+      },
+      {
+        "id": "I2",
+        "rule": "报告长期变化须给出起点窗口分布，不只报单一全段值",
+        "quant": "27 个起点窗口 15 降 2 平 10 升，占 55.6%、7.4%、37.0%，范围 -27.78% 至 +35.42%，极差 63.20 个百分点，2018 后 7 个起点仍 4 升 1 平 2 降"
+      },
+      {
+        "id": "I3",
+        "rule": "报告整段趋势须并列 OLS 与序列相关稳健区间",
+        "quant": "OLS 5/5 序列区间排除零，HAC 滞后 3 5/5 排除零，HAC 区间宽为 OLS 的 1.39 至 1.60 倍，RATE 为 1.47 倍。bootstrap 5/5 排除零。留一年最大偏离 0.65 个百分点"
+      },
+      {
+        "id": "I4",
+        "rule": "报告计数差异与舍入差异双口径，并给允许舍入界",
+        "quant": "132/133（99.25%）一致，唯一异常分离 7.126 个百分点为允许界 0.094 的 75.9 倍。2024-2025 率差印刷区间宽 2.9407 个百分点，为点估计绝对值的 98.42%，上限距零仅 1.5038 个百分点。死亡率印刷区间含零而计数复算 -0.74%，指标比区间 [2.5584, 2.6533] 同时含精确比与印刷比"
+      },
+      {
+        "id": "I5",
+        "rule": "跨源基准用于给出容差与覆盖边界，不用于验证单一官方值",
+        "quant": "ILOSTAT 27 个可比年 19 年一致（70.37%），8 年偏离最大 2.43 每十万。LFS 覆盖由 36.67% 升至 78.79%（+42.11 个百分点），2024 至 2025 年参保增 6.23% 对就业增 0.65%，覆盖比增 5.54%，超额参保 1,195.2 千人（5.54%），长期死亡率降幅差 23.21 个百分点"
+      }
+    ]
+  },
+  "wording_rules": [
+    {
+      "id": "C1",
+      "name": "会计分解不写因果",
+      "rule": "率变化分解只写 is accounted for by、the accounting decomposition assigns、victim effect 与 denominator effect，不写 caused by、due to、driven by。"
+    },
+    {
+      "id": "C2",
+      "name": "份额与率需带分母",
+      "rule": "任何率、比、份额均写清分子、分母与口径，无就业分母不写风险，跨指标比较须写闭合同一分母。"
+    },
+    {
+      "id": "C3",
+      "name": "按精度报区间",
+      "rule": "印刷值只给舍入区间，计数给整数精确值，两种情况并列报告，区间含零时写明不能排除零变化。"
+    },
+    {
+      "id": "C4",
+      "name": "序列相关并列三套区间",
+      "rule": "整段趋势同时报 OLS、HAC 滞后 3 与残差块 bootstrap 区间，并写明窗口与断点分布，不以单一斜率概括 28 年序列。"
+    },
+    {
+      "id": "C5",
+      "name": "断点写方向核对不写处理效应",
+      "rule": "规则变化前后只写方向一致性检验与描述性异常，不估计规则处理效应，不把方向一致写成规则有效。"
+    },
+    {
+      "id": "C6",
+      "name": "缺口不分配群体",
+      "rule": "闭合残差只写未分配余额，不能等同于平台从业者人数，不能当作漏报伤害，极端分摊情景只作数学上界。"
+    },
+    {
+      "id": "C7",
+      "name": "不用裸用 significant",
+      "rule": "不用 significant 一词，比较差幅写相对允许舍入界、区间是否含零与阈值网格范围，不写显著或不显著。"
+    }
+  ],
+  "prewritten_paragraphs": {
+    "conclusions": {
+      "name": "Conclusions",
+      "text": "The 1998-2025 Korean work accident series is arithmetically consistent in 132 of 133 recomputable year-on-year cells, and the single discordant cell, the 2003 death change printed as 10.9%, cannot be reproduced from the published levels or the pre-revision reports. In 2024-2025 the published injury rate fell from 0.67% to 0.65% while victims rose 3.05% and the insured denominator rose 6.23%: the accounting decomposition assigns +3.05% to the numerator, -5.86% to the denominator and -2.99% to the net change, and the rounding interval of the printed rates, [-4.44%, -1.50%], lies entirely below zero. The 2025 industry and size tables each sum to 156,660 insured workers (0.69%) below the published total, and the component-sum denominator gives a change of -2.32%. Because the change reverses sign to +2.39% under an employment-based denominator and ranges from -27.78% to +35.42% across starting years, a single published rate change does not by itself describe workplace safety. The audit defines six operators (R, D, C, B, M, L) with explicit identities, rounding intervals and applicability conditions that transfer to other official statistical series.",
+      "words": 176,
+      "numbers": [
+        "0.65%",
+        "0.67%",
+        "0.69%",
+        "1.50%",
+        "10.9%",
+        "132",
+        "133",
+        "156,660",
+        "1998",
+        "2.32%",
+        "2.39%",
+        "2.99%",
+        "2003",
+        "2024",
+        "2025",
+        "27.78%",
+        "3.05%",
+        "35.42%",
+        "4.44%",
+        "5.86%",
+        "6.23%"
+      ],
+      "numbers_outside_whitelist": [],
+      "forbidden_hits": [],
+      "required_missing": [],
+      "whitelist_ok": true,
+      "clean": true
+    },
+    "implications": {
+      "name": "Implications for statistical practice and official statistics",
+      "text": "For statistical practice, the audit shows that a rate change should be reported with its numerator and denominator counts, the rounding interval implied by printed precision, the closure residual between published totals and component sums, and the minimum set of definitional breaks. For official statistics, reconciliation identities and release-vintage checks can be published alongside the series, so that users can reproduce year-on-year changes from adjacent levels, identify components that do not close, and match a narrative page to its latest attachment. The same operators transfer to other administrative series because each operator states the data requirement, the identity, the interval rule and the condition under which it is uninformative, including two-decimal rates for which rounding intervals are wide. The 156,660 insured-worker gap illustrates a reporting requirement rather than an estimate of any group: totals and component sums should be published together, with the unallocated remainder stated.",
+      "words": 146,
+      "numbers": [
+        "156,660"
+      ],
+      "numbers_outside_whitelist": [],
+      "forbidden_hits": [],
+      "required_missing": [],
+      "whitelist_ok": true,
+      "clean": true
+    },
+    "abstract_conclusion": {
+      "name": "Abstract concluding sentences",
+      "text": "The 2025 decline is accounted for by denominator growth while victims increased, the 2025 component sums close 156,660 insured workers below the published total, and a six-operator audit framework with rounding intervals and external benchmarks separates arithmetic consistency from reading choices in the published series.",
+      "words": 45,
+      "numbers": [
+        "156,660",
+        "2025"
+      ],
+      "numbers_outside_whitelist": [],
+      "forbidden_hits": [],
+      "required_missing": [],
+      "whitelist_ok": true,
+      "clean": true
+    },
+    "whitelist_abs": [
+      "0.65",
+      "0.67",
+      "0.69",
+      "1.50",
+      "10.9",
+      "132",
+      "133",
+      "156,660",
+      "1998",
+      "2.32",
+      "2.39",
+      "2.99",
+      "2003",
+      "2024",
+      "2025",
+      "27.78",
+      "3.05",
+      "35.42",
+      "4.44",
+      "5.86",
+      "6.23"
+    ],
+    "forbidden_patterns": [
+      "\\bcaus(e|es|ed|ing|al)\\b",
+      "\\bdue to\\b",
+      "\\b(led|leads|leading) to\\b",
+      "\\bimpact(s|ed)?\\b",
+      "\\brisk(s)?\\b",
+      "\\bprov(e|es|ed|en)\\b",
+      "\\bconfirm(s|ed)?\\b",
+      "\\bdemonstrat(e|es|ed|ing)\\b",
+      "\\bsignificant(ly)?\\b",
+      "\\bdriven by\\b",
+      "\\bdriver(s)?\\b",
+      "\\bstable\\b",
+      "\\bequivalent\\b",
+      "\\bno change occurred\\b",
+      "\\battributable\\b",
+      "\\bprevent(s|ed|ion)\\b",
+      "\\bcaused\\b",
+      "\\bresulted in\\b",
+      "\\bresponsible for\\b"
+    ]
+  },
+  "oem_rejection_map": {
+    "quote": "It was sent out for review and discussed by the editors, but I am sorry to say that we have decided not to publish it. This decision is a result both of the reviewers' comments and of our view of the scientific content and reader interest relative to other contributions. Because of intense competition for space, we can only publish papers that are highest in priority, and this means we must decline over 85% of the contributions we receive, including some interesting work.",
+    "map": [
+      {
+        "statement": "It was sent out for review and discussed by the editors",
+        "meaning": "编辑确认送外审，未附审稿意见原文（邮件与 ScholarOne 决定信两处 Reviewer(s)' Comments to Author 段均为空）",
+        "response": "根因只按编辑原话记为 reader interest 与 scientific content 判断，不虚构审稿意见。改投按 H 类外审后拒的读者群教训重定位到应用统计方法读者",
+        "increments": "U4 结论强度审计与 I1 至 I5 读者含义量化"
+      },
+      {
+        "statement": "This decision is a result both of the reviewers' comments and of our view of the scientific content",
+        "meaning": "科学贡献与证据厚度不足",
+        "response": "U1 六算子框架与恒等式、U2 两项官方外部基准、U3 不确定性区间与五项稳健性、U4 八条主张证据阶梯与 C1 至 C7 措辞规则，把单一国家测量审计提升为可迁移的统计测量审计方法",
+        "increments": "U1 76 项加 U2 66 项加 U3 61 项加 U4 55 项"
+      },
+      {
+        "statement": "and of our view of the scientific content and reader interest relative to other contributions. Because of intense competition for space, we can only publish papers that are highest in priority, and this means we must decline over 85% of the contributions",
+        "meaning": "版面竞争超过 85% 退稿，reader priority 不足",
+        "response": "读者群优先级列为三问比较表首项，首选 JAS 以 methods developed for real-life statistical problems 与 rigorous, clear and accessible papers on methods 为 scope 原文落点，v1 用统计方法与数据质量叙事替代职业医学叙事，并以 I1 至 I5 给出对应用统计读者的可操作读数规则",
+        "increments": "三问定刊记录、JAS scope 逐条对照与 U4 I1 至 I5"
+      }
+    ],
+    "cumulative_assertions": {
+      "U1": 76,
+      "U2": 66,
+      "U3": 61,
+      "U4": 55,
+      "total": 258
+    }
+  },
+  "files": {
+    "json": "upgrade_U4_claim_calibration_JAS.json",
+    "md": "upgrade_U4_claim_calibration_JAS.md",
+    "script": "upgrade_U4_claim_calibration_JAS.py"
+  }
+}

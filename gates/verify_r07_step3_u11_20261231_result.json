@@ -1,0 +1,197 @@
+{
+ "unit": "R-07 step 3 U11 JAS v1 Gate A proof verification",
+ "generated_at": "2026-12-31",
+ "manuscript": {
+  "file": "Manuscript_en_v1_JAS.md",
+  "bytes": 65033,
+  "lines": 319,
+  "sha256": "40fafacb1fc0e6ae0c57d9036795d772fb53080774c94581263357ec24f0ecea"
+ },
+ "proof": {
+  "docx": {
+   "bytes": 1696147,
+   "sha256": "a824d356ee0189bf2e5e609181b6f42bb12358ad62dda8cd7622b614b920cfb0"
+  },
+  "pdf": {
+   "bytes": 839120,
+   "sha256": "2e0c51cc9910c44998b94ba19325e4d061519975a4e313b29ad49fe085d36320"
+  },
+  "pages": 36,
+  "line_numbers": {
+   "min": 2,
+   "max": 733,
+   "count": 732
+  },
+  "tables": 4,
+  "nonempty_cells": 216,
+  "figure_pages": [
+   34,
+   35,
+   36
+  ],
+  "page_breakdown": {
+   "total_pages": 36,
+   "main_text_pages_incl_abstract_and_conclusions": 25,
+   "conclusions_page": 25,
+   "declarations_start_page": 25,
+   "references_start_page": 26,
+   "tables_start_page": 30,
+   "figure_legends_start_page": 34,
+   "meets_20_page_guidance_double_spaced": false
+  }
+ },
+ "hashes": {
+  "GateA_record": "21e6f4d5c9773159d09f5bde023cf0b419240798fea5eebaeebaf12072bd21ef",
+  "U11_summary": "a83dd2980df33aad20884e643f91a64ca325caff7cc389393b4b9cc4be125e41",
+  "argument_chain": "d58e7d76aeba88f8a13f0dac18ec94d078f3684862fc79398283705c4fc7f53a",
+  "AI_record": "5dc9c04df6677c3ab9b5106cb4efc82071dd6547d704e906404b867ed3b31459",
+  "STROBE_v1": "2825c345ae48df1ab42c12936d3b04a8b667a9355d242b8e9616d46b0e4e43eb",
+  "Supp_S1_S6": "d41db9fe9d3ba17fdca39268f6f213eb4c2fd9b101c238462f52e2fa4947a85f"
+ },
+ "assertions": {
+  "total": 23,
+  "passed": 23,
+  "failed": 0
+ },
+ "checks": [
+  {
+   "id": "V-01",
+   "desc": "v0.6 unchanged 97e8f5f1 36,528 bytes",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-02",
+   "desc": "stage2 results unchanged 1516cc86 14,426 bytes",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-03",
+   "desc": "manuscript 319 lines, 65,033 bytes, SHA-256 40fafacb",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-04",
+   "desc": "proof DOCX 1,696,147 bytes a824d356...; PDF 839,120 bytes 2e0c51cc...",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-05",
+   "desc": "meta: 36 pages, Word pages 36, line numbers 2..733 continuous, tables 4, figures 3",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-06",
+   "desc": "meta: outputs hashes match DOCX/PDF",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-07",
+   "desc": "three figures exist and hashes match meta",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-08",
+   "desc": "independent verification 79 checks 0 failed all_pass",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-09",
+   "desc": "verification summary: 4 tables 216 non-empty cells, figures p34-36, overflow 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-10",
+   "desc": "page breakdown recorded: body p1-25, refs 26, tables 30, fig legends 34, meets 20 = False",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-11",
+   "desc": "advisory records internal U1..U3 residue at source line 75",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-12",
+   "desc": "Table 2 title and note same page (31) and Table 3 and Table 4 notes same page",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-13",
+   "desc": "Gate A record exists, 新版手册已读 header, 36 pages, 25 pages, 79 checks, PASS",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-14",
+   "desc": "U11 summary exists with 新版手册已读 and 20-page finding",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-15",
+   "desc": "argument chain updated with Gate A status and U11 row and change record",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-16",
+   "desc": "AI record updated with U11 row and U11 responsibility note",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-17",
+   "desc": "STROBE v1 and Supplementary S1-S6 unchanged",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-18",
+   "desc": "writing_check logs pass for record, summary, argument chain, AI record",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-19",
+   "desc": "gate_text logs FAIL 0 for all four docs",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-20",
+   "desc": "writing-gate logs: record PASS, summary PASS, AI record PASS, argument chain PASS_WITH_WARN no blocker",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-21",
+   "desc": "pool and progress carry U11 entry with 新版手册已读（2026-12-30） prefix",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-22",
+   "desc": "pre-existing U10 verification still PASS",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-23",
+   "desc": "no new submission lock or ledger change by this round (R-07 not submitted)",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "status": "PASS"
+}

@@ -1,0 +1,447 @@
+{
+  "generated": "2026-12-31 03:54:33",
+  "unit": "R-07 step 3 U12 JAS English manuscript v1.1 compression build",
+  "source": {
+    "file": "Manuscript_en_v1_JAS.md",
+    "bytes": 65033,
+    "lines": 319,
+    "sha256": "40fafacb1fc0e6ae0c57d9036795d772fb53080774c94581263357ec24f0ecea"
+  },
+  "output": {
+    "file": "Manuscript_en_v1_1_JAS.md",
+    "bytes": 54407,
+    "lines": 319,
+    "chars_lf": 54084,
+    "sha256": "aea4b9f6dc2a56d564a9e88664d9cb1a848156c8d451d9262032f4b98b5f0a82",
+    "abstract_words": 185,
+    "body_words": 5520,
+    "body_words_v1": 7261,
+    "cut_words": 1741
+  },
+  "edited_blocks": [
+    2,
+    5,
+    6,
+    7,
+    8,
+    10,
+    13,
+    15,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    30,
+    32,
+    34,
+    37,
+    40,
+    41,
+    42,
+    44,
+    45,
+    46,
+    48,
+    49,
+    50,
+    51,
+    53,
+    54,
+    55,
+    57,
+    58,
+    59,
+    61,
+    62,
+    64,
+    66,
+    67,
+    70,
+    72,
+    73,
+    76,
+    77,
+    78,
+    81,
+    82,
+    84
+  ],
+  "assertions": {
+    "total": 61,
+    "passed": 61,
+    "failed": 0
+  },
+  "checks": [
+    {
+      "id": "B-00",
+      "desc": "v1 source frozen (319 lines, 65,033 bytes, sha 40fafacb)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "E-idx-002",
+      "desc": "block 2 has expected long source paragraph",
+      "ok": true,
+      "detail": "Work accident statistics pair administrative count"
+    },
+    {
+      "id": "E-idx-005",
+      "desc": "block 5 has expected long source paragraph",
+      "ok": true,
+      "detail": "Official work accident statistics are used to set "
+    },
+    {
+      "id": "E-idx-006",
+      "desc": "block 6 has expected long source paragraph",
+      "ok": true,
+      "detail": "Work accident statistics inform prevention priorit"
+    },
+    {
+      "id": "E-idx-007",
+      "desc": "block 7 has expected long source paragraph",
+      "ok": true,
+      "detail": "That use assumes the series measures a stable cons"
+    },
+    {
+      "id": "E-idx-008",
+      "desc": "block 8 has expected long source paragraph",
+      "ok": true,
+      "detail": "Indicator 1514 sits alongside the annual report wi"
+    },
+    {
+      "id": "E-idx-010",
+      "desc": "block 10 has expected long source paragraph",
+      "ok": true,
+      "detail": "The article asks four questions. First, how intern"
+    },
+    {
+      "id": "E-idx-013",
+      "desc": "block 13 has expected long source paragraph",
+      "ok": true,
+      "detail": "We conducted a cross-source measurement audit of p"
+    },
+    {
+      "id": "E-idx-015",
+      "desc": "block 15 has expected long source paragraph",
+      "ok": true,
+      "detail": "We retrieved and froze official products on 29 Dec"
+    },
+    {
+      "id": "E-idx-020",
+      "desc": "block 20 has expected long source paragraph",
+      "ok": true,
+      "detail": "We treat each published table as a measurement sys"
+    },
+    {
+      "id": "E-idx-021",
+      "desc": "block 21 has expected long source paragraph",
+      "ok": true,
+      "detail": "The rounding-consistency operator R compares each "
+    },
+    {
+      "id": "E-idx-022",
+      "desc": "block 22 has expected long source paragraph",
+      "ok": true,
+      "detail": "The decomposition operator D writes the published "
+    },
+    {
+      "id": "E-idx-023",
+      "desc": "block 23 has expected long source paragraph",
+      "ok": true,
+      "detail": "The closure operator C compares each published tot"
+    },
+    {
+      "id": "E-idx-024",
+      "desc": "block 24 has expected long source paragraph",
+      "ok": true,
+      "detail": "The break-direction operator B takes a documented "
+    },
+    {
+      "id": "E-idx-025",
+      "desc": "block 25 has expected long source paragraph",
+      "ok": true,
+      "detail": "The metric-divergence operator M compares two publ"
+    },
+    {
+      "id": "E-idx-026",
+      "desc": "block 26 has expected long source paragraph",
+      "ok": true,
+      "detail": "The release-lag operator L compares the vintage of"
+    },
+    {
+      "id": "E-idx-027",
+      "desc": "block 27 has expected long source paragraph",
+      "ok": true,
+      "detail": "Applicability requires published levels with a sta"
+    },
+    {
+      "id": "E-idx-030",
+      "desc": "block 30 has expected long source paragraph",
+      "ok": true,
+      "detail": "We added two external official series that are not"
+    },
+    {
+      "id": "E-idx-032",
+      "desc": "block 32 has expected long source paragraph",
+      "ok": true,
+      "detail": "We quantified uncertainty from rounding, specifica"
+    },
+    {
+      "id": "E-idx-034",
+      "desc": "block 34 has expected long source paragraph",
+      "ok": true,
+      "detail": "Nine sensitivity analyses were specified. R1 exclu"
+    },
+    {
+      "id": "E-idx-037",
+      "desc": "block 37 has expected long source paragraph",
+      "ok": true,
+      "detail": "Extraction used Python 3.14: regular expressions a"
+    },
+    {
+      "id": "E-idx-040",
+      "desc": "block 40 has expected long source paragraph",
+      "ok": true,
+      "detail": "Of 280 cells, 278 were numeric and two were blank "
+    },
+    {
+      "id": "E-idx-041",
+      "desc": "block 41 has expected long source paragraph",
+      "ok": true,
+      "detail": "Historical reports clarified the pattern. The 2002"
+    },
+    {
+      "id": "E-idx-042",
+      "desc": "block 42 has expected long source paragraph",
+      "ok": true,
+      "detail": "The printed 10.9% cannot be reproduced from the re"
+    },
+    {
+      "id": "E-idx-044",
+      "desc": "block 44 has expected long source paragraph",
+      "ok": true,
+      "detail": "The overall injury rate was 0.68% in 1998, peaked "
+    },
+    {
+      "id": "E-idx-045",
+      "desc": "block 45 has expected long source paragraph",
+      "ok": true,
+      "detail": "Deaths were 2,212 in 1998, peaked at 2,748 in 2001"
+    },
+    {
+      "id": "E-idx-046",
+      "desc": "block 46 has expected long source paragraph",
+      "ok": true,
+      "detail": "The choice of window changed the direction of the "
+    },
+    {
+      "id": "E-idx-048",
+      "desc": "block 48 has expected long source paragraph",
+      "ok": true,
+      "detail": "In 2025 there were 147,130 victims, compared with "
+    },
+    {
+      "id": "E-idx-049",
+      "desc": "block 49 has expected long source paragraph",
+      "ok": true,
+      "detail": "The printed rate change lies in [-4.44%, -1.50%] u"
+    },
+    {
+      "id": "E-idx-050",
+      "desc": "block 50 has expected long source paragraph",
+      "ok": true,
+      "detail": "Accident victims fell from 115,773 to 113,305 (-2,"
+    },
+    {
+      "id": "E-idx-051",
+      "desc": "block 51 has expected long source paragraph",
+      "ok": true,
+      "detail": "By establishment size, workplaces with fewer than "
+    },
+    {
+      "id": "E-idx-053",
+      "desc": "block 53 has expected long source paragraph",
+      "ok": true,
+      "detail": "The 10 industry rows summed to 22,597,776 insured "
+    },
+    {
+      "id": "E-idx-054",
+      "desc": "block 54 has expected long source paragraph",
+      "ok": true,
+      "detail": "The 2025 annual report footnote states that platfo"
+    },
+    {
+      "id": "E-idx-055",
+      "desc": "block 55 has expected long source paragraph",
+      "ok": true,
+      "detail": "Mining recorded 2,444 victims, 408 deaths and a ra"
+    },
+    {
+      "id": "E-idx-057",
+      "desc": "block 57 has expected long source paragraph",
+      "ok": true,
+      "detail": "The 1514 page lists six comparability limits: brea"
+    },
+    {
+      "id": "E-idx-058",
+      "desc": "block 58 has expected long source paragraph",
+      "ok": true,
+      "detail": "The 2014 change did not produce a positive step. T"
+    },
+    {
+      "id": "E-idx-059",
+      "desc": "block 59 has expected long source paragraph",
+      "ok": true,
+      "detail": "The 2018 change was followed by a 12.50% single-ye"
+    },
+    {
+      "id": "E-idx-061",
+      "desc": "block 61 has expected long source paragraph",
+      "ok": true,
+      "detail": "ILOSTAT publishes the Korean fatal rate for 1999 t"
+    },
+    {
+      "id": "E-idx-062",
+      "desc": "block 62 has expected long source paragraph",
+      "ok": true,
+      "detail": "The insured denominator covered 36.67% of LFS empl"
+    },
+    {
+      "id": "E-idx-064",
+      "desc": "block 64 has expected long source paragraph",
+      "ok": true,
+      "detail": "Under ordinary least squares, the 95% interval for"
+    },
+    {
+      "id": "E-idx-066",
+      "desc": "block 66 has expected long source paragraph",
+      "ok": true,
+      "detail": "Indicator 8102 defines the occupational fatality r"
+    },
+    {
+      "id": "E-idx-067",
+      "desc": "block 67 has expected long source paragraph",
+      "ok": true,
+      "detail": "The 1514 webpage narrative was out of step with it"
+    },
+    {
+      "id": "E-idx-070",
+      "desc": "block 70 has expected long source paragraph",
+      "ok": true,
+      "detail": "This audit examined the 1998-2025 annual series, i"
+    },
+    {
+      "id": "E-idx-072",
+      "desc": "block 72 has expected long source paragraph",
+      "ok": true,
+      "detail": "Earlier Korean analyses described injury patterns "
+    },
+    {
+      "id": "E-idx-073",
+      "desc": "block 73 has expected long source paragraph",
+      "ok": true,
+      "detail": "Orellana et al. (2021) used capture-recapture meth"
+    },
+    {
+      "id": "E-idx-076",
+      "desc": "block 76 has expected long source paragraph",
+      "ok": true,
+      "detail": "The 156,660 insured-worker gap is a measurement fi"
+    },
+    {
+      "id": "E-idx-077",
+      "desc": "block 77 has expected long source paragraph",
+      "ok": true,
+      "detail": "The 2018 increase has several possible explanation"
+    },
+    {
+      "id": "E-idx-078",
+      "desc": "block 78 has expected long source paragraph",
+      "ok": true,
+      "detail": "The 2003 cell is a narrower problem. The printed 1"
+    },
+    {
+      "id": "E-idx-081",
+      "desc": "block 81 has expected long source paragraph",
+      "ok": true,
+      "detail": "Five reading rules follow from the results. First,"
+    },
+    {
+      "id": "E-idx-082",
+      "desc": "block 82 has expected long source paragraph",
+      "ok": true,
+      "detail": "A study that uses the published rate as an outcome"
+    },
+    {
+      "id": "E-idx-084",
+      "desc": "block 84 has expected long source paragraph",
+      "ok": true,
+      "detail": "This study audits aggregate tables and cannot esti"
+    },
+    {
+      "id": "N-01",
+      "desc": "check_en numeric token list retained",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "id": "L-01",
+      "desc": "all U4/U5 locked blocks verbatim",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "G-01",
+      "desc": "internal pipeline code U1 to U3 scripts removed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "G-02",
+      "desc": "no residual workflow tokens",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "G-03",
+      "desc": "causal count and five boundary phrases retained",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "G-04",
+      "desc": "no overclaim tokens",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "W-01",
+      "desc": "abstract <= 200 words and unchanged locked conclusion",
+      "ok": true,
+      "detail": "185"
+    },
+    {
+      "id": "W-02",
+      "desc": "body compressed below 5,550 words for 20-page target",
+      "ok": true,
+      "detail": "5520"
+    },
+    {
+      "id": "W-03",
+      "desc": "body compression at least 1,700 words",
+      "ok": true,
+      "detail": "1741"
+    },
+    {
+      "id": "W-04",
+      "desc": "line count within 250-320",
+      "ok": true,
+      "detail": "319"
+    }
+  ],
+  "status": "PASS"
+}

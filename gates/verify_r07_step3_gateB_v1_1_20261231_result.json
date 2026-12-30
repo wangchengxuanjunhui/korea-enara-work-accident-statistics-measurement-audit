@@ -1,0 +1,259 @@
+{
+ "unit": "R-07 step 3 Gate B v1.1 five-vendor independent adversarial review round",
+ "generated_at": "2026-12-31",
+ "checks_total": 28,
+ "checks_passed": 28,
+ "checks_failed": 0,
+ "all_pass": true,
+ "manuscript": {
+  "file": "Manuscript_en_v1_1_JAS.md",
+  "bytes": 54407,
+  "sha256": "aea4b9f6dc2a56d564a9e88664d9cb1a848156c8d451d9262032f4b98b5f0a82"
+ },
+ "adjudication_record": {
+  "file": "对抗自审_JAS_v1.1_20261231.md",
+  "bytes": 13358,
+  "sha256": "749c36feb3fbceca6db625cf213c931c34853e63e4ed34c42e4e499b66cff27a"
+ },
+ "vendors": {
+  "deepseek": {
+   "model": "deepseek-v4-pro",
+   "ok": true,
+   "elapsed_sec": 164.9,
+   "text_chars": 9609,
+   "text_sha256": "00dac94a1fe3b240fbb05709311b0756b4be5b45239a1e10efd34c9a8c9f3669"
+  },
+  "glm": {
+   "model": "zai-org/GLM-5.3",
+   "ok": true,
+   "elapsed_sec": 298.9,
+   "text_chars": 9880,
+   "text_sha256": "01ec2f9cfefe2de729218db1c34462e56ee9c41c6b17b7ebb6c42c2e31d3e36d"
+  },
+  "kimi": {
+   "model": "Pro/moonshotai/Kimi-K2.6",
+   "ok": true,
+   "elapsed_sec": 136.3,
+   "text_chars": 11457,
+   "text_sha256": "f8c202f164ccf1857715f0c27e4d8a6bf769c49db3ad017d3dba025636bc6dca"
+  },
+  "qwen": {
+   "model": "Qwen/Qwen3.6-35B-A3B",
+   "ok": true,
+   "elapsed_sec": 68.7,
+   "text_chars": 5730,
+   "text_sha256": "47ee5e3a2b7c3db3e7645a4e00916e9571e0eecf5c48cab3f6ed8598cbb91d89"
+  },
+  "ling": {
+   "model": "inclusionAI/Ling-flash-2.0",
+   "ok": true,
+   "elapsed_sec": 45.9,
+   "text_chars": 7264,
+   "text_sha256": "191595129fe67982766f169d00565feb160bebccb9dcdd8f594131c1dd6e5602"
+  }
+ },
+ "assertions": {
+  "log": [
+   {
+    "id": "MS-01",
+    "desc": "Manuscript_en_v1_1_JAS.md unchanged (54,407 bytes, aea4b9f6...)",
+    "ok": true,
+    "detail": [
+     54407,
+     "aea4b9f6dc2a"
+    ]
+   },
+   {
+    "id": "META-01",
+    "desc": "five vendor entries in meta",
+    "ok": true,
+    "detail": [
+     "deepseek",
+     "glm",
+     "kimi",
+     "qwen",
+     "ling"
+    ]
+   },
+   {
+    "id": "V-deepseek-1",
+    "desc": "deepseek ok=true and finish=stop",
+    "ok": true,
+    "detail": [
+     true,
+     "stop",
+     164.9
+    ]
+   },
+   {
+    "id": "V-deepseek-2",
+    "desc": "deepseek text matches raw and states No P0 remains",
+    "ok": true,
+    "detail": 9609
+   },
+   {
+    "id": "V-deepseek-3",
+    "desc": "deepseek text hash matches meta",
+    "ok": true,
+    "detail": null
+   },
+   {
+    "id": "V-glm-1",
+    "desc": "glm ok=true and finish=stop",
+    "ok": true,
+    "detail": [
+     true,
+     "stop",
+     298.9
+    ]
+   },
+   {
+    "id": "V-glm-2",
+    "desc": "glm text matches raw and states No P0 remains",
+    "ok": true,
+    "detail": 9880
+   },
+   {
+    "id": "V-glm-3",
+    "desc": "glm text hash matches meta",
+    "ok": true,
+    "detail": null
+   },
+   {
+    "id": "V-kimi-1",
+    "desc": "kimi ok=true and finish=stop",
+    "ok": true,
+    "detail": [
+     true,
+     "stop",
+     136.3
+    ]
+   },
+   {
+    "id": "V-kimi-2",
+    "desc": "kimi text matches raw and states No P0 remains",
+    "ok": true,
+    "detail": 11457
+   },
+   {
+    "id": "V-kimi-3",
+    "desc": "kimi text hash matches meta",
+    "ok": true,
+    "detail": null
+   },
+   {
+    "id": "V-qwen-1",
+    "desc": "qwen ok=true and finish=stop",
+    "ok": true,
+    "detail": [
+     true,
+     "stop",
+     68.7
+    ]
+   },
+   {
+    "id": "V-qwen-2",
+    "desc": "qwen text matches raw and states No P0 remains",
+    "ok": true,
+    "detail": 5730
+   },
+   {
+    "id": "V-qwen-3",
+    "desc": "qwen text hash matches meta",
+    "ok": true,
+    "detail": null
+   },
+   {
+    "id": "V-ling-1",
+    "desc": "ling ok=true and finish=stop",
+    "ok": true,
+    "detail": [
+     true,
+     "stop",
+     45.9
+    ]
+   },
+   {
+    "id": "V-ling-2",
+    "desc": "ling text matches raw and states No P0 remains",
+    "ok": true,
+    "detail": 7264
+   },
+   {
+    "id": "V-ling-3",
+    "desc": "ling text hash matches meta",
+    "ok": true,
+    "detail": null
+   },
+   {
+    "id": "REC-01",
+    "desc": "adjudication record exists and has all five vendor rows",
+    "ok": true,
+    "detail": [
+     13358,
+     "749c36feb3fb"
+    ]
+   },
+   {
+    "id": "REC-02",
+    "desc": "record has P0 cleared and next-step wording",
+    "ok": true,
+    "detail": null
+   },
+   {
+    "id": "PROG-01",
+    "desc": "PROG contains Gate B v1.1 entry",
+    "ok": true,
+    "detail": null
+   },
+   {
+    "id": "PROG-02",
+    "desc": "PROG entry carries new-manual-read marker or record hash",
+    "ok": true,
+    "detail": null
+   },
+   {
+    "id": "POOL-01",
+    "desc": "POOL contains Gate B v1.1 entry",
+    "ok": true,
+    "detail": null
+   },
+   {
+    "id": "POOL-02",
+    "desc": "POOL entry carries new-manual-read marker or record hash",
+    "ok": true,
+    "detail": null
+   },
+   {
+    "id": "AG-01",
+    "desc": "AG contains Gate B v1.1 entry",
+    "ok": true,
+    "detail": null
+   },
+   {
+    "id": "AG-02",
+    "desc": "AG entry carries new-manual-read marker or record hash",
+    "ok": true,
+    "detail": null
+   },
+   {
+    "id": "AI-01",
+    "desc": "AI contains Gate B v1.1 entry",
+    "ok": true,
+    "detail": null
+   },
+   {
+    "id": "AI-02",
+    "desc": "AI entry carries new-manual-read marker or record hash",
+    "ok": true,
+    "detail": null
+   },
+   {
+    "id": "PROG-03",
+    "desc": "progress entry starts with the new-manual-read marker",
+    "ok": true,
+    "detail": "- 2026-12-31 04:08 ｜ 新版手册已读（2026-12-30）｜ 退稿处理车道 R-07 推进：完整重读 00_运行手册.md 第十节与第十二节及 论文逻辑与AI使用自检_20261230.md。首项未完成 R-01 投稿入"
+   }
+  ]
+ }
+}

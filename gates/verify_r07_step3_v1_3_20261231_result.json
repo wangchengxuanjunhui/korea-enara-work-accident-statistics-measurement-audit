@@ -1,0 +1,197 @@
+{
+ "unit": "R-07 step 3 v1.3 revision independent verification (2026-12-31)",
+ "generated_at": "2026-12-31",
+ "artifacts": {
+  "manuscript": {
+   "file": "Manuscript_en_v1_3_JAS.md",
+   "bytes": 54934,
+   "lines": 319,
+   "sha256": "6640bd3210ce6e3b12eec51114144cc0bbfae488edaa38e2ecced0748eded55c"
+  },
+  "record": {
+   "file": "修订记录_en_v1.3_JAS_2026-12-31.md",
+   "bytes": 6817,
+   "sha256": "0d61e89654e3b2cd5b5ee5aba34a627a79b5133dc0252febea4dfbfa64480433"
+  },
+  "argument_chain": {
+   "file": "论证链自检.md",
+   "bytes": 81290,
+   "sha256": "81cfe4ef7f99eb7890d7b12654095646b7b9c74620a335c9d979f28f95fd23ae"
+  },
+  "ai_record": {
+   "file": "AI使用记录.md",
+   "bytes": 38670,
+   "sha256": "291318e7ea4134076d32e982a97f11c0d623571df27dcea40308023a087d8542"
+  },
+  "build_meta": {
+   "file": "build_en_v1_3_JAS_meta.json",
+   "status": "PASS",
+   "assertions": {
+    "total": 29,
+    "passed": 29,
+    "failed": 0
+   }
+  },
+  "check_result": {
+   "file": "check_en_v1_3_JAS_result.json",
+   "status": "PASS",
+   "assertions": {
+    "total": 337,
+    "passed": 337,
+    "failed": 0
+   }
+  }
+ },
+ "assertions": {
+  "total": 24,
+  "passed": 24,
+  "failed": 0
+ },
+ "checks": [
+  {
+   "id": "M-01",
+   "desc": "v1.3 manuscript 54,934 bytes, 319 lines, sha 6640bd32",
+   "ok": true,
+   "detail": "(54934, 319, '6640bd3210ce6e3b')"
+  },
+  {
+   "id": "M-02",
+   "desc": "abstract 182 words and 156,660 once",
+   "ok": true,
+   "detail": "182"
+  },
+  {
+   "id": "M-03",
+   "desc": "body 5,562 words and title to Conclusions 5,775 words",
+   "ok": true,
+   "detail": "(5562, 5775)"
+  },
+  {
+   "id": "M-04",
+   "desc": "v1.3 keywords, 4 tables, 3 figures and 20 references retained",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-01",
+   "desc": "build meta PASS 29/29 and source v1.2 hash 1daebc32",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-02",
+   "desc": "check_en v1.3 PASS 337/337",
+   "ok": true,
+   "detail": "{'total': 337, 'passed': 337, 'failed': 0}"
+  },
+  {
+   "id": "R-03",
+   "desc": "v1.2 source unchanged 54,620 bytes and sha 1daebc32",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-04",
+   "desc": "v1.1, v1 and v0.6 manuscripts unchanged",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "D-01",
+   "desc": "revision record starts with 新版手册已读 and lists P1-1 and accepted P2 items",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "D-02",
+   "desc": "revision record states P1-2 not accepted and next steps",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "D-03",
+   "desc": "record sha 0d61e896",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-01",
+   "desc": "论证链自检 v1.3 note appended and 新版手册已读",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "N-02",
+   "desc": "AI使用记录 v1.3 note appended",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "P-01",
+   "desc": "lane progress has v1.3 entry starting with 新版手册已读（2026-12-30）",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "P-02",
+   "desc": "task pool has v1.3 sub-bullet under R-07",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "P-03",
+   "desc": "v1.3 sub-bullet follows the Gate B v1.2 sub-bullet and R-07 stays open",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "G-01",
+   "desc": "manuscript writing-gate PASS (AI rate 25.6 low) and gate_text FAIL 0 / WARN 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "G-02",
+   "desc": "revision record writing-gate PASS and gate_text FAIL 0 / WARN 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "G-03",
+   "desc": "argument chain and AI record writing-gate non-blocking",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "G-04-check_correspondence_email",
+   "desc": "check_correspondence_email exit 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "id": "G-04-paper_quality_gate",
+   "desc": "paper_quality_gate exit 0",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "id": "U-01",
+   "desc": "STROBE v1.2 and Supplementary v1.2 unchanged",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "U-02",
+   "desc": "Gate A v1.2 proof files unchanged",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "U-03",
+   "desc": "STROBE v1.1, Supplementary v1.1 and Gate A v1.1 unchanged",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "status": "PASS"
+}

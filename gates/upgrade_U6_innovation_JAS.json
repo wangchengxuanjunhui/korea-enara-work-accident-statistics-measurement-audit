@@ -1,0 +1,351 @@
+{
+ "unit": "R-07 step 3 U6 innovation re-assessment for Journal of Applied Statistics",
+ "generated_at": "2026-12-31",
+ "status": "PASS",
+ "assertions": {
+  "total": 45,
+  "passed": 45,
+  "failed": 0,
+  "log": [
+   {
+    "name": "v0.6 manuscript frozen",
+    "ok": true,
+    "detail": "(36528, '97e8f5f1187ae7c5')"
+   },
+   {
+    "name": "JAS target recommendation frozen",
+    "ok": true,
+    "detail": "(41806, 'f5e0e00a6abfdde5')"
+   },
+   {
+    "name": "U1_framework_JAS status PASS",
+    "ok": true,
+    "detail": "PASS"
+   },
+   {
+    "name": "U1_framework_JAS assertions total/passed/failed",
+    "ok": true,
+    "detail": "(76, 76, 0)"
+   },
+   {
+    "name": "U2_external_benchmark_JAS status PASS",
+    "ok": true,
+    "detail": "PASS"
+   },
+   {
+    "name": "U2_external_benchmark_JAS assertions total/passed/failed",
+    "ok": true,
+    "detail": "(66, 66, 0)"
+   },
+   {
+    "name": "U3_uncertainty_robustness_JAS status PASS",
+    "ok": true,
+    "detail": "PASS"
+   },
+   {
+    "name": "U3_uncertainty_robustness_JAS assertions total/passed/failed",
+    "ok": true,
+    "detail": "(61, 61, 0)"
+   },
+   {
+    "name": "U4_claim_calibration_JAS status PASS",
+    "ok": true,
+    "detail": "PASS"
+   },
+   {
+    "name": "U4_claim_calibration_JAS assertions total/passed/failed",
+    "ok": true,
+    "detail": "(55, 55, 0)"
+   },
+   {
+    "name": "U5_selfcitations_JAS status PASS",
+    "ok": true,
+    "detail": "PASS"
+   },
+   {
+    "name": "U5_selfcitations_JAS assertions total/passed/failed",
+    "ok": true,
+    "detail": "(101, 101, 0)"
+   },
+   {
+    "name": "cumulative U1-U5 assertions = 359",
+    "ok": true,
+    "detail": "359"
+   },
+   {
+    "name": "archive 创新性评估_v0.6_20261231.md intact",
+    "ok": true,
+    "detail": "(15874, '3c8c9f798addee4b')"
+   },
+   {
+    "name": "U1 R: 133 recomputable, 132 consistent, 1 flag 2003 DEATHS, separation 7.1257, bound 0.09387",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "U1 D: victim +3.0531, denominator -5.8620, net -2.9879, residual < 1e-12, cf 0.68686",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "U1 C: gap 156,660 both classifications, share 0.6885%, ratio 1.0069325, change -2.3153",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "U1 B: sign concordance 2014=-1, 2015=+1, 2018=-1; 2018 step +10.80 exact",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "U1 M: ratio exact 2.577982, printed 2.605, rounding interval [2.5584, 2.6533]",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "U1 L: lag 1 quarter, page updated 2026-12-08, Q3 release 2026-12-09",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "U2 ILOSTAT: 27 years, 19 consistent 2007-2025, 8 mismatch 1999-2006, max 2.43 in 2001",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "U2 LFS: coverage 36.67 -> 78.79 (+42.11 pp), insured +6.23 vs employment +0.65",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "U2 alternative denominators: injury +2.39 vs -2.99 (gap 5.38 pp), fatal +4.76 vs -0.78, long-run gap 23.21 pp",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "U3 rounding: injury [-4.4444,-1.5038] contains -2.9879; fatal [-5.0633,0.0] exact -0.7397",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "U3 breakeven: 22,074,559.91 vs actual 22,754,436, margin 3.1739 pp, after gap -2.3153",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "U3 trend: OLS, HAC3 and bootstrap intervals exclude zero all 5 after U10 fix",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "U3 R5: threshold grid 0.04->11 discordant, 0.05-0.50 -> 1, interval overlap same cell",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "U3 R6: RATE 27 windows 15 down 2 flat 10 up, min -27.78, max +35.42",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "U3 R7: RATE 2014-2025 +3.17 vs full -1.21; FATAL ten windows all negative",
+    "ok": true,
+    "detail": "{\"RATE\": {\"1998-2025\": -1.21, \"1998-2013\": -1.41, \"2003-2017\": -4.33, \"2003-2025\": -1.41, \"2011-2025\": 1.19, \"2014-2025\": 3.17, \"2017-2025\": 3.82, \"2018-2025\": 3.01, \"2019-2025\": 2.57, \"1998-2025_excl"
+   },
+   {
+    "name": "U3 leave-one-out: all five directions stable, max abs deviation 0.65196",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "U3 R8: gap 156,660, factor 1.0069325, uniform -0.6885 scaling, other services -1.16, 300+ decline larger in all three scenarios",
+    "ok": true,
+    "detail": "['gap', 'factor_total_over_component_sum', 'inverse_factor', 'industry', 'size', 'lt300_ge300']"
+   },
+   {
+    "name": "U3 R9: three step intervals exclude zero; 2018 exact +10.8003",
+    "ok": true,
+    "detail": "['2013_2014', '2014_2015', '2017_2018']"
+   },
+   {
+    "name": "U4 audit: driven by 3 hits (L21,L126,L154), reflect 2 hits incl. L11, no bare significant, 15 hedges",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "U4 structure: 8 claims, 7 wording rules, prewritten words 176/146/45, 21 whitelist, forbidden 0",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "U4 reader implications: denominator spread 5.38 and 5.54 pp, I2 15/2/10, HAC width 1.39-1.60x",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "U5 self-citations: 3 JAS refs verified, 0 existing JAS among 16, 5 blocks, 394 words, body 3469 -> 3863",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "U5 first appearance Xu -> Diop -> Yang; forbidden hits 0; whitelist 6 tokens",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "new assessment four elements present",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "new assessment score 38/40 and final self-assessment line",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "new assessment key U1-U5 numbers present",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "new assessment no Chinese em dash, full-width semicolon, or >5 ellipsis",
+    "ok": true,
+    "detail": "(0, 0, 0)"
+   },
+   {
+    "name": "new assessment AI-cliche list absent",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "new assessment avoids personal contact tokens",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "summary md key tokens present",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "summary md no em dash or semicolon",
+    "ok": true,
+    "detail": ""
+   }
+  ]
+ },
+ "inputs": {
+  "manuscript_v0.6": {
+   "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-韩国工作事故统计测量审计\\Manuscript_draft_v0.6.md",
+   "bytes": 36528,
+   "sha256": "97e8f5f1187ae7c56d97ad527cd2eebabd1c7402fc6d32edc08e14a658ed4696",
+   "sha256_16": "97e8f5f1187ae7c5"
+  },
+  "target_journal_recommendation": {
+   "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-韩国工作事故统计测量审计\\目标刊推荐_改投_JAS_20261231.md",
+   "bytes": 41806,
+   "sha256": "f5e0e00a6abfdde5f25de53c108bbc145133f60014511938c896e0c15cd27beb",
+   "sha256_16": "f5e0e00a6abfdde5"
+  },
+  "u1_json": {
+   "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-韩国工作事故统计测量审计\\upgrade_U1_framework_JAS.json",
+   "bytes": 10811,
+   "sha256": "c472845a4ea954ac6f199da15a1a1a8720c9481aa6086b915e0fe023f12e091d",
+   "sha256_16": "c472845a4ea954ac"
+  },
+  "u2_json": {
+   "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-韩国工作事故统计测量审计\\upgrade_U2_external_benchmark_JAS.json",
+   "bytes": 27000,
+   "sha256": "aad029d8967320bd76832c3d786519ce1eacc7aeeb426fe19414ba2ba6efc850",
+   "sha256_16": "aad029d8967320bd"
+  },
+  "u3_json": {
+   "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-韩国工作事故统计测量审计\\upgrade_U3_uncertainty_robustness_JAS.json",
+   "bytes": 24438,
+   "sha256": "c4f3ea4309c940cb9a1481c9f877098c80cd425726465af167a6405e26093dc5",
+   "sha256_16": "c4f3ea4309c940cb"
+  },
+  "u4_json": {
+   "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-韩国工作事故统计测量审计\\upgrade_U4_claim_calibration_JAS.json",
+   "bytes": 53836,
+   "sha256": "d021ef1810f4cc335d42946e96710a7805ffd05cea39c2a5cc9f22dd4155c10a",
+   "sha256_16": "d021ef1810f4cc33"
+  },
+  "u5_json": {
+   "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-韩国工作事故统计测量审计\\upgrade_U5_selfcitations_JAS.json",
+   "bytes": 32736,
+   "sha256": "683a5015e2a70d55d2ac3ea0464d1fcb6d09b8ec556e0e0d1ae480580a8c9bcb",
+   "sha256_16": "683a5015e2a70d55"
+  }
+ },
+ "archive_old_assessment": {
+  "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round027_korea\\stage3\\retreat_r07\\创新性评估_v0.6_20261231.md",
+  "bytes": 15874,
+  "sha256": "3c8c9f798addee4bb1c8af7255829d11f9461e7c3de9a6c20e9bae6e6b8e2dfd",
+  "old_score": 38,
+  "old_date": "2026-12-29"
+ },
+ "new_assessment": {
+  "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-韩国工作事故统计测量审计\\创新性评估.md",
+  "bytes": 22626,
+  "sha256": "4e13af364cea8c0a1ec6aa0b12c8a0fb7c85cd69f85aebb35f6dbfa0d778a30b",
+  "scores": {
+   "研究空白与问题定位": 9,
+   "贡献增量与测量口径": 10,
+   "最接近 3 篇对比": 9,
+   "最笨合理基准对照": 10
+  },
+  "total_score": 38,
+  "target_min": 36,
+  "four_elements": [
+   "研究空白",
+   "贡献一句话",
+   "最接近 3 篇对比",
+   "最笨合理基准对照"
+  ],
+  "final_line": "实质自评：创新性 38/40"
+ },
+ "cumulative_assertions": {
+  "U1": 76,
+  "U2": 66,
+  "U3": 61,
+  "U4": 55,
+  "U5": 101,
+  "total": 359,
+  "failed": 0
+ },
+ "summary_md": {
+  "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-韩国工作事故统计测量审计\\upgrade_U6_innovation_JAS.md",
+  "bytes": 7371,
+  "sha256": "77f00ca7ff7ba41f6cd7bfce25d1478e38950566caf2a21498fb2f72f44116cc"
+ },
+ "files": {
+  "script": {
+   "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-韩国工作事故统计测量审计\\upgrade_U6_innovation_JAS.py",
+   "bytes": 50123,
+   "sha256": "4d269640a957e7983024a104f1137ec937e2e8377706cfd96d4b2acd14918b11",
+   "sha256_16": "4d269640a957e798"
+  },
+  "json": {
+   "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-韩国工作事故统计测量审计\\upgrade_U6_innovation_JAS.json"
+  },
+  "md": {
+   "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-韩国工作事故统计测量审计\\upgrade_U6_innovation_JAS.md",
+   "bytes": 7371,
+   "sha256": "77f00ca7ff7ba41f6cd7bfce25d1478e38950566caf2a21498fb2f72f44116cc",
+   "sha256_16": "77f00ca7ff7ba41f"
+  },
+  "innovation_assessment": {
+   "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-韩国工作事故统计测量审计\\创新性评估.md",
+   "bytes": 22626,
+   "sha256": "4e13af364cea8c0a1ec6aa0b12c8a0fb7c85cd69f85aebb35f6dbfa0d778a30b",
+   "sha256_16": "4e13af364cea8c0a"
+  },
+  "archive": {
+   "path": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\_src\\round027_korea\\stage3\\retreat_r07\\创新性评估_v0.6_20261231.md",
+   "bytes": 15874,
+   "sha256": "3c8c9f798addee4bb1c8af7255829d11f9461e7c3de9a6c20e9bae6e6b8e2dfd",
+   "sha256_16": "3c8c9f798addee4b"
+  }
+ }
+}

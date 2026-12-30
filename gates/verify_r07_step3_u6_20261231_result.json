@@ -1,0 +1,700 @@
+{
+ "unit": "verify R-07 step 3 U6",
+ "generated_at": "2026-12-31",
+ "status": "PASS",
+ "total": 115,
+ "passed": 115,
+ "failed": 0,
+ "checks": [
+  {
+   "id": "V-01",
+   "desc": "v0.6 unchanged 97e8f5f1... 36,528 bytes",
+   "ok": true,
+   "detail": "(36528, '97e8f5f1187ae7c5')"
+  },
+  {
+   "id": "V-02",
+   "desc": "stage2 results unchanged 1516cc86... 14,426 bytes",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-P-kr_ann",
+   "desc": "kr_annual_1998_2025_panel.csv hash unchanged",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-P-kr_ind",
+   "desc": "kr_industry_2025_2024_panel.csv hash unchanged",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-P-kr_siz",
+   "desc": "kr_size_2025_2024_panel.csv hash unchanged",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-U5",
+   "desc": "U5 json unchanged 8036385c 32,736 bytes",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-REC",
+   "desc": "target recommendation unchanged f5e0e00a 41,806 bytes",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-U1",
+   "desc": "upgrade_U1_framework_JAS.json unchanged c472845a 10811 bytes",
+   "ok": true,
+   "detail": "(10811, 'c472845a4ea954ac')"
+  },
+  {
+   "id": "V-U2",
+   "desc": "upgrade_U2_external_benchmark_JAS.json unchanged aad029d8 27000 bytes",
+   "ok": true,
+   "detail": "(27000, 'aad029d8967320bd')"
+  },
+  {
+   "id": "V-U3",
+   "desc": "upgrade_U3_uncertainty_robustness_JAS.json unchanged f474dd92 24421 bytes",
+   "ok": true,
+   "detail": "(24421, 'f474dd922840b304')"
+  },
+  {
+   "id": "V-U4",
+   "desc": "upgrade_U4_claim_calibration_JAS.json unchanged 1a408bc3 53826 bytes",
+   "ok": true,
+   "detail": "(53826, '1a408bc3ed9433c0')"
+  },
+  {
+   "id": "V-10",
+   "desc": "old assessment archive 15,874 bytes 3c8c9f79",
+   "ok": true,
+   "detail": "(15874, '3c8c9f798addee4b')"
+  },
+  {
+   "id": "V-11",
+   "desc": "new assessment 22,677 bytes 909f5bba",
+   "ok": true,
+   "detail": "(22677, '909f5bba9be2c173')"
+  },
+  {
+   "id": "V-12-研究空白",
+   "desc": "new assessment contains 研究空白",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-12-贡献一句话",
+   "desc": "new assessment contains 贡献一句话",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-12-最接近的 3 篇",
+   "desc": "new assessment contains 最接近的 3 篇",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-12-最笨合理基准对照",
+   "desc": "new assessment contains 最笨合理基准对照",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-12-38/40",
+   "desc": "new assessment contains 38/40",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-12-JAS",
+   "desc": "new assessment contains JAS",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-12-实质自评：创新性",
+   "desc": "new assessment contains 实质自评：创新性 38/40",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-12-旧版",
+   "desc": "new assessment contains 旧版",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-12-归档",
+   "desc": "new assessment contains 归档",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-12-六算子",
+   "desc": "new assessment contains 六算子",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-12-R/D/C/B/",
+   "desc": "new assessment contains R/D/C/B/M/L",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-12-133",
+   "desc": "new assessment contains 133",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-12-132",
+   "desc": "new assessment contains 132",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-12-7.126",
+   "desc": "new assessment contains 7.126",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-12-0.094",
+   "desc": "new assessment contains 0.094",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-12-156,660",
+   "desc": "new assessment contains 156,660",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-12-22,074,5",
+   "desc": "new assessment contains 22,074,560",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-12-22,754,4",
+   "desc": "new assessment contains 22,754,436",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-12-ILOSTAT",
+   "desc": "new assessment contains ILOSTAT",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-12-LFS",
+   "desc": "new assessment contains LFS",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-12-394",
+   "desc": "new assessment contains 394",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-12-3,863",
+   "desc": "new assessment contains 3,863",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-12-359",
+   "desc": "new assessment contains 359",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-13",
+   "desc": "new assessment final line and four-element gate keywords",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-14",
+   "desc": "new assessment no em dash / semicolon / >5 ellipsis / AI cliche",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-15",
+   "desc": "new assessment avoids personal contact tokens",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-20",
+   "desc": "U6 JSON PASS 45 assertions 0 failed",
+   "ok": true,
+   "detail": "('PASS', 45, 0)"
+  },
+  {
+   "id": "V-21",
+   "desc": "U6 JSON scores 9/10/9/10 = 38, target min 36, cumulative 359",
+   "ok": true,
+   "detail": "{'研究空白与问题定位': 9, '贡献增量与测量口径': 10, '最接近 3 篇对比': 9, '最笨合理基准对照': 10}"
+  },
+  {
+   "id": "V-22",
+   "desc": "U6 JSON records old archive hash and new assessment hash",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-23",
+   "desc": "U6 artifacts sizes/hashes: py 50,189 5da10cee; json 11,287 7bc6f8f8; md 7,378 e0582901",
+   "ok": true,
+   "detail": "(50189, '5da10cee895f', 11287, '7bc6f8f85ba6', 7378, 'e0582901ef56')"
+  },
+  {
+   "id": "V-24-新版手册已读（2",
+   "desc": "U6 summary md contains 新版手册已读（2026-12-30）",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-24-U6",
+   "desc": "U6 summary md contains U6",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-24-38/40",
+   "desc": "U6 summary md contains 38/40",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-24-359",
+   "desc": "U6 summary md contains 359",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-24-133",
+   "desc": "U6 summary md contains 133",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-24-7.126",
+   "desc": "U6 summary md contains 7.126",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-24-156,660",
+   "desc": "U6 summary md contains 156,660",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-24-22,074,5",
+   "desc": "U6 summary md contains 22,074,560",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-24-394",
+   "desc": "U6 summary md contains 394",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-24-3,863",
+   "desc": "U6 summary md contains 3,863",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-24-JAS 英文升级",
+   "desc": "U6 summary md contains JAS 英文升级稿",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-25",
+   "desc": "U6 summary md no em dash or semicolon",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-30",
+   "desc": "论证链自检.md 41,821 bytes hash 8cc0c09e",
+   "ok": true,
+   "detail": "(41821, '8cc0c09e0b4c2cad')"
+  },
+  {
+   "id": "V-31",
+   "desc": "AI使用记录.md 21,646 bytes hash 9b6b08de",
+   "ok": true,
+   "detail": "(21646, '9b6b08de2a59810f')"
+  },
+  {
+   "id": "V-32-新版手册已读（2",
+   "desc": "论证链自检 contains 新版手册已读（2026-12-30）",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-32-一句话贡献",
+   "desc": "论证链自检 contains 一句话贡献",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-32-核心结论—证据表",
+   "desc": "论证链自检 contains 核心结论—证据表",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-32-假设是否预先锁定",
+   "desc": "论证链自检 contains 假设是否预先锁定",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-32-不利与阴性结果",
+   "desc": "论证链自检 contains 不利与阴性结果",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-32-方法复现清单",
+   "desc": "论证链自检 contains 方法复现清单",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-32-反防御性写作五问",
+   "desc": "论证链自检 contains 反防御性写作五问",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-32-新版手册接入核对",
+   "desc": "论证链自检 contains 新版手册接入核对",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-32-变更记录",
+   "desc": "论证链自检 contains 变更记录",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-32-909f5bba",
+   "desc": "论证链自检 contains 909f5bba",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-32-e0582901",
+   "desc": "论证链自检 contains e0582901",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-32-7bc6f8f8",
+   "desc": "论证链自检 contains 7bc6f8f8",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-32-5da10cee",
+   "desc": "论证链自检 contains 5da10cee",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-32-45 项断言",
+   "desc": "论证链自检 contains 45 项断言",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-32-第③步 U6",
+   "desc": "论证链自检 contains 第③步 U6",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-32-38/40",
+   "desc": "论证链自检 contains 38/40",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-32-359",
+   "desc": "论证链自检 contains 359",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-33-用途",
+   "desc": "AI使用记录 contains 用途",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-33-工具/模型/版本",
+   "desc": "AI使用记录 contains 工具/模型/版本",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-33-人工核验方式与结",
+   "desc": "AI使用记录 contains 人工核验方式与结果",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-33-披露声明",
+   "desc": "AI使用记录 contains 披露声明",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-33-责任",
+   "desc": "AI使用记录 contains 责任",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-33-Taylor &",
+   "desc": "AI使用记录 contains Taylor & Francis",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-33-DeepSeek",
+   "desc": "AI使用记录 contains DeepSeek Harness",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-33-U6 JAS 改",
+   "desc": "AI使用记录 contains U6 JAS 改投版创新性重评",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-33-909f5bba",
+   "desc": "AI使用记录 contains 909f5bba",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-33-7bc6f8f8",
+   "desc": "AI使用记录 contains 7bc6f8f8",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-33-45 项断言",
+   "desc": "AI使用记录 contains 45 项断言",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-34-创新性评",
+   "desc": "创新性评估.md has no Chinese em dash or full-width semicolon",
+   "ok": true,
+   "detail": "(0, 0)"
+  },
+  {
+   "id": "V-35-创新性评159",
+   "desc": "创新性评估.md avoids personal contact token 159",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-35-创新性评314",
+   "desc": "创新性评估.md avoids personal contact token 314",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-34-upgr",
+   "desc": "upgrade_U6_innovation_JAS.md has no Chinese em dash or full-width semicolon",
+   "ok": true,
+   "detail": "(0, 0)"
+  },
+  {
+   "id": "V-35-upgr159",
+   "desc": "upgrade_U6_innovation_JAS.md avoids personal contact token 159",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-35-upgr314",
+   "desc": "upgrade_U6_innovation_JAS.md avoids personal contact token 314",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-34-论证链自",
+   "desc": "论证链自检.md has no Chinese em dash or full-width semicolon",
+   "ok": true,
+   "detail": "(0, 0)"
+  },
+  {
+   "id": "V-35-论证链自159",
+   "desc": "论证链自检.md avoids personal contact token 159",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-35-论证链自314",
+   "desc": "论证链自检.md avoids personal contact token 314",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-34-AI使用",
+   "desc": "AI使用记录.md has no Chinese em dash or full-width semicolon",
+   "ok": true,
+   "detail": "(0, 0)"
+  },
+  {
+   "id": "V-35-AI使用159",
+   "desc": "AI使用记录.md avoids personal contact token 159",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-35-AI使用314",
+   "desc": "AI使用记录.md avoids personal contact token 314",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-40-U6_innovation",
+   "desc": "U6_innovation writing_check passed",
+   "ok": true,
+   "detail": "字数: 9975\n\n引号对数: 1\n\n破折号: 0 (要求 0)\n\n分号: 0 (要求 0)\n\n省略号: 0 (上限 5)\n\nAI腔词: 无\n\n结论: 通过\n\n"
+  },
+  {
+   "id": "V-41-U6_innovation",
+   "desc": "U6_innovation gate_text FAIL 0 WARN 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-42-U6_innovation",
+   "desc": "U6_innovation writing-gate PASS AI 45.4 防御性命中: 0",
+   "ok": true,
+   "detail": "['- AI 率: 45.4（low）', '- 防御性命中: 0    AI 腔命中: 0', '- 判定: **PASS** —— 无阻断项、无警告项', '## 段落 AI 率']"
+  },
+  {
+   "id": "V-40-U6_summary",
+   "desc": "U6_summary writing_check passed",
+   "ok": true,
+   "detail": "字数: 3575\n\n引号对数: 0\n\n破折号: 0 (要求 0)\n\n分号: 0 (要求 0)\n\n省略号: 0 (上限 5)\n\nAI腔词: 无\n\n结论: 通过\n\n"
+  },
+  {
+   "id": "V-41-U6_summary",
+   "desc": "U6_summary gate_text FAIL 0 WARN 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-42-U6_summary",
+   "desc": "U6_summary writing-gate PASS AI 54.2 防御性命中: 0",
+   "ok": true,
+   "detail": "['- AI 率: 54.2（low）', '- 防御性命中: 0    AI 腔命中: 0', '- 判定: **PASS** —— 无阻断项、无警告项', '## 段落 AI 率']"
+  },
+  {
+   "id": "V-40-R07_u6_argument_chain",
+   "desc": "R07_u6_argument_chain writing_check passed",
+   "ok": true,
+   "detail": "字数: 19846\n\n引号对数: 1\n\n破折号: 0 (要求 0)\n\n分号: 0 (要求 0)\n\n省略号: 0 (上限 5)\n\nAI腔词: 无\n\n结论: 通过\n"
+  },
+  {
+   "id": "V-41-R07_u6_argument_chain",
+   "desc": "R07_u6_argument_chain gate_text FAIL 0 WARN 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-42-R07_u6_argument_chain",
+   "desc": "R07_u6_argument_chain writing-gate PASS AI 50.4 防御性命中: 3",
+   "ok": true,
+   "detail": "['- AI 率: 50.4（low）', '- 防御性命中: 3    AI 腔命中: 0', '- 判定: **PASS** —— 无阻断项、无警告项', '## 段落 AI 率']"
+  },
+  {
+   "id": "V-40-R07_u6_ai_record",
+   "desc": "R07_u6_ai_record writing_check passed",
+   "ok": true,
+   "detail": "字数: 11389\n\n引号对数: 0\n\n破折号: 0 (要求 0)\n\n分号: 0 (要求 0)\n\n省略号: 0 (上限 5)\n\nAI腔词: 无\n\n结论: 通过\n"
+  },
+  {
+   "id": "V-41-R07_u6_ai_record",
+   "desc": "R07_u6_ai_record gate_text FAIL 0 WARN 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-42-R07_u6_ai_record",
+   "desc": "R07_u6_ai_record writing-gate PASS AI 54.2 防御性命中: 0",
+   "ok": true,
+   "detail": "['- AI 率: 54.2（low）', '- 防御性命中: 0    AI 腔命中: 0', '- 判定: **PASS** —— 无阻断项、无警告项', '## 段落 AI 率']"
+  },
+  {
+   "id": "V-45",
+   "desc": "paper_quality_gate report PASS 100/100 with innovation 40/40",
+   "ok": true,
+   "detail": "# 质量门禁报告（paper_quality_gate）\n\n目录：C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段3-B-韩国工作事故统计测量审计\n时间：2026-12-31 03:05\n\n- 创新性：40/40\n- 学术性：30/30\n- 论文质量：30/30\n- 总分：100/100\n- 结论：PASS\n\n## 检查项\n- 全部通过\n"
+  },
+  {
+   "id": "V-50",
+   "desc": "task pool has exactly one 03:12 R-07 U6 bullet starting with new-manual-read note",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "id": "V-51",
+   "desc": "lane progress has exactly one 03:12 line starting with new-manual-read note",
+   "ok": true,
+   "detail": "1"
+  },
+  {
+   "id": "V-52",
+   "desc": "progress and task pool both mention U6 hashes and gate results and 45/359/38",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "V-60",
+   "desc": "no locked entry targets Journal of Applied Statistics",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "id": "V-61",
+   "desc": "oemed-2026-111700 is released",
+   "ok": true,
+   "detail": "['released']"
+  }
+ ]
+}

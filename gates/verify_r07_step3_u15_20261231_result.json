@@ -1,0 +1,174 @@
+{
+  "unit": "R-07 step 3 U15 v1.3 numbers reconciliation independent verification (2026-12-31)",
+  "generated_at": "2026-12-31",
+  "artifacts": {
+    "manuscript": {
+      "file": "Manuscript_en_v1_3_JAS.md",
+      "bytes": 54934,
+      "sha256": "6640bd3210ce6e3b12eec51114144cc0bbfae488edaa38e2ecced0748eded55c"
+    },
+    "numbers_result": {
+      "file": "check_numbers_en_v1_3_JAS_result.json",
+      "status": "PASS",
+      "assertions": {
+        "total": 507,
+        "passed": 507,
+        "failed": 0
+      }
+    },
+    "numbers_report": {
+      "file": "数字对账_en_v1.3_JAS_2026-12-31.md",
+      "bytes": 7628,
+      "sha256": "78dc26d0334f7cfd965f03127bda16b1370d72ea87b2a957eb0effac70ef394b"
+    },
+    "u15_summary": {
+      "file": "upgrade_U15_numbers_v1_3_JAS.md",
+      "bytes": 4200,
+      "sha256": "629839b5c699c4cdb9f0af1e741f271d330b75a0420f7d8e6aa385a7f8849dbd"
+    },
+    "argument_chain": {
+      "file": "论证链自检.md",
+      "bytes": 83628,
+      "sha256": "0d5a1cad07a2b4c830e361e885165ad6f2aaae21b09d572b54c4c029881f6583"
+    },
+    "ai_record": {
+      "file": "AI使用记录.md",
+      "bytes": 39131,
+      "sha256": "4d3135efcea8d249a32ff56ce330aa03bf58ce1913a0909592629dad9c9770b8"
+    }
+  },
+  "assertions": {
+    "total": 21,
+    "passed": 21,
+    "failed": 0
+  },
+  "checks": [
+    {
+      "id": "N-01",
+      "desc": "numbers result PASS 507/507 failed 0",
+      "ok": true,
+      "detail": "{'total': 507, 'passed': 507, 'failed': 0}"
+    },
+    {
+      "id": "N-02",
+      "desc": "result manuscript entry 319 lines 54,934 bytes sha 6640bd32",
+      "ok": true,
+      "detail": "{'file': 'Manuscript_en_v1_3_JAS.md', 'bytes': 54934, 'lines': 319, 'sha256': '6640bd3210ce6e3b12eec51114144cc0bbfae488edaa38e2ecced0748eded55c'}"
+    },
+    {
+      "id": "N-03",
+      "desc": "manuscript on disk unchanged 54,934 bytes sha 6640bd32",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "N-04",
+      "desc": "v1.3 script exists with V13 assertions",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "N-05",
+      "desc": "result contains 12 new tokens and 8 old-token absence checks",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "N-06",
+      "desc": "five new numeric recomputation checks pass",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "D-01",
+      "desc": "numbers report exists 7,628 bytes sha 78dc26d0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "D-02",
+      "desc": "U15 summary exists 4,200 bytes sha 629839b5",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "D-03",
+      "desc": "both docs carry 新版手册已读 and v1.3 numbers facts",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "R-01",
+      "desc": "论证链自检 U15 note appended with 新版手册已读 and no full-width semicolon",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "R-02",
+      "desc": "AI使用记录 U15 note appended",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "P-01",
+      "desc": "lane progress has U15 entry starting with 新版手册已读（2026-12-30）",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "P-02",
+      "desc": "task pool has U15 sub-bullet under R-07",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "P-03",
+      "desc": "U15 sub-bullet follows v1.3 sub-bullet and R-07 stays open",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "U-01",
+      "desc": "v1.2 manuscript unchanged 54,620 bytes sha 1daebc32",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "U-02",
+      "desc": "v1.1, v1 and v0.6 manuscripts unchanged",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "U-03",
+      "desc": "STROBE v1.2, Supplementary v1.2 and Gate A v1.2 proof unchanged",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "G-01",
+      "desc": "all U15 writing gate runs exit 0",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "G-02",
+      "desc": "gate_text reports FAIL 0 WARN 0 on numbers report",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "G-03",
+      "desc": "quality gates exit 0 (correspondence PASS, paper_quality_gate PASS)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "G-04",
+      "desc": "paper_quality_gate report PASS 100/100",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "status": "PASS"
+}

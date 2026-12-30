@@ -1,0 +1,249 @@
+{
+ "unit": "R-07 step 3 U14 v1.2 STROBE, supplementary tables and Gate A independent verification (2026-12-31)",
+ "generated_at": "2026-12-31",
+ "artifacts": {
+  "manuscript": {
+   "file": "Manuscript_en_v1_2_JAS.md",
+   "bytes": 54620,
+   "sha256": "1daebc3226123a0328345063e50258715ffa76cf6f8f36acec59c4d00b7ab3b6"
+  },
+  "strobe": {
+   "file": "STROBE_checklist_en_v1_2_JAS.md",
+   "bytes": 15530,
+   "sha256": "c0f4d0c9d96ac37d5ffb59563492a2d401f3b61fccaa504b67abc0db221d7cb0"
+  },
+  "supplementary": {
+   "file": "Supplementary_Tables_S1_S6_Korea_JAS_v1_2.md",
+   "bytes": 27989,
+   "sha256": "415ead9ae746e955c50536d5113ede8e9afb44b29a5217fe58370f8a6e629c97"
+  },
+  "gate_a_docx": {
+   "file": "GateA_proof_Manuscript_en_v1_2_JAS.docx",
+   "bytes": 1693210,
+   "sha256": "8d8f81bce4225b51b8ea5ee91d9411614829876034b07af45b843fc145c64b85"
+  },
+  "gate_a_pdf": {
+   "file": "GateA_proof_Manuscript_en_v1_2_JAS.pdf",
+   "bytes": 818879,
+   "sha256": "264410fc3d94bcd3787aaac4bbece804ed040992e79dd783d70bd251e577500c"
+  },
+  "gate_a_record": {
+   "file": "门A_逐页目检记录_en_v1.2_JAS_2026-12-31.md",
+   "bytes": 7237,
+   "sha256": "bfdeeb6ead7f164e3a842a23a681ae2411ff8aed1ec94238a523f4ac49ab2269"
+  },
+  "u14_summary": {
+   "file": "upgrade_U14_strobe_supp_gateA_v1_2_JAS.md",
+   "bytes": 4564,
+   "sha256": "87e4034bf63e38f6ce451cf6b48f1c732b19176f9591d6b978d0a92bf6a0e134"
+  },
+  "build_result": {
+   "file": "build_u14_strobe_supp_v1_2_result.json",
+   "bytes": 16395,
+   "sha256": "0a1b6ac42936d285c0447f867b2dce3ec534219ca0999f0c6ef3fc95e295a555"
+  },
+  "verify_result": {
+   "file": "verify_gate_a_proof_korea_v1_2_JAS_result.json",
+   "bytes": 17010,
+   "sha256": "8196a65a57cddf5f33900178ffb0cf192887fca32b9b9a9c22f913e698fbb774"
+  },
+  "argument_chain": {
+   "bytes": 77356,
+   "sha256": "612f11e23ceeab6ad662c54a7f2db41a8eb0eb8a626e6f4cbcd7c749c820d4e9"
+  },
+  "ai_record": {
+   "bytes": 37192,
+   "sha256": "c602411123e25cc61335374db5d3dfcbcb8c9b77074735e5d1b7b1f61ff95beb"
+  },
+  "progress": {
+   "bytes": 500486,
+   "sha256": "f5037f011522e40b5c37ec10cf8690e9773b9d82f5484a566540109015d78c97"
+  },
+  "task_pool": {
+   "bytes": 275624,
+   "sha256": "c7b2f98eb0ed295700a795c6f00800ba3207481f297ede7d588c319297e9445e"
+  }
+ },
+ "assertions": {
+  "total": 29,
+  "passed": 29,
+  "failed": 0
+ },
+ "checks": [
+  {
+   "id": "M-01",
+   "desc": "v1.2 manuscript unchanged 319 lines 54,620 bytes sha 1daebc32",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "B-01",
+   "desc": "build result PASS 112/112 failed 0",
+   "ok": true,
+   "detail": "{'total': 112, 'passed': 112, 'failed': 0}"
+  },
+  {
+   "id": "B-02",
+   "desc": "build result manuscript entry 319 lines 54,620 bytes sha 1daebc32",
+   "ok": true,
+   "detail": "{'file': 'Manuscript_en_v1_2_JAS.md', 'lines': 319, 'bytes': 54620, 'sha256': '1daebc3226123a0328345063e50258715ffa76cf6f8f36acec59c4d00b7ab3b6'}"
+  },
+  {
+   "id": "S-01",
+   "desc": "STROBE v1.2 exists 15,530 bytes sha c0f4d0c9",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "S-02",
+   "desc": "STROBE v1.2 has 34 rows 33 Reported 1 N/A and v1.2 pointer",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "S-03",
+   "desc": "STROBE v1.2 corrects abstract to 182 words and 199 words gone",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "S-04",
+   "desc": "STROBE v1.2 carries v1.2 SHA-256 and no v1.1 SHA-256",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "P-01",
+   "desc": "Supplementary v1.2 exists 27,989 bytes sha 415ead9a",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "P-02",
+   "desc": "Supplementary v1.2 header points to v1.2 and no v1.1 pointer remains",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "P-03",
+   "desc": "Supplementary v1.2 keeps all six tables and key values",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "G-01",
+   "desc": "Gate A v1.2 DOCX/PDF exist with recorded hashes",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "G-02",
+   "desc": "Gate A verifier PASS 95/95 failed 0",
+   "ok": true,
+   "detail": "(95, 0)"
+  },
+  {
+   "id": "G-03",
+   "desc": "Gate A v1.2 31 pages and page breakdown p1-20 body refs 21 tables 25 figures 29",
+   "ok": true,
+   "detail": "{'total_pages': 31, 'main_text_pages_incl_abstract_and_conclusions': 20, 'conclusions_page': 20, 'declarations_start_page': 20, 'references_start_page': 21, 'tables_start_page': 25, 'figure_legends_start_page': 29, 'meets_20_page_guidance_double_spaced': True}"
+  },
+  {
+   "id": "G-04",
+   "desc": "Gate A v1.2 line numbers 2..614, 4 tables 216 cells, 3 figure pages 29-31",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "D-01",
+   "desc": "Gate A record exists 7,237 bytes sha bfdeeb6e",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "D-02",
+   "desc": "U14 summary exists 4,564 bytes sha 87e4034b",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "D-03",
+   "desc": "both docs carry 新版手册已读 and U14 facts",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-01",
+   "desc": "论证链自检 U14 note appended with 新版手册已读 and no full-width semicolon",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "R-02",
+   "desc": "AI使用记录 U14 note appended",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E-01",
+   "desc": "lane progress has U14 entry starting with 新版手册已读（2026-12-30）",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E-02",
+   "desc": "task pool has U14 sub-bullet under R-07",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "E-03",
+   "desc": "U14 sub-bullet follows U13 sub-bullet and R-07 stays open",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "U-01",
+   "desc": "v1.1 manuscript unchanged 54,407 bytes sha aea4b9f6",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "U-02",
+   "desc": "v1 and v0.6 manuscripts unchanged",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "U-03",
+   "desc": "STROBE v1.1, Supplementary v1.1 and Gate A v1.1 unchanged",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "Q-01",
+   "desc": "all U14 writing gate runs exit 0",
+   "ok": true,
+   "detail": "{'GateA_record_v1_2': {'writing_check': 0, 'gate_text': 0, 'writing_gate': 0}, 'U14_summary': {'writing_check': 0, 'gate_text': 0, 'writing_gate': 0}, 'manuscript_v1_2': {'writing_check': 0, 'gate_text': 0, 'writing_gate': 0}, 'STROBE_v1_2': {'writing_check': 0, 'gate_text': 0, 'writing_gate': 0}, 'Supp_v1_2': {'writing_check': 0, 'gate_text': 0, 'writing_gate': 0}, 'argument_chain': {'writing_check': 0, 'gate_text': 0, 'writing_gate': 0}, 'AI_record': {'writing_check': 0, 'gate_text': 0, 'writing_gate': 0}}"
+  },
+  {
+   "id": "Q-02",
+   "desc": "gate_text FAIL 0 on both new docs",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "Q-03",
+   "desc": "quality gates exit 0 (correspondence PASS, paper_quality_gate PASS)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "id": "Q-04",
+   "desc": "paper_quality_gate report PASS 100/100",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "status": "PASS"
+}

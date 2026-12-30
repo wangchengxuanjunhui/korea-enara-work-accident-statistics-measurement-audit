@@ -1,0 +1,215 @@
+{
+  "generated": "2026-12-31 04:37:51",
+  "unit": "R-07 step 3 v1.3 JAS English manuscript minor revision (Gate B v1.2 P1-1 + accepted P2 wording)",
+  "source": {
+    "file": "Manuscript_en_v1_2_JAS.md",
+    "bytes": 54620,
+    "lines": 319,
+    "sha256": "1daebc3226123a0328345063e50258715ffa76cf6f8f36acec59c4d00b7ab3b6"
+  },
+  "output": {
+    "file": "Manuscript_en_v1_3_JAS.md",
+    "bytes": 54934,
+    "lines": 319,
+    "chars_lf": 54611,
+    "sha256": "6640bd3210ce6e3b12eec51114144cc0bbfae488edaa38e2ecced0748eded55c",
+    "abstract_words": 182,
+    "body_words": 5562,
+    "title_to_conclusions_words": 5775
+  },
+  "edited_lines": [
+    27,
+    43,
+    81,
+    85,
+    109,
+    125,
+    153,
+    157,
+    163,
+    264,
+    293
+  ],
+  "assertions": {
+    "total": 29,
+    "passed": 29,
+    "failed": 0
+  },
+  "checks": [
+    {
+      "id": "B-00",
+      "desc": "v1.2 source frozen (319 lines, 54,620 bytes, sha 1daebc32)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "E-P1-1-c_hat",
+      "desc": "line 43 edit 'c_hat_t the change recomputed from levels; a sep' occurs once",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "id": "E-P2-1-r5-grid",
+      "desc": "line 81 edit '(R5 flags the same cell from 0.05 to 0.50)' occurs once",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "id": "E-P2-8-blank-cells",
+      "desc": "line 81 edit 'The two blank 2002 cells recompute as -5.20% (de' occurs once",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "id": "E-P2-12-max-bound-cell",
+      "desc": "line 81 edit 'with median admissible bound 1.471 and maximum 2' occurs once",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "id": "E-P2-13-under300",
+      "desc": "line 85 edit 'the 2003 under-300 change of 10.9% reproduces 0.' occurs once",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "id": "E-P2-2-footnote-109",
+      "desc": "line 109 edit 'The 2025 report footnote states that platform wo' occurs once",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "id": "E-P2-2-footnote-153",
+      "desc": "line 153 edit 'The 2025 report footnote states platform workers' occurs once",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "id": "E-P2-3-table3-note",
+      "desc": "line 293 edit 'The 156,660 gap may reflect unallocated insured ' occurs once",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "id": "E-P2-15-unrounded-components",
+      "desc": "line 125 edit 'a log decomposition attributes 0.65 of the 6.04 ' occurs once",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "id": "E-P2-6-break-cell",
+      "desc": "line 157 edit 'treat the cell as a break pending official expla' occurs once",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "id": "E-P2-4-9-accounts-unrounded",
+      "desc": "line 163 edit 'and the LFS coverage ratio rises 42.11 percentag' occurs once",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "id": "E-P2-14-audit-plan",
+      "desc": "line 27 edit 'starting-year windows and checks R1 to R9 were p' occurs once",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "id": "E-P2-10-table2-note",
+      "desc": "line 264 edit 'The two 2002 blank year-on-year cells recompute ' occurs once",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "id": "S-01",
+      "desc": "line count unchanged at 319",
+      "ok": true,
+      "detail": "319"
+    },
+    {
+      "id": "N-01",
+      "desc": "numeric token list retained (plus 1.47)",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "id": "G-01",
+      "desc": "all 14 Gate B v1.2 accepted P1/P2 strings present",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "id": "G-02",
+      "desc": "superseded v1.2 strings absent",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "id": "G-03",
+      "desc": "no 'novel' wording and no overclaim tokens",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "G-04",
+      "desc": "no em dash, Chinese semicolon or placeholder",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "G-05",
+      "desc": "causal wording count 5 and all boundary phrases retained",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "L-01",
+      "desc": "all 5 U5 locked blocks verbatim",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "id": "L-02",
+      "desc": "U4 abstract conclusion sentence verbatim and final",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "L-03",
+      "desc": "U4 conclusions differ only in the v1.2 P1 B clause",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "L-04",
+      "desc": "U4 implications differ only in the v1.2 P1 B clause",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "W-01",
+      "desc": "abstract remains 182 words (<= 200)",
+      "ok": true,
+      "detail": "182"
+    },
+    {
+      "id": "W-02",
+      "desc": "body words modestly above v1.2 (<= 5,620 for 20-page budget)",
+      "ok": true,
+      "detail": "5562"
+    },
+    {
+      "id": "W-03",
+      "desc": "title..Conclusions words <= 5,850 for 20-page budget",
+      "ok": true,
+      "detail": "5775"
+    },
+    {
+      "id": "W-04",
+      "desc": "line count 319 unchanged",
+      "ok": true,
+      "detail": "319"
+    }
+  ],
+  "status": "PASS"
+}

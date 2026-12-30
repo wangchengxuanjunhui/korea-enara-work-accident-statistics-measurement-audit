@@ -1,0 +1,205 @@
+{
+  "unit": "R-07 step 3 U17 v1.3 Gate A proof and page-by-page inspection independent verification (2026-12-31)",
+  "generated_at": "2026-12-31",
+  "artifacts": {
+    "manuscript": {
+      "file": "Manuscript_en_v1_3_JAS.md",
+      "bytes": 54934,
+      "sha256": "6640bd3210ce6e3b12eec51114144cc0bbfae488edaa38e2ecced0748eded55c"
+    },
+    "gate_a_docx": {
+      "file": "GateA_proof_Manuscript_en_v1_3_JAS.docx",
+      "bytes": 1693289,
+      "sha256": "f297849301aabbe73d2febb0910d94e34906e48a69ec470719dbf52c11183037"
+    },
+    "gate_a_pdf": {
+      "file": "GateA_proof_Manuscript_en_v1_3_JAS.pdf",
+      "bytes": 819278,
+      "sha256": "b86687fad837eed9ac3f44714865413491ce990e678e6357679b630bc7689701"
+    },
+    "gate_a_record": {
+      "file": "门A_逐页目检记录_en_v1.3_JAS_2026-12-31.md",
+      "bytes": 8056,
+      "sha256": "1af36e13d77e48661a1f1f417ec59cb8ad142d21632266569e53a277911ad404"
+    },
+    "u17_summary": {
+      "file": "upgrade_U17_gateA_v1_3_JAS.md",
+      "bytes": 3107,
+      "sha256": "a8de7251e6d8201db4d16746b6ee9855cc8d2f54a5ef516e9bede275dee02309"
+    },
+    "argument_chain": {
+      "file": "论证链自检.md",
+      "bytes": 87293,
+      "sha256": "457cf2205025068ef1f022673a1fea6da690697e1d128a43ec232993700a91ed"
+    },
+    "ai_record": {
+      "file": "AI使用记录.md",
+      "bytes": 40340,
+      "sha256": "edac03734f5a8299f964fac52b13ed452f53d43eed686c9ecda80cffa547ecd0"
+    }
+  },
+  "assertions": {
+    "total": 26,
+    "passed": 26,
+    "failed": 0
+  },
+  "checks": [
+    {
+      "id": "M-01",
+      "desc": "v1.3 manuscript unchanged 319 lines 54,934 bytes sha 6640bd32",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "M-02",
+      "desc": "v1.2 manuscript unchanged 54,620 bytes sha 1daebc32",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "P-01",
+      "desc": "Gate A v1.3 DOCX 1,693,289 bytes sha f2978493",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "P-02",
+      "desc": "Gate A v1.3 PDF 819,278 bytes sha b86687fa",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "P-03",
+      "desc": "meta records 31 pages, Word words 7,864 and lines 2..617 continuous",
+      "ok": true,
+      "detail": "{'count': 616, 'min': 2, 'max': 617, 'continuous': True}"
+    },
+    {
+      "id": "P-04",
+      "desc": "meta source hash matches v1.3 and outputs match files",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-01",
+      "desc": "independent Gate A verification 116/116 all_pass true failed 0",
+      "ok": true,
+      "detail": "116"
+    },
+    {
+      "id": "V-02",
+      "desc": "verification summary 31 pages, 4 tables 216 cells, figures p29-31, 0 overflow",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "V-03",
+      "desc": "20-page guidance met: main text p1-p20, refs p21-24, tables p25-28, figures p29-31",
+      "ok": true,
+      "detail": "{'total_pages': 31, 'main_text_pages_incl_abstract_and_conclusions': 20, 'conclusions_page': 20, 'declarations_start_page': 20, 'references_start_page': 21, 'tables_start_page': 25, 'figure_legends_start_page': 29, 'meets_20_page_guidance_double_spaced': True}"
+    },
+    {
+      "id": "V-04",
+      "desc": "v1.3 content anchors and v1.2 old-wording absence checks present in result",
+      "ok": true,
+      "detail": "21"
+    },
+    {
+      "id": "R-01",
+      "desc": "Gate A record exists 8,056 bytes sha 1af36e13",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "R-02",
+      "desc": "record carries 新版手册已读, 31 pages, line 2..617, 20-page threshold and PASS",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "S-01",
+      "desc": "U17 summary exists 3,107 bytes sha a8de7251",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "S-02",
+      "desc": "summary carries 新版手册已读, U17 facts and 116 assertions",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A-01",
+      "desc": "论证链自检 U17 note appended with 新版手册已读 and corrected hashes",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "A-02",
+      "desc": "AI使用记录 U17 note appended",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "E-01",
+      "desc": "lane progress has U17 entry starting with 新版手册已读（2026-12-30） and corrected hashes",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "E-02",
+      "desc": "task pool has U17 sub-bullet under R-07 with corrected hashes",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "E-03",
+      "desc": "U17 sub-bullet follows U16 sub-bullet and R-07 stays open",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "E-04",
+      "desc": "R-01 stays the first open item and is marked as external block",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "G-01",
+      "desc": "U17 gate logs exist for record, summary, manuscript, argument chain and AI record",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "G-02",
+      "desc": "gate_text FAIL 0 / WARN 0 and writing_check pass on record and summary",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "G-03",
+      "desc": "writing-gate PASS on record, summary, manuscript and AI record, argument chain PASS_WITH_WARN",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "G-04",
+      "desc": "paper_quality_gate PASS 100/100 and correspondence gate PASS",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "U-01",
+      "desc": "v1.1, v1 and v0.6 manuscripts unchanged",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "id": "U-02",
+      "desc": "Gate A v1.2 proof, STROBE v1.3 and Supplementary v1.3 unchanged",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "status": "PASS"
+}
